@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.0.0 — 2026-12-26
+
+- Reframed the project around municipal rents, multifamily permits, spatial inference, ACS measurement error, and the MBTA Communities Act.
+- Added the Section 3A permit study, Conley spatial standard errors, and SIMEX measurement-error analysis.
+- Regenerated the executive brief, working paper, and technical appendix from the verified v7.0.0 processed outputs.
+
 ## 6.0.0 — 2026-12-26
 
 - Expanded the municipal panel with education, unemployment, housing age, household size, density, distance to Boston, and 2020–2024 permit rates.

@@ -18,7 +18,7 @@ DISCLOSURE = (
 
 LIVE_APP = "https://wilfred1x.github.io/massachusetts-housing-economics-lab/"
 REPO = "https://github.com/Wilfred1x/massachusetts-housing-economics-lab"
-RELEASE = "https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v6.0.0"
+RELEASE = "https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v7.0.0"
 BRIEF_PDF = f"{LIVE_APP}downloads/executive_research_brief.pdf"
 PAPER_PDF = f"{LIVE_APP}downloads/main_working_paper.pdf"
 APPENDIX_PDF = f"{LIVE_APP}downloads/technical_appendix.pdf"
@@ -32,6 +32,10 @@ def load_bundle() -> dict:
     dictionary = json.loads((PROCESSED / "data_dictionary.json").read_text(encoding="utf-8"))
     robustness = json.loads((PROCESSED / "robustness_suite.json").read_text(encoding="utf-8"))
     spatial = json.loads((PROCESSED / "spatial_results.json").read_text(encoding="utf-8"))
+    econometric = json.loads((PROCESSED / "econometric_results.json").read_text(encoding="utf-8"))
+    mbta = json.loads((PROCESSED / "mbta_policy_study.json").read_text(encoding="utf-8"))
+    mbta_classes = json.loads((PROCESSED / "mbta_communities.json").read_text(encoding="utf-8"))
+    measurement = json.loads((PROCESSED / "measurement_error_analysis.json").read_text(encoding="utf-8"))
     latest = pd.read_csv(PROCESSED / "municipalities_acs2024.csv")
     earlier = pd.read_csv(PROCESSED / "municipalities_acs2019.csv")
     return {
@@ -42,6 +46,10 @@ def load_bundle() -> dict:
         "dictionary": dictionary,
         "robustness": robustness,
         "spatial": spatial,
+        "econometric": econometric,
+        "mbta": mbta,
+        "mbta_classes": mbta_classes,
+        "measurement": measurement,
         "latest": latest,
         "earlier": earlier,
     }

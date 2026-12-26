@@ -23,6 +23,7 @@ Python 3.11 or later is required. The Census Data API key is optional. If `CENSU
 
 ```bash
 python -m scripts.run_pipeline
+python -m scripts.run_v7
 ```
 
 The pipeline:
@@ -49,7 +50,7 @@ cd web-react && npm test && npm run build
 python -m paper.publications.build_publications
 ```
 
-This writes PDF and DOCX files to `paper/output/`, copies them to `web-react/public/`, and copies the v6.0.0 PDFs to `web-react/public/downloads/`.
+This writes PDF and DOCX files to `paper/output/`, copies them to `web-react/public/`, and copies the v7.0.0 PDFs to `web-react/public/downloads/`.
 
 ## 5. Key output files
 
@@ -60,6 +61,9 @@ This writes PDF and DOCX files to `paper/output/`, copies them to `web-react/pub
 - `data/processed/robustness_suite.json`
 - `data/processed/spatial_results.json`
 - `data/processed/simulator_validation.json`
+- `data/processed/mbta_policy_study.json`
+- `data/processed/econometric_results.json`
+- `data/processed/measurement_error_analysis.json`
 - `paper/output/executive_research_brief.pdf`
 - `paper/output/main_working_paper.pdf`
 - `paper/output/technical_appendix.pdf`

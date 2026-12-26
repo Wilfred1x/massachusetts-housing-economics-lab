@@ -1,4 +1,4 @@
-"""Build the v6.0.0 publication suite from verified processed outputs."""
+"""Build the v7.0.0 publication suite from verified processed outputs."""
 
 from __future__ import annotations
 
@@ -55,6 +55,8 @@ BIBLIOGRAPHY = [
     "Moran, P. A. P. 1950. “Notes on Continuous Stochastic Phenomena.” Biometrika 37(1–2): 17–23.",
     "Saiz, Albert. 2010. “The Geographic Determinants of Housing Supply.” Quarterly Journal of Economics 125(3): 1253–1296.",
     "White, Halbert. 1980. “A Heteroskedasticity-Consistent Covariance Matrix Estimator and a Direct Test for Heteroskedasticity.” Econometrica 48(4): 817–838.",
+    "Conley, T. G. 1999. “GMM Estimation with Cross Sectional Dependence.” Journal of Econometrics 92(1): 1–45.",
+    "Cook, J. R., and L. A. Stefanski. 1994. “Simulation-Extrapolation Estimation in Parametric Measurement Error Models.” Journal of the American Statistical Association 89(428): 1314–1328.",
 ]
 
 
@@ -124,6 +126,37 @@ def lisa_counts(spatial: dict) -> dict[str, int]:
     return counts
 
 
+def v7_stats(bundle: dict) -> dict:
+    econ = bundle["econometric"]
+    mbta = bundle["mbta"]
+    measurement = bundle["measurement"]
+    hc3 = next(row for row in econ["baseline_ols_coefficients"] if row["term"] == "ln_income")
+    conley = {
+        cutoff: next(row for row in econ["conley"][cutoff]["coefficients"] if row["term"] == "ln_income")
+        for cutoff in ("15km", "30km", "50km")
+    }
+    did = mbta["did"]["section_3a_vs_not__asinh_multifamily"]["coefficient"]
+    did_total = mbta["did"]["section_3a_vs_not__asinh_total"]["coefficient"]
+    event = mbta["event_study"]["asinh_multifamily"]
+    return {
+        "hc3": hc3,
+        "conley": conley,
+        "did": did,
+        "did_total": did_total,
+        "event": event,
+        "n_3a": mbta["n_section_3a"],
+        "n_not": mbta["n_not_section_3a"],
+        "lambda_income": measurement["reliability_ratios"]["ln_median_renter_income_2024"]["reliability_ratio"],
+        "lambda_rent": measurement["reliability_ratios"]["ln_median_gross_rent_2024"]["reliability_ratio"],
+        "lambda_fd": measurement["reliability_ratios"]["delta_ln_median_renter_income"]["reliability_ratio"],
+        "simex_naive": measurement["simex_cross_section"]["naive_coef"],
+        "simex_extrap": measurement["simex_cross_section"]["extrapolated_zeta_minus_1"],
+        "simex_fd_flag": measurement["simex_first_difference"]["flag"],
+        "mc_mean": measurement["monte_carlo"]["mean_coef"],
+        "mc_attenuation": measurement["monte_carlo"]["mean_attenuation"],
+    }
+
+
 def build_brief(bundle: dict) -> str:
     a = bundle["analysis"]
     h = a["headline"]
@@ -131,17 +164,20 @@ def build_brief(bundle: dict) -> str:
     spatial = bundle["spatial"]
     robustness = bundle["robustness"]
     sim = bundle["simulator"]
+    v7 = v7_stats(bundle)
     wls = coef_row(core["wls_renter_weighted"], "ln_income")
     q50 = coef_row(core["quantile_regression"]["0.5"], "ln_income")
     fd = coef_row(robustness["first_difference_investigation"]["baseline_first_difference"], "d_ln_income")
     mc = sim["monte_carlo"]["price"]
     body = f"""
-<p class="kicker">Massachusetts Housing Economics Lab · Executive Research Brief · v6.0.0</p>
-<h1>Housing affordability across 351 Massachusetts municipalities</h1>
+<p class="kicker">Massachusetts Housing Economics Lab · Executive Research Brief · v7.0.0</p>
+<h1>Rents, multifamily permits, and what municipal data can identify</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
 wilfredassolloh@gmail.com · 26 December 2026</p>
-<p>This brief reports observed municipal housing statistics and separately labeled hypothetical
-equilibrium scenarios. Every figure is taken from the verified processed files in this repository.</p>
+<p>Central question: what explains municipal rental prices and multifamily housing supply across
+Massachusetts’ 351 municipalities, and what do spatial spillovers, ACS measurement error, and the
+MBTA Communities Act reveal about what municipal public data can and cannot causally identify?
+Every figure is taken from the verified processed files in this repository.</p>
 <h2>Observed Massachusetts evidence</h2>
 <div class="observed">
 <p>The ACS 2020–2024 statewide median gross rent is {money(h['state_median_gross_rent'])}
@@ -159,8 +195,18 @@ ACS median gross rent is missing for {h['municipalities_missing_median_rent']} m
 <tr><td>Moran’s I, baseline OLS residuals</td><td>{num(spatial['moran_ols_residuals']['I'], 3)}</td><td>permutation p={spatial['moran_ols_residuals']['p_value_permutation']}</td></tr>
 <tr><td>SAR ρ / SEM λ</td><td>{num(spatial['sar']['rho'], 3)} / {num(spatial['sem']['lambda'], 3)}</td><td>exact log-determinant MLE</td></tr>
 <tr><td>First-difference Δln(income)</td><td>{num(fd['coef'], 3)}</td><td>{ci_text(fd)}; p={pval(fd['p_value'])}</td></tr>
+<tr><td>ln(income), HC3 SE</td><td>{num(v7['hc3']['coef'], 3)}</td><td>HC3 SE {num(v7['hc3']['hc3_se'], 3)}</td></tr>
+<tr><td>ln(income), Conley 30 km SE</td><td>{num(v7['conley']['30km']['coef'], 3)}</td><td>SE {num(v7['conley']['30km']['conley_se'], 3)}; CI [{num(v7['conley']['30km']['ci95_low'], 3)}, {num(v7['conley']['30km']['ci95_high'], 3)}]</td></tr>
+<tr><td>Section 3A DiD, asinh(5+ permits)</td><td>{num(v7['did']['coef'], 3)}</td><td>clustered p={pval(v7['did']['p_value'])}; {v7['n_3a']} vs {v7['n_not']} towns</td></tr>
+<tr><td>ACS reliability, ln(renter income) / first difference</td><td>{num(v7['lambda_income'], 3)} / {num(v7['lambda_fd'], 3)}</td><td>λ = 1 − noise variance / observed variance</td></tr>
 </tbody>
 </table>
+<p>The Section 3A multifamily permit estimate is statistically indistinguishable from zero. Compliance deadlines
+run from December 2023 to December 2025, and permits can lag zoning, so 2015–2024 permits are an early supply
+indicator rather than a completed-rent outcome. The multifamily event-study pre-trend test has
+F={num(v7['event']['pretrend_f'], 2)} and p={pval(v7['event']['pretrend_p'])}.
+Cross-sectional SIMEX extrapolation moves the naive coefficient from {num(v7['simex_naive'], 3)} to
+{num(v7['simex_extrap'], 3)}. {v7['simex_fd_flag']}</p>
 <p>The first-difference income coefficient is imprecise. Within-municipality variance of Δln(income) is
 {num(robustness['first_difference_investigation']['signal_variance_d_ln_income'], 4)}, close to the ACS MOE noise
 approximation {num(robustness['first_difference_investigation']['approx_moe_noise_variance_ln_income'], 4)}.
@@ -214,7 +260,7 @@ These bands describe simulated elasticity uncertainty, not regression confidence
 <a href="{PAPER_PDF}">Main working paper</a> ·
 <a href="{APPENDIX_PDF}">Technical appendix</a> ·
 <a href="{REPO}">GitHub repository</a> ·
-<a href="{RELEASE}">v6.0.0 release</a>
+<a href="{RELEASE}">v7.0.0 release</a>
 </p>
 <p class="small">{DISCLOSURE}</p>
 """
@@ -234,12 +280,14 @@ def build_paper(bundle: dict) -> str:
     ceiling = sim["rent_ceiling_binding"]
     mc = sim["monte_carlo"]
     body = f"""
-<p class="kicker">Massachusetts Housing Economics Lab · Working Paper · v6.0.0</p>
-<h1>Municipal rents, income, spatial association, and permitted supply in Massachusetts</h1>
+<p class="kicker">Massachusetts Housing Economics Lab · Working Paper · v7.0.0</p>
+<h1>Municipal rents, multifamily permits, spatial inference, and measurement error in Massachusetts</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
 wilfredassolloh@gmail.com · 26 December 2026</p>
 <h2>Abstract</h2>
-<p>This paper reports ACS, BPS, CPI-U, and TIGER evidence for all 351 Massachusetts municipalities.
+<p>This paper asks what explains municipal rents and multifamily permits across 351 Massachusetts municipalities,
+and what spatial dependence, ACS measurement error, and Section 3A of the Zoning Act imply for causal identification.
+This paper reports ACS, BPS, CPI-U, and TIGER evidence for all 351 Massachusetts municipalities.
 The ACS 2020–2024 statewide median gross rent is {money(h['state_median_gross_rent'])}
 (MOE {money(h['state_median_gross_rent_moe'])}). Cross-sectional rent–income associations are precise.
 The two-period first-difference income coefficient is not. Spatial statistics show that municipal rents
@@ -280,6 +328,13 @@ Median gross rent is missing for {h['municipalities_missing_median_rent']} towns
 bachelor’s-or-higher share, unemployment, median year built, average household size, land area, population density,
 distance to Boston City Hall, and 2020–2024 BPS permits normalized by 2015–2019 housing stock.</p>
 <h2>5. Empirical results</h2>
+<p>Each specification has a stated motivation. The baseline log model asks whether rents rise with income after
+vacancy and population scale. WLS asks whether renter-population weighting changes that association.
+Quantile regression asks whether the association differs across the rent distribution. County fixed effects
+ask whether county-level amenities absorb the association. Conley standard errors ask whether inference
+changes when residual spatial correlation is allowed. First differences ask whether within-town income
+changes line up with rent changes after ACS noise. The Section 3A study asks whether designated communities
+changed permitted multifamily supply after enactment.</p>
 <p>Descriptive municipal median rent is {money(a['descriptives']['descriptives']['median_gross_rent']['p50'])}
 across towns with a published ACS rent. Pearson correlation between municipal median rent and median household income is
 {num(a['descriptives']['hypothesis_tests']['rent_income_pearson']['r'], 3)}
@@ -359,6 +414,40 @@ supply expansion: p5 {money(mc['price']['p5'])}, p25 {money(mc['price']['p25'])}
 p75 {money(mc['price']['p75'])}, p95 {money(mc['price']['p95'])}. Convergence absolute difference:
 {num(mc['convergence']['abs_diff'], 3)}. These percentiles are not regression confidence intervals.</p>
 </div>
+<h2>9A. Spatial-robust inference</h2>
+<p>Primary cross-sectional inference uses Conley (1999) spatial HAC standard errors with a Bartlett kernel
+and municipal centroid distances. For ln(income), the coefficient is {num(v7_stats(bundle)['hc3']['coef'], 3)}.
+HC3 SE is {num(v7_stats(bundle)['hc3']['hc3_se'], 3)}. Conley SEs are
+{num(v7_stats(bundle)['conley']['15km']['conley_se'], 3)} at 15 km,
+{num(v7_stats(bundle)['conley']['30km']['conley_se'], 3)} at 30 km, and
+{num(v7_stats(bundle)['conley']['50km']['conley_se'], 3)} at 50 km.
+SAR ρ={num(bundle['spatial']['sar']['rho'], 3)} and SEM λ={num(bundle['spatial']['sem']['lambda'], 3)} remain reported
+as spatial-model comparisons.</p>
+<h2>9B. MBTA Communities Act</h2>
+<p>The official EOHLC table classifies {v7_stats(bundle)['n_3a']} Section 3A communities. The remaining
+{v7_stats(bundle)['n_not']} municipalities include Boston, which is exempt from Section 3A.
+Mass.gov returned HTTP 403 from the build environment, so the pipeline retrieved the official Mass.gov
+documents from Internet Archive copies and records both URLs.
+The TWFE DiD for asinh(5+ unit permits), Section 3A versus other towns after 2021, is
+{num(v7_stats(bundle)['did']['coef'], 3)} (clustered SE {num(v7_stats(bundle)['did']['cluster_se'], 3)},
+p={pval(v7_stats(bundle)['did']['p_value'])}; Conley 30 km SE {num(v7_stats(bundle)['did']['conley_30km_se'], 3)}).
+The total-permit DiD is {num(v7_stats(bundle)['did_total']['coef'], 3)}
+(p={pval(v7_stats(bundle)['did_total']['p_value'])}).
+The multifamily pre-trend test has F={num(v7_stats(bundle)['event']['pretrend_f'], 2)}
+and p={pval(v7_stats(bundle)['event']['pretrend_p'])}.
+The 35-mile robustness estimate is
+{num(bundle['mbta']['did']['section_3a_within_35_miles__asinh_multifamily']['coefficient']['coef'], 3)}
+(p={pval(bundle['mbta']['did']['section_3a_within_35_miles__asinh_multifamily']['coefficient']['p_value'])}).
+These early permit results do not show a multifamily supply increase. Deadlines, anticipation, and
+zoning-to-permit lags limit causal interpretation.</p>
+<h2>9C. ACS measurement uncertainty and SIMEX</h2>
+<p>Reliability ratios are {num(v7_stats(bundle)['lambda_income'], 3)} for cross-sectional ln(renter income),
+{num(v7_stats(bundle)['lambda_rent'], 3)} for ln(rent), and {num(v7_stats(bundle)['lambda_fd'], 3)} for
+first-differenced ln(renter income). A 1,000-draw MOE propagation, seed 42, has mean coefficient
+{num(v7_stats(bundle)['mc_mean'], 3)} and mean attenuation {num(v7_stats(bundle)['mc_attenuation'], 3)}.
+Cook and Stefanski (1994) SIMEX extrapolates the cross-sectional coefficient from
+{num(v7_stats(bundle)['simex_naive'], 3)} to {num(v7_stats(bundle)['simex_extrap'], 3)}.
+{v7_stats(bundle)['simex_fd_flag']}</p>
 <h2>10. Discussion</h2>
 <p>The cross-sectional association between municipal median rent and median household income is precise in the
 baseline log-log model, the renter-weighted WLS model, and the median quantile regression. The expanded specification
@@ -421,7 +510,7 @@ def build_appendix(bundle: dict) -> str:
         for row in spatial["weights"]["fallback_links"]
     )
     body = f"""
-<p class="kicker">Massachusetts Housing Economics Lab · Technical Appendix · v6.0.0</p>
+<p class="kicker">Massachusetts Housing Economics Lab · Technical Appendix · v7.0.0</p>
 <h1>Technical appendix</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
 wilfredassolloh@gmail.com · 26 December 2026</p>
@@ -493,7 +582,27 @@ High-precision subsample N={robustness['first_difference_investigation']['high_p
 <tr><td>Excluding top 5% rents</td><td>{num(coef_row(robustness['excluding_top_5pct_rent'], 'ln_income')['coef'], 3)}</td><td>{ci_text(coef_row(robustness['excluding_top_5pct_rent'], 'ln_income'))}</td><td>{robustness['excluding_top_5pct_rent']['nobs']}</td></tr>
 <tr><td>Excluding rent CV ≥ 15%</td><td>{num(coef_row(robustness['excluding_rent_cv_ge_15pct'], 'ln_income')['coef'], 3)}</td><td>{ci_text(coef_row(robustness['excluding_rent_cv_ge_15pct'], 'ln_income'))}</td><td>{robustness['excluding_rent_cv_ge_15pct']['nobs']}</td></tr>
 </tbody></table>
-<h2>H. Replication</h2>
+<h2>H. MBTA Communities panel</h2>
+<p>Section 3A communities: {bundle['mbta']['n_section_3a']}. Other municipalities: {bundle['mbta']['n_not_section_3a']}.
+Panel rows: {bundle['mbta']['panel_rows']}. BPS matched municipalities by year:
+{', '.join(f"{year}={report['matched_municipalities']}" for year, report in bundle['mbta']['bps_coverage'].items())}.
+Source category PDF: {bundle['mbta_classes']['classification']['source']['category_pdf_mass_gov']}.
+Archive copy used for retrieval: {bundle['mbta_classes']['classification']['source']['category_pdf_archive']}.</p>
+<h2>I. Conley kernel</h2>
+<p>The Bartlett weight is 1 − d/c when distance d is below cutoff c, and 0 otherwise. The own-observation weight is 1.
+Distances are Haversine kilometers between municipal centroids. Positive-definiteness:
+15 km {bundle['econometric']['conley']['15km']['positive_definite']},
+30 km {bundle['econometric']['conley']['30km']['positive_definite']},
+50 km {bundle['econometric']['conley']['50km']['positive_definite']}.</p>
+<h2>J. Reliability and SIMEX</h2>
+<table><thead><tr><th>Series</th><th>Reliability ratio</th><th>N</th></tr></thead><tbody>
+{''.join(f"<tr><td>{name}</td><td>{num(row['reliability_ratio'], 3)}</td><td>{row['n']}</td></tr>" for name, row in bundle['measurement']['reliability_ratios'].items())}
+</tbody></table>
+<table><thead><tr><th>ζ</th><th>Cross-section SIMEX mean coefficient</th></tr></thead><tbody>
+{''.join(f"<tr><td>{zeta}</td><td>{num(coef, 3)}</td></tr>" for zeta, coef in zip(bundle['measurement']['simex_cross_section']['zeta'], bundle['measurement']['simex_cross_section']['mean_coef'], strict=False))}
+</tbody></table>
+<p>{bundle['measurement']['simex_first_difference']['flag']}</p>
+<h2>K. Replication</h2>
 <p>git clone https://github.com/Wilfred1x/massachusetts-housing-economics-lab.git<br/>
 cd massachusetts-housing-economics-lab<br/>
 python -m pip install -e ".[dev]"<br/>
@@ -574,7 +683,7 @@ def build_brief_docx(bundle: dict, dest: Path) -> None:
     section.top_margin = Inches(0.7)
     section.bottom_margin = Inches(0.7)
     add_p(doc, "Massachusetts Housing Economics Lab", bold=True, size=12, center=True)
-    add_p(doc, "Executive Research Brief, v6.0.0", bold=True, size=14, center=True)
+    add_p(doc, "Executive Research Brief, v7.0.0", bold=True, size=14, center=True)
     add_p(doc, "Wilfred Assolloh, Bunker Hill Community College", center=True)
     add_p(doc, "wilfredassolloh@gmail.com", center=True)
     add_p(
@@ -615,7 +724,7 @@ def build_paper_docx(bundle: dict, dest: Path) -> None:
     add_p(doc, "Massachusetts Housing Economics Lab", bold=True, size=12, center=True)
     add_p(doc, "Municipal rents, income, spatial association, and permitted supply in Massachusetts", bold=True, size=14, center=True)
     add_p(doc, "Wilfred Assolloh, Bunker Hill Community College", center=True)
-    add_p(doc, "Working Paper, v6.0.0", bold=True, size=12, center=True)
+    add_p(doc, "Working Paper, v7.0.0", bold=True, size=12, center=True)
     add_p(
         doc,
         f"ACS 2024 statewide median gross rent is {money(h['state_median_gross_rent'])}. "
@@ -641,7 +750,7 @@ def build_appendix_docx(bundle: dict, dest: Path) -> None:
     sim = bundle["simulator"]
     doc = Document()
     add_p(doc, "Massachusetts Housing Economics Lab", bold=True, size=12, center=True)
-    add_p(doc, "Technical Appendix, v6.0.0", bold=True, size=14, center=True)
+    add_p(doc, "Technical Appendix, v7.0.0", bold=True, size=14, center=True)
     add_p(doc, "Wilfred Assolloh, Bunker Hill Community College", center=True)
     add_p(doc, f"Missing median gross rent municipalities: {audit['n_missing_median_gross_rent']}.")
     add_table(
@@ -693,7 +802,7 @@ def main() -> None:
     build_paper_docx(bundle, OUT / "main_working_paper.docx")
     build_appendix_docx(bundle, OUT / "technical_appendix.docx")
 
-    meta = {"generated": "2026-12-26", "version": "6.0.0", "documents": {}}
+    meta = {"generated": "2026-12-26", "version": "7.0.0", "documents": {}}
     for name in docs:
         pdf = OUT / f"{name}.pdf"
         docx = OUT / f"{name}.docx"

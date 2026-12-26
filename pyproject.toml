@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "massachusetts-housing-economics-lab"
-version = "6.0.0"
+version = "7.0.0"
 description = "Empirical research platform examining Massachusetts housing affordability, supply, and rent dynamics across all 351 municipalities."
 readme = "README.md"
 requires-python = ">=3.11"

@@ -40,12 +40,14 @@ li { margin: 0.15em 0; }
 </head>
 <body>
 
-<p class="kicker">Massachusetts Housing Economics Lab · Working Paper · v6.0.0</p>
-<h1>Municipal rents, income, spatial association, and permitted supply in Massachusetts</h1>
+<p class="kicker">Massachusetts Housing Economics Lab · Working Paper · v7.0.0</p>
+<h1>Municipal rents, multifamily permits, spatial inference, and measurement error in Massachusetts</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
 wilfredassolloh@gmail.com · 26 December 2026</p>
 <h2>Abstract</h2>
-<p>This paper reports ACS, BPS, CPI-U, and TIGER evidence for all 351 Massachusetts municipalities.
+<p>This paper asks what explains municipal rents and multifamily permits across 351 Massachusetts municipalities,
+and what spatial dependence, ACS measurement error, and Section 3A of the Zoning Act imply for causal identification.
+This paper reports ACS, BPS, CPI-U, and TIGER evidence for all 351 Massachusetts municipalities.
 The ACS 2020–2024 statewide median gross rent is $1,762
 (MOE $9). Cross-sectional rent–income associations are precise.
 The two-period first-difference income coefficient is not. Spatial statistics show that municipal rents
@@ -86,6 +88,13 @@ Median gross rent is missing for 18 towns. New municipal covariates include
 bachelor’s-or-higher share, unemployment, median year built, average household size, land area, population density,
 distance to Boston City Hall, and 2020–2024 BPS permits normalized by 2015–2019 housing stock.</p>
 <h2>5. Empirical results</h2>
+<p>Each specification has a stated motivation. The baseline log model asks whether rents rise with income after
+vacancy and population scale. WLS asks whether renter-population weighting changes that association.
+Quantile regression asks whether the association differs across the rent distribution. County fixed effects
+ask whether county-level amenities absorb the association. Conley standard errors ask whether inference
+changes when residual spatial correlation is allowed. First differences ask whether within-town income
+changes line up with rent changes after ACS noise. The Section 3A study asks whether designated communities
+changed permitted multifamily supply after enactment.</p>
 <p>Descriptive municipal median rent is $1,592
 across towns with a published ACS rent. Pearson correlation between municipal median rent and median household income is
 0.507
@@ -165,6 +174,40 @@ supply expansion: p5 $1,655, p25 $1,667, p50 $1,676,
 p75 $1,682, p95 $1,690. Convergence absolute difference:
 0.312. These percentiles are not regression confidence intervals.</p>
 </div>
+<h2>9A. Spatial-robust inference</h2>
+<p>Primary cross-sectional inference uses Conley (1999) spatial HAC standard errors with a Bartlett kernel
+and municipal centroid distances. For ln(income), the coefficient is 0.452.
+HC3 SE is 0.045. Conley SEs are
+0.048 at 15 km,
+0.046 at 30 km, and
+0.045 at 50 km.
+SAR ρ=0.398 and SEM λ=0.374 remain reported
+as spatial-model comparisons.</p>
+<h2>9B. MBTA Communities Act</h2>
+<p>The official EOHLC table classifies 177 Section 3A communities. The remaining
+174 municipalities include Boston, which is exempt from Section 3A.
+Mass.gov returned HTTP 403 from the build environment, so the pipeline retrieved the official Mass.gov
+documents from Internet Archive copies and records both URLs.
+The TWFE DiD for asinh(5+ unit permits), Section 3A versus other towns after 2021, is
+-0.064 (clustered SE 0.136,
+p=0.636; Conley 30 km SE 0.138).
+The total-permit DiD is -0.307
+(p=<0.001).
+The multifamily pre-trend test has F=2.30
+and p=0.806.
+The 35-mile robustness estimate is
+-0.154
+(p=0.549).
+These early permit results do not show a multifamily supply increase. Deadlines, anticipation, and
+zoning-to-permit lags limit causal interpretation.</p>
+<h2>9C. ACS measurement uncertainty and SIMEX</h2>
+<p>Reliability ratios are 0.444 for cross-sectional ln(renter income),
+0.711 for ln(rent), and -0.044 for
+first-differenced ln(renter income). A 1,000-draw MOE propagation, seed 42, has mean coefficient
+0.327 and mean attenuation 0.196.
+Cook and Stefanski (1994) SIMEX extrapolates the cross-sectional coefficient from
+0.523 to 0.813.
+First-difference reliability is too low for SIMEX extrapolation to be treated as reliable.</p>
 <h2>10. Discussion</h2>
 <p>The cross-sectional association between municipal median rent and median household income is precise in the
 baseline log-log model, the renter-weighted WLS model, and the median quantile regression. The expanded specification
@@ -190,7 +233,7 @@ No causal claim is made.</p>
 <p>Wilfred Assolloh, Bunker Hill Community College, is the sole author.</p>
 <p>AI-assisted tools were used during project development, including programming, debugging, statistical implementation, cross-checking numerical results, and document preparation.</p>
 <h2>References</h2>
-<ol><li>Anselin, Luc. 1995. “Local Indicators of Spatial Association—LISA.” Geographical Analysis 27(2): 93–115.</li><li>Breusch, T. S., and A. R. Pagan. 1979. “A Simple Test for Heteroscedasticity and Random Coefficient Variation.” Econometrica 47(5): 1287–1294.</li><li>Cook, R. Dennis. 1977. “Detection of Influential Observation in Linear Regression.” Technometrics 19(1): 15–18.</li><li>Ganong, Peter, and Daniel Shoag. 2017. “Why Has Regional Income Convergence in the U.S. Declined?” Journal of Urban Economics 102: 76–90.</li><li>Glaeser, Edward L., and Joseph Gyourko. 2003. “The Impact of Building Restrictions on Housing Affordability.” Federal Reserve Bank of New York Economic Policy Review 9(2): 21–39.</li><li>Glaeser, Edward L., Joseph Gyourko, and Raven Saks. 2005. “Why Is Manhattan So Expensive? Regulation and the Rise in Housing Prices.” Journal of Law and Economics 48(2): 331–369.</li><li>Glaeser, Edward L., and Joseph Gyourko. 2018. “The Economic Implications of Housing Supply.” Journal of Economic Perspectives 32(1): 3–30.</li><li>Gyourko, Joseph, Albert Saiz, and Anita Summers. 2008. “A New Measure of the Local Regulatory Environment for Housing Markets: The Wharton Residential Land Use Regulatory Index.” Urban Studies 45(3): 693–729.</li><li>Hilber, Christian A. L., and Wouter Vermeulen. 2016. “The Impact of Supply Constraints on House Prices in England.” Economic Journal 126(591): 358–405.</li><li>Hsieh, Chang-Tai, and Enrico Moretti. 2019. “Housing Constraints and Spatial Misallocation.” American Economic Journal: Macroeconomics 11(2): 1–39.</li><li>Koenker, Roger, and Gilbert Bassett Jr. 1978. “Regression Quantiles.” Econometrica 46(1): 33–50.</li><li>MacKinnon, James G., and Halbert White. 1985. “Some Heteroskedasticity-Consistent Covariance Matrix Estimators with Improved Finite Sample Properties.” Journal of Econometrics 29(3): 305–325.</li><li>Molloy, Raven. 2020. “The Effect of Housing Supply Regulation on Housing Affordability: A Review.” Regional Science and Urban Economics 80: 103350.</li><li>Moran, P. A. P. 1950. “Notes on Continuous Stochastic Phenomena.” Biometrika 37(1–2): 17–23.</li><li>Saiz, Albert. 2010. “The Geographic Determinants of Housing Supply.” Quarterly Journal of Economics 125(3): 1253–1296.</li><li>White, Halbert. 1980. “A Heteroskedasticity-Consistent Covariance Matrix Estimator and a Direct Test for Heteroskedasticity.” Econometrica 48(4): 817–838.</li><li>Albouy, David, Gabriel Ehrlich, and Yingyi Liu. 2016. “Housing Demand, Cost-of-Living Inequality, and the Affordability Crisis.” NBER Working Paper 22816. This working paper is the source of the demand-elasticity benchmark; it is not counted among the peer-reviewed journal articles above.</li><li>U.S. Bureau of Labor Statistics. CPI-U, U.S. city average, all items, series CUUR0000SA0.</li><li>U.S. Census Bureau. American Community Survey 5-Year Estimates, 2019 and 2024.</li><li>U.S. Census Bureau. Building Permits Survey annual place files, Northeast Region.</li><li>U.S. Census Bureau. Cartographic boundary file cb_2024_25_cousub_500k.</li></ol>
+<ol><li>Anselin, Luc. 1995. “Local Indicators of Spatial Association—LISA.” Geographical Analysis 27(2): 93–115.</li><li>Breusch, T. S., and A. R. Pagan. 1979. “A Simple Test for Heteroscedasticity and Random Coefficient Variation.” Econometrica 47(5): 1287–1294.</li><li>Cook, R. Dennis. 1977. “Detection of Influential Observation in Linear Regression.” Technometrics 19(1): 15–18.</li><li>Ganong, Peter, and Daniel Shoag. 2017. “Why Has Regional Income Convergence in the U.S. Declined?” Journal of Urban Economics 102: 76–90.</li><li>Glaeser, Edward L., and Joseph Gyourko. 2003. “The Impact of Building Restrictions on Housing Affordability.” Federal Reserve Bank of New York Economic Policy Review 9(2): 21–39.</li><li>Glaeser, Edward L., Joseph Gyourko, and Raven Saks. 2005. “Why Is Manhattan So Expensive? Regulation and the Rise in Housing Prices.” Journal of Law and Economics 48(2): 331–369.</li><li>Glaeser, Edward L., and Joseph Gyourko. 2018. “The Economic Implications of Housing Supply.” Journal of Economic Perspectives 32(1): 3–30.</li><li>Gyourko, Joseph, Albert Saiz, and Anita Summers. 2008. “A New Measure of the Local Regulatory Environment for Housing Markets: The Wharton Residential Land Use Regulatory Index.” Urban Studies 45(3): 693–729.</li><li>Hilber, Christian A. L., and Wouter Vermeulen. 2016. “The Impact of Supply Constraints on House Prices in England.” Economic Journal 126(591): 358–405.</li><li>Hsieh, Chang-Tai, and Enrico Moretti. 2019. “Housing Constraints and Spatial Misallocation.” American Economic Journal: Macroeconomics 11(2): 1–39.</li><li>Koenker, Roger, and Gilbert Bassett Jr. 1978. “Regression Quantiles.” Econometrica 46(1): 33–50.</li><li>MacKinnon, James G., and Halbert White. 1985. “Some Heteroskedasticity-Consistent Covariance Matrix Estimators with Improved Finite Sample Properties.” Journal of Econometrics 29(3): 305–325.</li><li>Molloy, Raven. 2020. “The Effect of Housing Supply Regulation on Housing Affordability: A Review.” Regional Science and Urban Economics 80: 103350.</li><li>Moran, P. A. P. 1950. “Notes on Continuous Stochastic Phenomena.” Biometrika 37(1–2): 17–23.</li><li>Saiz, Albert. 2010. “The Geographic Determinants of Housing Supply.” Quarterly Journal of Economics 125(3): 1253–1296.</li><li>White, Halbert. 1980. “A Heteroskedasticity-Consistent Covariance Matrix Estimator and a Direct Test for Heteroskedasticity.” Econometrica 48(4): 817–838.</li><li>Conley, T. G. 1999. “GMM Estimation with Cross Sectional Dependence.” Journal of Econometrics 92(1): 1–45.</li><li>Cook, J. R., and L. A. Stefanski. 1994. “Simulation-Extrapolation Estimation in Parametric Measurement Error Models.” Journal of the American Statistical Association 89(428): 1314–1328.</li><li>Albouy, David, Gabriel Ehrlich, and Yingyi Liu. 2016. “Housing Demand, Cost-of-Living Inequality, and the Affordability Crisis.” NBER Working Paper 22816. This working paper is the source of the demand-elasticity benchmark; it is not counted among the peer-reviewed journal articles above.</li><li>U.S. Bureau of Labor Statistics. CPI-U, U.S. city average, all items, series CUUR0000SA0.</li><li>U.S. Census Bureau. American Community Survey 5-Year Estimates, 2019 and 2024.</li><li>U.S. Census Bureau. Building Permits Survey annual place files, Northeast Region.</li><li>U.S. Census Bureau. Cartographic boundary file cb_2024_25_cousub_500k.</li></ol>
 
 </body>
 </html>

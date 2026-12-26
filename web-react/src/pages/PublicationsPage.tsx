@@ -44,7 +44,7 @@ export default function PublicationsPage() {
     <div className="space-y-6">
       <h2 className="font-serif text-3xl text-navy">Publications and downloads</h2>
       <p className="max-w-3xl leading-7">
-        The v6.0.0 suite is generated from the verified processed ACS, BPS, CPI-U, spatial, and econometric outputs.
+        The v7.0.0 suite is generated from the verified processed ACS, BPS, CPI-U, spatial, MBTA Communities, and measurement-error outputs.
         Observed Census statistics and hypothetical simulator results are labeled separately in every document.
       </p>
       <section className="grid gap-4 md:grid-cols-3">

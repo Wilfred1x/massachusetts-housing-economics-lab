@@ -42,12 +42,12 @@ table { page-break-inside: auto; }
 </head>
 <body>
 
-<p class="kicker">Massachusetts Housing Economics Lab · Technical Appendix · v6.0.0</p>
+<p class="kicker">Massachusetts Housing Economics Lab · Technical Appendix · v7.0.0</p>
 <h1>Technical appendix</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
 wilfredassolloh@gmail.com · 26 December 2026</p>
 <h2>A. Data dictionary</h2>
-<table><thead><tr><th>Variable</th><th>Label</th><th>Code</th></tr></thead><tbody><tr><td>median_gross_rent</td><td>Median gross rent</td><td>B25064_001E</td></tr><tr><td>median_hh_income</td><td>Median household income</td><td>B19013_001E</td></tr><tr><td>median_renter_hh_income</td><td>Median renter household income</td><td>B25119_003E</td></tr><tr><td>bachelors_or_higher_share</td><td>Share of adults 25+ with bachelor's degree or higher</td><td>B15003_022E+B15003_023E+B15003_024E+B15003_025E / B15003_001E</td></tr><tr><td>unemployment_rate</td><td>Civilian unemployment rate</td><td>B23025_005E / B23025_003E</td></tr><tr><td>median_year_structure_built</td><td>Median year structure built</td><td>B25035_001E</td></tr><tr><td>avg_household_size</td><td>Average household size</td><td>B25010_001E</td></tr><tr><td>land_sq_miles</td><td>Land area</td><td>ALAND</td></tr><tr><td>population_density</td><td>Population density</td><td>B01003_001E / (ALAND / 2589988.110336)</td></tr><tr><td>distance_to_boston_miles</td><td>Geodesic distance from municipal centroid to Boston City Hall</td><td>Haversine(centroid, 42.3601, -71.0589)</td></tr><tr><td>bps_2020_2024_units_total</td><td>Sum of BPS imputed residential permit units, 2020-2024</td><td>BPS annual place files ne2020a-ne2024a</td></tr><tr><td>permits_per_1k_beginning_stock</td><td>2020-2024 permits per 1,000 beginning-period housing units</td><td>bps_2020_2024_units_total / ACS 2019 B25001_001E * 1000</td></tr><tr><td>median_gross_rent_cv</td><td>Coefficient of variation for median gross rent</td><td> (B25064_001M / 1.645) / B25064_001E</td></tr></tbody></table>
+<table><thead><tr><th>Variable</th><th>Label</th><th>Code</th></tr></thead><tbody><tr><td>median_gross_rent</td><td>Median gross rent</td><td>B25064_001E</td></tr><tr><td>median_hh_income</td><td>Median household income</td><td>B19013_001E</td></tr><tr><td>median_renter_hh_income</td><td>Median renter household income</td><td>B25119_003E</td></tr><tr><td>bachelors_or_higher_share</td><td>Share of adults 25+ with bachelor's degree or higher</td><td>B15003_022E+B15003_023E+B15003_024E+B15003_025E / B15003_001E</td></tr><tr><td>unemployment_rate</td><td>Civilian unemployment rate</td><td>B23025_005E / B23025_003E</td></tr><tr><td>median_year_structure_built</td><td>Median year structure built</td><td>B25035_001E</td></tr><tr><td>avg_household_size</td><td>Average household size</td><td>B25010_001E</td></tr><tr><td>land_sq_miles</td><td>Land area</td><td>ALAND</td></tr><tr><td>population_density</td><td>Population density</td><td>B01003_001E / (ALAND / 2589988.110336)</td></tr><tr><td>distance_to_boston_miles</td><td>Geodesic distance from municipal centroid to Boston City Hall</td><td>Haversine(centroid, 42.3601, -71.0589)</td></tr><tr><td>bps_2020_2024_units_total</td><td>Sum of BPS imputed residential permit units, 2020-2024</td><td>BPS annual place files ne2020a-ne2024a</td></tr><tr><td>permits_per_1k_beginning_stock</td><td>2020-2024 permits per 1,000 beginning-period housing units</td><td>bps_2020_2024_units_total / ACS 2019 B25001_001E * 1000</td></tr><tr><td>median_gross_rent_cv</td><td>Coefficient of variation for median gross rent</td><td> (B25064_001M / 1.645) / B25064_001E</td></tr><tr><td>mbta_category</td><td>MBTA Communities Section 3A statutory category</td><td>760 CMR 72 community category table, as of 2025-01-14</td></tr><tr><td>bps_multifamily_units</td><td>BPS imputed 5+ unit residential permits</td><td>BPS annual place files ne2015a-ne2024a</td></tr></tbody></table>
 <h2>B. Missing median-rent audit</h2>
 <p>Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent.</p>
 <table><thead><tr><th>Municipality</th><th>Population</th><th>Renter units</th></tr></thead><tbody><tr><td>Aquinnah</td><td>666</td><td>50</td></tr><tr><td>Berkley</td><td>6,829</td><td>75</td></tr><tr><td>Cheshire</td><td>3,216</td><td>166</td></tr><tr><td>Gosnold</td><td>31</td><td>10</td></tr><tr><td>Granby</td><td>6,080</td><td>118</td></tr><tr><td>Hawley</td><td>277</td><td>7</td></tr><tr><td>Heath</td><td>765</td><td>42</td></tr><tr><td>Monroe</td><td>122</td><td>14</td></tr><tr><td>Montgomery</td><td>796</td><td>12</td></tr><tr><td>Mount Washington</td><td>193</td><td>10</td></tr><tr><td>Peru</td><td>630</td><td>5</td></tr><tr><td>Savoy</td><td>795</td><td>14</td></tr><tr><td>Southampton</td><td>6,230</td><td>214</td></tr><tr><td>Tolland</td><td>540</td><td>13</td></tr><tr><td>Truro</td><td>1,708</td><td>159</td></tr><tr><td>Washington</td><td>526</td><td>19</td></tr><tr><td>Wenham</td><td>4,929</td><td>183</td></tr><tr><td>Windsor</td><td>1,065</td><td>17</td></tr></tbody></table>
@@ -114,7 +114,27 @@ High-precision subsample N=160.</p>
 <tr><td>Excluding top 5% rents</td><td>0.451</td><td>[0.336, 0.566]</td><td>316</td></tr>
 <tr><td>Excluding rent CV ≥ 15%</td><td>0.701</td><td>[0.611, 0.792]</td><td>249</td></tr>
 </tbody></table>
-<h2>H. Replication</h2>
+<h2>H. MBTA Communities panel</h2>
+<p>Section 3A communities: 177. Other municipalities: 174.
+Panel rows: 3510. BPS matched municipalities by year:
+2015=351, 2016=351, 2017=351, 2018=351, 2019=351, 2020=351, 2021=351, 2022=351, 2023=351, 2024=351.
+Source category PDF: https://www.mass.gov/doc/section-3a-regulations-community-categories-and-reqs/download.
+Archive copy used for retrieval: https://web.archive.org/web/20250907020413/https://www.mass.gov/doc/section-3a-regulations-community-categories-and-reqs/download.</p>
+<h2>I. Conley kernel</h2>
+<p>The Bartlett weight is 1 − d/c when distance d is below cutoff c, and 0 otherwise. The own-observation weight is 1.
+Distances are Haversine kilometers between municipal centroids. Positive-definiteness:
+15 km True,
+30 km True,
+50 km True.</p>
+<h2>J. Reliability and SIMEX</h2>
+<table><thead><tr><th>Series</th><th>Reliability ratio</th><th>N</th></tr></thead><tbody>
+<tr><td>ln_median_renter_income_2024</td><td>0.444</td><td>303</td></tr><tr><td>ln_median_gross_rent_2024</td><td>0.711</td><td>333</td></tr><tr><td>delta_ln_median_renter_income</td><td>-0.044</td><td>286</td></tr><tr><td>ln_median_renter_income_cv_lt_10</td><td>0.969</td><td>52</td></tr><tr><td>delta_ln_median_renter_income_cv_lt_10</td><td>0.438</td><td>52</td></tr>
+</tbody></table>
+<table><thead><tr><th>ζ</th><th>Cross-section SIMEX mean coefficient</th></tr></thead><tbody>
+<tr><td>0.0</td><td>0.523</td></tr><tr><td>0.5</td><td>0.404</td></tr><tr><td>1.0</td><td>0.329</td></tr><tr><td>1.5</td><td>0.277</td></tr><tr><td>2.0</td><td>0.236</td></tr>
+</tbody></table>
+<p>First-difference reliability is too low for SIMEX extrapolation to be treated as reliable.</p>
+<h2>K. Replication</h2>
 <p>git clone https://github.com/Wilfred1x/massachusetts-housing-economics-lab.git<br/>
 cd massachusetts-housing-economics-lab<br/>
 python -m pip install -e ".[dev]"<br/>

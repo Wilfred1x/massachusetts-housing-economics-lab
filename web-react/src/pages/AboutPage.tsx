@@ -23,6 +23,7 @@ export default function AboutPage() {
           <li>v1.0.0 — Core data pipeline, econometric engine, mathematical simulator, validation suite, and 8-route web application.</li>
           <li>v5.0.0 — Executive research brief, main working paper, technical appendix, and release metadata.</li>
           <li>v6.0.0 — Expanded municipal covariates, robustness and spatial models, Policy Lab uncertainty tools, and regenerated publications.</li>
+          <li>v7.0.0 — MBTA Communities permit study, Conley spatial inference, ACS measurement-error analysis, and reframed publications.</li>
         </ul>
       </section>
     </div>

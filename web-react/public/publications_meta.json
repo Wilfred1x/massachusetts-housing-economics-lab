@@ -1,27 +1,27 @@
 {
   "generated": "2026-12-26",
-  "version": "6.0.0",
+  "version": "7.0.0",
   "documents": {
     "executive_research_brief": {
       "pdf": "downloads/executive_research_brief.pdf",
       "docx": "downloads/executive_research_brief.docx",
       "pages": 2,
-      "pdf_sha256": "5ad7ca0abd432d9534af40653a22c2dd1ee291193d04b54ff0b1d2cb3a50e65f",
-      "docx_sha256": "d49047411105f125ac26aae7ade69f72a2a42fc52edc562075a6c9f3e6a69ce8"
+      "pdf_sha256": "b535cbd7c8a9d34b254d1fc64d8cdf2dd7260a9e057770b9d5cf2f92c9cee71b",
+      "docx_sha256": "1e90e2f230a4dc6577ca62ad306b2160d4f5724d453ebbaf9950b561cd8f01d1"
     },
     "main_working_paper": {
       "pdf": "downloads/main_working_paper.pdf",
       "docx": "downloads/main_working_paper.docx",
-      "pages": 8,
-      "pdf_sha256": "0fa7f349c387430e2455ab1f86fd07af7188562cc52eedb8c4f1d71856a81848",
-      "docx_sha256": "5e203a4fcecf2d00b7514d8f1912830d40171c46f7ee4cf60cd62f6cba47d317"
+      "pages": 9,
+      "pdf_sha256": "2fa1e89e58291e14807c9b16a5fae873f0261de10d935af1fdf03dd8d2b3ca00",
+      "docx_sha256": "51d68a081a6cec74ffd2c118d4b97c1f28590de923e6007cb0f30390449dfa9b"
     },
     "technical_appendix": {
       "pdf": "downloads/technical_appendix.pdf",
       "docx": "downloads/technical_appendix.docx",
-      "pages": 6,
-      "pdf_sha256": "325ec08f267ced544476ec60f86a5c46b4ee60d8fb95a778d3b573ad3053ba5a",
-      "docx_sha256": "44b282a316a98b0afd2bbf6109d4fcf914e3643d2d5ccb7539932d5d4d9f1b1f"
+      "pages": 7,
+      "pdf_sha256": "1766cbc315f47fc1d8868c7be604ed49f86f75f318224f94e17f538b9fdda65f",
+      "docx_sha256": "b5880ef5511920a03e7b6d13994eb8832d6be72e85e454c25e5d55476dd8a6af"
     }
   }
 }

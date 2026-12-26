@@ -47,12 +47,14 @@ table { font-size: 8.5pt; margin: 0.25em 0 0.45em 0; }
 </head>
 <body>
 
-<p class="kicker">Massachusetts Housing Economics Lab · Executive Research Brief · v6.0.0</p>
-<h1>Housing affordability across 351 Massachusetts municipalities</h1>
+<p class="kicker">Massachusetts Housing Economics Lab · Executive Research Brief · v7.0.0</p>
+<h1>Rents, multifamily permits, and what municipal data can identify</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
 wilfredassolloh@gmail.com · 26 December 2026</p>
-<p>This brief reports observed municipal housing statistics and separately labeled hypothetical
-equilibrium scenarios. Every figure is taken from the verified processed files in this repository.</p>
+<p>Central question: what explains municipal rental prices and multifamily housing supply across
+Massachusetts’ 351 municipalities, and what do spatial spillovers, ACS measurement error, and the
+MBTA Communities Act reveal about what municipal public data can and cannot causally identify?
+Every figure is taken from the verified processed files in this repository.</p>
 <h2>Observed Massachusetts evidence</h2>
 <div class="observed">
 <p>The ACS 2020–2024 statewide median gross rent is $1,762
@@ -70,8 +72,18 @@ ACS median gross rent is missing for 18 municipalities; those values are not imp
 <tr><td>Moran’s I, baseline OLS residuals</td><td>0.160</td><td>permutation p=0.001</td></tr>
 <tr><td>SAR ρ / SEM λ</td><td>0.398 / 0.374</td><td>exact log-determinant MLE</td></tr>
 <tr><td>First-difference Δln(income)</td><td>-0.064</td><td>[-0.263, 0.135]; p=0.527</td></tr>
+<tr><td>ln(income), HC3 SE</td><td>0.452</td><td>HC3 SE 0.045</td></tr>
+<tr><td>ln(income), Conley 30 km SE</td><td>0.452</td><td>SE 0.046; CI [0.361, 0.543]</td></tr>
+<tr><td>Section 3A DiD, asinh(5+ permits)</td><td>-0.064</td><td>clustered p=0.636; 177 vs 174 towns</td></tr>
+<tr><td>ACS reliability, ln(renter income) / first difference</td><td>0.444 / -0.044</td><td>λ = 1 − noise variance / observed variance</td></tr>
 </tbody>
 </table>
+<p>The Section 3A multifamily permit estimate is statistically indistinguishable from zero. Compliance deadlines
+run from December 2023 to December 2025, and permits can lag zoning, so 2015–2024 permits are an early supply
+indicator rather than a completed-rent outcome. The multifamily event-study pre-trend test has
+F=2.30 and p=0.806.
+Cross-sectional SIMEX extrapolation moves the naive coefficient from 0.523 to
+0.813. First-difference reliability is too low for SIMEX extrapolation to be treated as reliable.</p>
 <p>The first-difference income coefficient is imprecise. Within-municipality variance of Δln(income) is
 0.0189, close to the ACS MOE noise
 approximation 0.0167.
@@ -125,7 +137,7 @@ These bands describe simulated elasticity uncertainty, not regression confidence
 <a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/downloads/main_working_paper.pdf">Main working paper</a> ·
 <a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/downloads/technical_appendix.pdf">Technical appendix</a> ·
 <a href="https://github.com/Wilfred1x/massachusetts-housing-economics-lab">GitHub repository</a> ·
-<a href="https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v6.0.0">v6.0.0 release</a>
+<a href="https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v7.0.0">v7.0.0 release</a>
 </p>
 <p class="small">AI-assisted tools were used during project development, including programming, debugging, statistical implementation, cross-checking numerical results, and document preparation.</p>
 
