@@ -1,0 +1,685 @@
+{
+  "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "bps_coverage": {
+    "2015": {
+      "matched_municipalities": 351,
+      "name_matches": 13,
+      "unmatched_count": 0
+    },
+    "2016": {
+      "matched_municipalities": 351,
+      "name_matches": 13,
+      "unmatched_count": 0
+    },
+    "2017": {
+      "matched_municipalities": 351,
+      "name_matches": 13,
+      "unmatched_count": 0
+    },
+    "2018": {
+      "matched_municipalities": 351,
+      "name_matches": 12,
+      "unmatched_count": 0
+    },
+    "2019": {
+      "matched_municipalities": 351,
+      "name_matches": 10,
+      "unmatched_count": 0
+    },
+    "2020": {
+      "matched_municipalities": 351,
+      "name_matches": 9,
+      "unmatched_count": 0
+    },
+    "2021": {
+      "matched_municipalities": 351,
+      "name_matches": 8,
+      "unmatched_count": 0
+    },
+    "2022": {
+      "matched_municipalities": 351,
+      "name_matches": 8,
+      "unmatched_count": 0
+    },
+    "2023": {
+      "matched_municipalities": 351,
+      "name_matches": 8,
+      "unmatched_count": 0
+    },
+    "2024": {
+      "matched_municipalities": 351,
+      "name_matches": 4,
+      "unmatched_count": 0
+    }
+  },
+  "n_section_3a": 177,
+  "n_not_section_3a": 174,
+  "did": {
+    "section_3a_vs_not__asinh_multifamily": {
+      "nobs": 3510,
+      "n_municipalities": 351,
+      "outcome": "asinh_multifamily",
+      "coefficient": {
+        "term": "treat_post",
+        "coef": -0.06420892988705985,
+        "cluster_se": 0.13576382713573001,
+        "ci95_low": -0.3303011414764124,
+        "ci95_high": 0.2018832817022927,
+        "p_value": 0.6362518584049399,
+        "conley_30km_se": 0.13773049623561678,
+        "conley_30km_ci95_low": -0.33416070250886876,
+        "conley_30km_ci95_high": 0.20574284273474908
+      },
+      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+    },
+    "rapid_transit_vs_not_3a__asinh_multifamily": {
+      "nobs": 1860,
+      "n_municipalities": 186,
+      "outcome": "asinh_multifamily",
+      "coefficient": {
+        "term": "treat_post",
+        "coef": 0.7086628856303337,
+        "cluster_se": 0.585064367448438,
+        "ci95_low": -0.43804220320631326,
+        "ci95_high": 1.8553679744669807,
+        "p_value": 0.2257972014557429,
+        "conley_30km_se": 0.3304135119938725,
+        "conley_30km_ci95_low": 0.06105240212234375,
+        "conley_30km_ci95_high": 1.3562733691383237
+      },
+      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+    },
+    "rapid_transit_vs_adjacent_small__asinh_multifamily": {
+      "nobs": 470,
+      "n_municipalities": 47,
+      "outcome": "asinh_multifamily",
+      "coefficient": {
+        "term": "treat_post",
+        "coef": 0.5925584049247044,
+        "cluster_se": 0.6496071936427438,
+        "ci95_low": -0.6806482987132103,
+        "ci95_high": 1.865765108562619,
+        "p_value": 0.3616742013354798,
+        "conley_30km_se": 0.4044101906097146,
+        "conley_30km_ci95_low": -0.20008556867033633,
+        "conley_30km_ci95_high": 1.385202378519745
+      },
+      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+    },
+    "section_3a_within_35_miles__asinh_multifamily": {
+      "nobs": 1610,
+      "n_municipalities": 161,
+      "outcome": "asinh_multifamily",
+      "coefficient": {
+        "term": "treat_post",
+        "coef": -0.15360341362525404,
+        "cluster_se": 0.2563309035837377,
+        "ci95_low": -0.6560027527739891,
+        "ci95_high": 0.348795925523481,
+        "p_value": 0.5490136770093741,
+        "conley_30km_se": 0.2563159474437651,
+        "conley_30km_ci95_low": -0.6559826706150336,
+        "conley_30km_ci95_high": 0.34877584336452555
+      },
+      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+    },
+    "section_3a_vs_not__multifamily_per_1k_stock": {
+      "nobs": 3510,
+      "n_municipalities": 351,
+      "outcome": "multifamily_per_1k_stock",
+      "coefficient": {
+        "term": "treat_post",
+        "coef": -0.32037275902862816,
+        "cluster_se": 0.5193794156961101,
+        "ci95_low": -1.3383377081044614,
+        "ci95_high": 0.697592190047205,
+        "p_value": 0.5373418400234016,
+        "conley_30km_se": 0.6133738099112067,
+        "conley_30km_ci95_low": -1.5225854264545933,
+        "conley_30km_ci95_high": 0.8818399083973371
+      },
+      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+    },
+    "rapid_transit_vs_not_3a__multifamily_per_1k_stock": {
+      "nobs": 1860,
+      "n_municipalities": 186,
+      "outcome": "multifamily_per_1k_stock",
+      "coefficient": {
+        "term": "treat_post",
+        "coef": -0.9533249082063653,
+        "cluster_se": 2.2594107517944426,
+        "ci95_low": -5.381688608006041,
+        "ci95_high": 3.4750387915933096,
+        "p_value": 0.6730723225099607,
+        "conley_30km_se": 1.3623515380592726,
+        "conley_30km_ci95_low": -3.6235339228025394,
+        "conley_30km_ci95_high": 1.716884106389809
+      },
+      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+    },
+    "rapid_transit_vs_adjacent_small__multifamily_per_1k_stock": {
+      "nobs": 470,
+      "n_municipalities": 47,
+      "outcome": "multifamily_per_1k_stock",
+      "coefficient": {
+        "term": "treat_post",
+        "coef": -1.4010201810520715,
+        "cluster_se": 2.617186146345001,
+        "ci95_low": -6.530610768725449,
+        "ci95_high": 3.7285704066213055,
+        "p_value": 0.5924317442097862,
+        "conley_30km_se": 1.9118876832490186,
+        "conley_30km_ci95_low": -5.148320040220147,
+        "conley_30km_ci95_high": 2.3462796781160047
+      },
+      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+    },
+    "section_3a_within_35_miles__multifamily_per_1k_stock": {
+      "nobs": 1610,
+      "n_municipalities": 161,
+      "outcome": "multifamily_per_1k_stock",
+      "coefficient": {
+        "term": "treat_post",
+        "coef": -2.124443926843873,
+        "cluster_se": 2.4334113517476235,
+        "ci95_low": -6.893842535840144,
+        "ci95_high": 2.644954682152398,
+        "p_value": 0.38264609568715446,
+        "conley_30km_se": 2.008917115350859,
+        "conley_30km_ci95_low": -6.061921472931557,
+        "conley_30km_ci95_high": 1.8130336192438103
+      },
+      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+    },
+    "section_3a_vs_not__asinh_total": {
+      "nobs": 3510,
+      "n_municipalities": 351,
+      "outcome": "asinh_total",
+      "coefficient": {
+        "term": "treat_post",
+        "coef": -0.3066916721163436,
+        "cluster_se": 0.08509185945618714,
+        "ci95_low": -0.47346865202801447,
+        "ci95_high": -0.1399146922046728,
+        "p_value": 0.0003130649972835996,
+        "conley_30km_se": 0.09048192531691189,
+        "conley_30km_ci95_low": -0.48403624573749093,
+        "conley_30km_ci95_high": -0.12934709849519632
+      },
+      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+    },
+    "rapid_transit_vs_not_3a__asinh_total": {
+      "nobs": 1860,
+      "n_municipalities": 186,
+      "outcome": "asinh_total",
+      "coefficient": {
+        "term": "treat_post",
+        "coef": 0.3528323903783196,
+        "cluster_se": 0.37244102185550826,
+        "ci95_low": -0.37713859882377176,
+        "ci95_high": 1.0828033795804108,
+        "p_value": 0.3434599292640105,
+        "conley_30km_se": 0.18826788859681173,
+        "conley_30km_ci95_low": -0.016172671271431405,
+        "conley_30km_ci95_high": 0.7218374520280706
+      },
+      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+    },
+    "rapid_transit_vs_adjacent_small__asinh_total": {
+      "nobs": 470,
+      "n_municipalities": 47,
+      "outcome": "asinh_total",
+      "coefficient": {
+        "term": "treat_post",
+        "coef": 0.8493778925670619,
+        "cluster_se": 0.43965753422438264,
+        "ci95_low": -0.012335040044414325,
+        "ci95_high": 1.711090825178538,
+        "p_value": 0.05337086642360137,
+        "conley_30km_se": 0.28457612292696755,
+        "conley_30km_ci95_low": 0.29160869163020553,
+        "conley_30km_ci95_high": 1.407147093503918
+      },
+      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+    },
+    "section_3a_within_35_miles__asinh_total": {
+      "nobs": 1610,
+      "n_municipalities": 161,
+      "outcome": "asinh_total",
+      "coefficient": {
+        "term": "treat_post",
+        "coef": 0.01838234629454343,
+        "cluster_se": 0.201247494426523,
+        "ci95_low": -0.3760554947603669,
+        "ci95_high": 0.4128201873494538,
+        "p_value": 0.9272208555252289,
+        "conley_30km_se": 0.13238919487749432,
+        "conley_30km_ci95_low": -0.24110047566534543,
+        "conley_30km_ci95_high": 0.2778651682544323
+      },
+      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+    }
+  },
+  "event_study": {
+    "asinh_multifamily": {
+      "outcome": "asinh_multifamily",
+      "base_year": 2020,
+      "nobs": 3510,
+      "coefficients": [
+        {
+          "year": 2015,
+          "coef": -0.25051046456749804,
+          "cluster_se": 0.2121774630689807,
+          "ci95_low": -0.6663706505137776,
+          "ci95_high": 0.1653497213787815,
+          "p_value": 0.23773590539749512,
+          "base": false
+        },
+        {
+          "year": 2016,
+          "coef": -0.05745514179543999,
+          "cluster_se": 0.2111597827720983,
+          "ci95_low": -0.471320711012054,
+          "ci95_high": 0.35641042742117407,
+          "p_value": 0.7855503551094075,
+          "base": false
+        },
+        {
+          "year": 2017,
+          "coef": -0.19072432767665742,
+          "cluster_se": 0.19280099609326812,
+          "ci95_low": -0.5686073362029106,
+          "ci95_high": 0.18715868084959575,
+          "p_value": 0.3225511353137752,
+          "base": false
+        },
+        {
+          "year": 2018,
+          "coef": -0.1522968605234217,
+          "cluster_se": 0.1850591101030179,
+          "ci95_low": -0.5150060513363692,
+          "ci95_high": 0.21041233028952586,
+          "p_value": 0.4105288498435439,
+          "base": false
+        },
+        {
+          "year": 2019,
+          "coef": -0.07468882265711142,
+          "cluster_se": 0.14178677110605672,
+          "ci95_low": -0.35258578750920694,
+          "ci95_high": 0.20320814219498412,
+          "p_value": 0.5983542723354369,
+          "base": false
+        },
+        {
+          "year": 2020,
+          "coef": 0.0,
+          "cluster_se": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "base": true
+        },
+        {
+          "year": 2021,
+          "coef": -0.0907397999016941,
+          "cluster_se": 0.16352995526354444,
+          "ci95_low": -0.4112526226116875,
+          "ci95_high": 0.22977302280829925,
+          "p_value": 0.578975494760567,
+          "base": false
+        },
+        {
+          "year": 2022,
+          "coef": -0.17123371900841905,
+          "cluster_se": 0.1813217815618902,
+          "ci95_low": -0.5266178804823627,
+          "ci95_high": 0.18415044246552453,
+          "p_value": 0.3449837950559954,
+          "base": false
+        },
+        {
+          "year": 2023,
+          "coef": -0.1571783846801932,
+          "cluster_se": 0.2015378931943191,
+          "ci95_low": -0.5521853968611388,
+          "ci95_high": 0.23782862750075232,
+          "p_value": 0.4354527125224775,
+          "base": false
+        },
+        {
+          "year": 2024,
+          "coef": -0.3214675607714748,
+          "cluster_se": 0.21656126418179658,
+          "ci95_low": -0.7459198390142601,
+          "ci95_high": 0.1029847174713105,
+          "p_value": 0.1376979128866035,
+          "base": false
+        }
+      ],
+      "pretrend_f": 2.3043574019793707,
+      "pretrend_p": 0.8056266736106893,
+      "pretrend_df": 5,
+      "motivation": "The event study tests whether Section 3A communities and other municipalities had parallel permit paths before the January 2021 enactment, and how gaps evolved afterward."
+    },
+    "multifamily_per_1k_stock": {
+      "outcome": "multifamily_per_1k_stock",
+      "base_year": 2020,
+      "nobs": 3510,
+      "coefficients": [
+        {
+          "year": 2015,
+          "coef": 1.148220839275501,
+          "cluster_se": 1.1725413746833553,
+          "ci95_low": -1.1499180254869605,
+          "ci95_high": 3.4463597040379623,
+          "p_value": 0.3274523832253541,
+          "base": false
+        },
+        {
+          "year": 2016,
+          "coef": 1.592996803173921,
+          "cluster_se": 1.2057071625210771,
+          "ci95_low": -0.770145811269372,
+          "ci95_high": 3.956139417617214,
+          "p_value": 0.1864301245528467,
+          "base": false
+        },
+        {
+          "year": 2017,
+          "coef": 0.8382972271160575,
+          "cluster_se": 1.0239353993934244,
+          "ci95_low": -1.1685792781906903,
+          "ci95_high": 2.845173732422805,
+          "p_value": 0.41295686338411874,
+          "base": false
+        },
+        {
+          "year": 2018,
+          "coef": 1.1330427598211683,
+          "cluster_se": 1.1365016478254473,
+          "ci95_low": -1.0944595382871327,
+          "ci95_high": 3.3605450579294693,
+          "p_value": 0.31878560161928127,
+          "base": false
+        },
+        {
+          "year": 2019,
+          "coef": -0.045787505026740206,
+          "cluster_se": 0.5692087536109437,
+          "ci95_low": -1.1614161617891232,
+          "ci95_high": 1.0698411517356428,
+          "p_value": 0.9358868215032812,
+          "base": false
+        },
+        {
+          "year": 2020,
+          "coef": 0.0,
+          "cluster_se": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "base": true
+        },
+        {
+          "year": 2021,
+          "coef": 0.43939860007560805,
+          "cluster_se": 0.6353339915923454,
+          "ci95_low": -0.8058331415994624,
+          "ci95_high": 1.6846303417506785,
+          "p_value": 0.489186968368436,
+          "base": false
+        },
+        {
+          "year": 2022,
+          "coef": 0.6345639306017449,
+          "cluster_se": 1.002983990693431,
+          "ci95_low": -1.3312485682276365,
+          "ci95_high": 2.6003764294311265,
+          "p_value": 0.5269452252419806,
+          "base": false
+        },
+        {
+          "year": 2023,
+          "coef": 0.7194098031567435,
+          "cluster_se": 1.1086372056659601,
+          "ci95_low": -1.453479191869663,
+          "ci95_high": 2.89229879818315,
+          "p_value": 0.516394198617351,
+          "base": false
+        },
+        {
+          "year": 2024,
+          "coef": 0.03631671295783082,
+          "cluster_se": 1.314132016193092,
+          "ci95_low": -2.5393347097116368,
+          "ci95_high": 2.6119681356272983,
+          "p_value": 0.9779528568681548,
+          "base": false
+        }
+      ],
+      "pretrend_f": 2.2125421075830167,
+      "pretrend_p": 0.8190222870748762,
+      "pretrend_df": 5,
+      "motivation": "The event study tests whether Section 3A communities and other municipalities had parallel permit paths before the January 2021 enactment, and how gaps evolved afterward."
+    },
+    "asinh_total": {
+      "outcome": "asinh_total",
+      "base_year": 2020,
+      "nobs": 3510,
+      "coefficients": [
+        {
+          "year": 2015,
+          "coef": 0.13997350570517508,
+          "cluster_se": 0.1259547512242822,
+          "ci95_low": -0.10689327037612031,
+          "ci95_high": 0.38684028178647045,
+          "p_value": 0.26643927128113576,
+          "base": false
+        },
+        {
+          "year": 2016,
+          "coef": 0.27146900161397775,
+          "cluster_se": 0.11937089445512412,
+          "ci95_low": 0.037506347679602425,
+          "ci95_high": 0.5054316555483531,
+          "p_value": 0.02295612242441386,
+          "base": false
+        },
+        {
+          "year": 2017,
+          "coef": 0.11171121456528159,
+          "cluster_se": 0.11750930746778149,
+          "ci95_low": -0.11860279591981375,
+          "ci95_high": 0.3420252250503769,
+          "p_value": 0.3417777935123082,
+          "base": false
+        },
+        {
+          "year": 2018,
+          "coef": 0.07508869026025944,
+          "cluster_se": 0.1188918499429302,
+          "ci95_low": -0.15793505368322425,
+          "ci95_high": 0.3081124342037431,
+          "p_value": 0.5276669900808771,
+          "base": false
+        },
+        {
+          "year": 2019,
+          "coef": 0.0018819790900124022,
+          "cluster_se": 0.0878290699784336,
+          "ci95_low": -0.17025983486336554,
+          "ci95_high": 0.17402379304339033,
+          "p_value": 0.9829044397455807,
+          "base": false
+        },
+        {
+          "year": 2020,
+          "coef": 0.0,
+          "cluster_se": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.0,
+          "base": true
+        },
+        {
+          "year": 2021,
+          "coef": -0.09470093431476244,
+          "cluster_se": 0.10023825212390278,
+          "ci95_low": -0.29116429835085744,
+          "ci95_high": 0.10176242972133258,
+          "p_value": 0.3447822159654379,
+          "base": false
+        },
+        {
+          "year": 2022,
+          "coef": -0.12502931736745865,
+          "cluster_se": 0.10608598649705228,
+          "ci95_low": -0.3329540301660836,
+          "ci95_high": 0.08289539543116631,
+          "p_value": 0.23857110978933194,
+          "base": false
+        },
+        {
+          "year": 2023,
+          "coef": -0.24006209684718693,
+          "cluster_se": 0.14437997674551425,
+          "ci95_low": -0.5230416513571254,
+          "ci95_high": 0.04291745766275151,
+          "p_value": 0.09637040836420761,
+          "base": false
+        },
+        {
+          "year": 2024,
+          "coef": -0.3668914124463494,
+          "cluster_se": 0.1454604438773804,
+          "ci95_low": -0.6519886436212248,
+          "ci95_high": -0.08179418127147398,
+          "p_value": 0.011659812490073558,
+          "base": false
+        }
+      ],
+      "pretrend_f": 6.330598693486045,
+      "pretrend_p": 0.27536604195512154,
+      "pretrend_df": 5,
+      "motivation": "The event study tests whether Section 3A communities and other municipalities had parallel permit paths before the January 2021 enactment, and how gaps evolved afterward."
+    }
+  },
+  "event_study_rapid_transit": {
+    "outcome": "asinh_multifamily",
+    "base_year": 2020,
+    "nobs": 1860,
+    "coefficients": [
+      {
+        "year": 2015,
+        "coef": -0.17429028255499418,
+        "cluster_se": 0.8510862113252035,
+        "ci95_low": -1.8423886044910385,
+        "ci95_high": 1.4938080393810502,
+        "p_value": 0.8377395627366222,
+        "base": false
+      },
+      {
+        "year": 2016,
+        "coef": -0.7926044990790712,
+        "cluster_se": 0.8537762748311623,
+        "ci95_low": -2.4659752486029203,
+        "ci95_high": 0.8807662504447779,
+        "p_value": 0.3532252595696356,
+        "base": false
+      },
+      {
+        "year": 2017,
+        "coef": -1.3303911957668735,
+        "cluster_se": 0.7515303132974404,
+        "ci95_low": -2.8033635431199597,
+        "ci95_high": 0.14258115158621298,
+        "p_value": 0.07668668680826346,
+        "base": false
+      },
+      {
+        "year": 2018,
+        "coef": -0.981838089281434,
+        "cluster_se": 0.5141160241509689,
+        "ci95_low": -1.9894869804922577,
+        "ci95_high": 0.02581080192938967,
+        "p_value": 0.05616415400367043,
+        "base": false
+      },
+      {
+        "year": 2019,
+        "coef": -0.2711772048620899,
+        "cluster_se": 0.4609625426978238,
+        "ci95_low": -1.1746471867718313,
+        "ci95_high": 0.6322927770476516,
+        "p_value": 0.55634122259081,
+        "base": false
+      },
+      {
+        "year": 2020,
+        "coef": 0.0,
+        "cluster_se": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "base": true
+      },
+      {
+        "year": 2021,
+        "coef": 0.02965012076657947,
+        "cluster_se": 0.36833018520261457,
+        "ci95_low": -0.692263776649513,
+        "ci95_high": 0.7515640181826719,
+        "p_value": 0.9358405876224721,
+        "base": false
+      },
+      {
+        "year": 2022,
+        "coef": 0.09532272827770905,
+        "cluster_se": 0.8311803343861497,
+        "ci95_low": -1.5337607917771034,
+        "ci95_high": 1.7244062483325213,
+        "p_value": 0.9086959370280088,
+        "base": false
+      },
+      {
+        "year": 2023,
+        "coef": 0.1594738552702154,
+        "cluster_se": 0.9248684639457304,
+        "ci95_low": -1.6532350245002978,
+        "ci95_high": 1.9721827350407284,
+        "p_value": 0.8631005206279067,
+        "base": false
+      },
+      {
+        "year": 2024,
+        "coef": 0.34579015593812656,
+        "cluster_se": 0.9583836405564766,
+        "ci95_low": -1.532607262924948,
+        "ci95_high": 2.2241875748012014,
+        "p_value": 0.7182447984625561,
+        "base": false
+      }
+    ],
+    "pretrend_f": 20.18603871148352,
+    "pretrend_p": 0.001153141667829889,
+    "pretrend_df": 5,
+    "motivation": "The event study tests whether Section 3A communities and other municipalities had parallel permit paths before the January 2021 enactment, and how gaps evolved afterward."
+  },
+  "identification_limits": [
+    "Section 3A was enacted in January 2021, but compliance deadlines run from December 2023 to December 2025.",
+    "Municipal zoning changes can precede or lag permit issuance, so annual permits are an early supply indicator rather than a completed-rent outcome.",
+    "Anticipation before formal compliance deadlines can contaminate pre-deadline years.",
+    "Staggered deadlines mean a single post indicator does not match every community's legal compliance date.",
+    "Boston is exempt from Section 3A and is included among the 174 municipalities not classified as Section 3A communities."
+  ],
+  "panel_rows": 3510,
+  "unused_non_3a_rows": 1740
+}

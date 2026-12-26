@@ -60,6 +60,8 @@ def build_data_dictionary() -> dict[str, Any]:
         ("bps_2020_2024_units_total", "Sum of BPS imputed residential permit units, 2020-2024", "housing units", "U.S. Census Bureau", "BPS annual place files ne2020a-ne2024a", "https://www2.census.gov/econ/bps/Place/Northeast%20Region/"),
         ("permits_per_1k_beginning_stock", "2020-2024 permits per 1,000 beginning-period housing units", "permits per 1,000 units", "Derived", "bps_2020_2024_units_total / ACS 2019 B25001_001E * 1000", "https://www2.census.gov/econ/bps/Place/Northeast%20Region/"),
         ("median_gross_rent_cv", "Coefficient of variation for median gross rent", "ratio", "Derived from ACS MOE", " (B25064_001M / 1.645) / B25064_001E", "https://www.census.gov/programs-surveys/acs/technical-documentation.html"),
+        ("mbta_category", "MBTA Communities Section 3A statutory category", "category", "Massachusetts EOHLC", "760 CMR 72 community category table, as of 2025-01-14", "https://www.mass.gov/doc/section-3a-regulations-community-categories-and-reqs/download"),
+        ("bps_multifamily_units", "BPS imputed 5+ unit residential permits", "housing units", "U.S. Census Bureau", "BPS annual place files ne2015a-ne2024a", "https://www2.census.gov/econ/bps/Place/Northeast%20Region/"),
     ]
     return {
         "dataset_version": DATASET_VERSION,

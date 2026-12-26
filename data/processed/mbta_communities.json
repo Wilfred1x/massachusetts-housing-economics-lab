@@ -1,0 +1,1264 @@
+{
+  "classification": {
+    "n_section_3a": 177,
+    "n_not_section_3a": 174,
+    "boston_exempt_note": "Boston is served by the MBTA but is exempt from the Zoning Act, including Section 3A. Boston is therefore not in the official 177-community table and is included in the 174 municipalities that are not Section 3A communities.",
+    "unmatched_official_names": [],
+    "category_counts": {
+      "Commuter Rail": 72,
+      "Adjacent Community": 58,
+      "Adjacent Small Town": 35,
+      "Rapid Transit": 12
+    },
+    "source": {
+      "category_pdf_mass_gov": "https://www.mass.gov/doc/section-3a-regulations-community-categories-and-reqs/download",
+      "category_pdf_archive": "https://web.archive.org/web/20250907020413/https://www.mass.gov/doc/section-3a-regulations-community-categories-and-reqs/download",
+      "compliance_csv_mass_gov": "https://www.mass.gov/files/csv/2026-03/Compliance%20Status%20Sheet%20as%20of%203-20-26.csv",
+      "compliance_csv_archive": "https://web.archive.org/web/20260321220405/https://www.mass.gov/files/csv/2026-03/Compliance%20Status%20Sheet%20as%20of%203-20-26.csv",
+      "document_date": "2025-01-14",
+      "retrieval_date": "2026-12-26",
+      "n_communities": 177
+    }
+  },
+  "municipalities": [
+    {
+      "geoid": "2500107175",
+      "name": "Bourne",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2500502690",
+      "name": "Attleboro",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500505280",
+      "name": "Berkley",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500520100",
+      "name": "Easton",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500523000",
+      "name": "Fall River",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500525240",
+      "name": "Freetown",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2500538225",
+      "name": "Mansfield",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500545000",
+      "name": "New Bedford",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500546598",
+      "name": "North Attleborough Town",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500549970",
+      "name": "Norton",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500556060",
+      "name": "Raynham",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500556375",
+      "name": "Rehoboth",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Noncompliant"
+    },
+    {
+      "geoid": "2500560645",
+      "name": "Seekonk",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500569170",
+      "name": "Taunton",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500901185",
+      "name": "Amesbury",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500901465",
+      "name": "Andover",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500905595",
+      "name": "Beverly",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500907420",
+      "name": "Boxford",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2500916250",
+      "name": "Danvers",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500921850",
+      "name": "Essex",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500925625",
+      "name": "Georgetown",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500926150",
+      "name": "Gloucester",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500927620",
+      "name": "Groveland",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500927900",
+      "name": "Hamilton",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500929405",
+      "name": "Haverhill",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500932310",
+      "name": "Ipswich",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500934550",
+      "name": "Lawrence",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500937490",
+      "name": "Lynn",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500937560",
+      "name": "Lynnfield",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500937995",
+      "name": "Manchester-by-the-Sea",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500938400",
+      "name": "Marblehead",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Noncompliant"
+    },
+    {
+      "geoid": "2500940430",
+      "name": "Merrimac",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500940675",
+      "name": "Methuen",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500941095",
+      "name": "Middleton",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Noncompliant"
+    },
+    {
+      "geoid": "2500943580",
+      "name": "Nahant",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500945175",
+      "name": "Newbury",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500945245",
+      "name": "Newburyport",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500946365",
+      "name": "North Andover",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500952490",
+      "name": "Peabody",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500957880",
+      "name": "Rockport",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500958405",
+      "name": "Rowley",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2500959105",
+      "name": "Salem",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500959245",
+      "name": "Salisbury",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500960015",
+      "name": "Saugus",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500968645",
+      "name": "Swampscott",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500970150",
+      "name": "Topsfield",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2500974595",
+      "name": "Wenham",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2500977150",
+      "name": "West Newbury",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501700380",
+      "name": "Acton",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501701605",
+      "name": "Arlington",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501701955",
+      "name": "Ashby",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501702130",
+      "name": "Ashland",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501703005",
+      "name": "Ayer",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501704615",
+      "name": "Bedford",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501705070",
+      "name": "Belmont",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501705805",
+      "name": "Billerica",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501707350",
+      "name": "Boxborough",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2501709840",
+      "name": "Burlington",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501711000",
+      "name": "Cambridge",
+      "mbta_category": "Rapid Transit",
+      "compliance_deadline": "2023-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501711525",
+      "name": "Carlisle",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501713135",
+      "name": "Chelmsford",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501715060",
+      "name": "Concord",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Conditional Compliance"
+    },
+    {
+      "geoid": "2501717475",
+      "name": "Dracut",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Noncompliant"
+    },
+    {
+      "geoid": "2501721990",
+      "name": "Everett",
+      "mbta_category": "Rapid Transit",
+      "compliance_deadline": "2023-12-31",
+      "compliance_status": "Conditional Compliance"
+    },
+    {
+      "geoid": "2501724960",
+      "name": "Framingham",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501727480",
+      "name": "Groton",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501730700",
+      "name": "Holliston",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501731085",
+      "name": "Hopkinton",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Conditional Compliance"
+    },
+    {
+      "geoid": "2501735215",
+      "name": "Lexington",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501735425",
+      "name": "Lincoln",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501735950",
+      "name": "Littleton",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501737000",
+      "name": "Lowell",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501737875",
+      "name": "Malden",
+      "mbta_category": "Rapid Transit",
+      "compliance_deadline": "2023-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501738715",
+      "name": "Marlborough",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501739625",
+      "name": "Maynard",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501739835",
+      "name": "Medford",
+      "mbta_category": "Rapid Transit",
+      "compliance_deadline": "2023-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501740115",
+      "name": "Melrose",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501743895",
+      "name": "Natick",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501745560",
+      "name": "Newton",
+      "mbta_category": "Rapid Transit",
+      "compliance_deadline": "2023-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501748955",
+      "name": "North Reading",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501756130",
+      "name": "Reading",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501761380",
+      "name": "Sherborn",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501761590",
+      "name": "Shirley",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501762535",
+      "name": "Somerville",
+      "mbta_category": "Rapid Transit",
+      "compliance_deadline": "2023-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501767665",
+      "name": "Stoneham",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501768050",
+      "name": "Stow",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501768260",
+      "name": "Sudbury",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501769415",
+      "name": "Tewksbury",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Noncompliant"
+    },
+    {
+      "geoid": "2501770360",
+      "name": "Townsend",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501771025",
+      "name": "Tyngsborough",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501772215",
+      "name": "Wakefield",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501772600",
+      "name": "Waltham",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501773405",
+      "name": "Watertown",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501773790",
+      "name": "Wayland",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501776135",
+      "name": "Westford",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501777255",
+      "name": "Weston",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501780230",
+      "name": "Wilmington",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Noncompliant"
+    },
+    {
+      "geoid": "2501780510",
+      "name": "Winchester",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2501781035",
+      "name": "Woburn",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2502104930",
+      "name": "Bellingham",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502107740",
+      "name": "Braintree Town",
+      "mbta_category": "Rapid Transit",
+      "compliance_deadline": "2023-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502109175",
+      "name": "Brookline",
+      "mbta_category": "Rapid Transit",
+      "compliance_deadline": "2023-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502111315",
+      "name": "Canton",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502114640",
+      "name": "Cohasset",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502116495",
+      "name": "Dedham",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502117405",
+      "name": "Dover",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502124820",
+      "name": "Foxborough",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502125172",
+      "name": "Franklin Town",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Conditional Compliance"
+    },
+    {
+      "geoid": "2502130455",
+      "name": "Holbrook",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2502139765",
+      "name": "Medfield",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502139975",
+      "name": "Medway",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502141515",
+      "name": "Millis",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502141690",
+      "name": "Milton",
+      "mbta_category": "Rapid Transit",
+      "compliance_deadline": "2023-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502144105",
+      "name": "Needham",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502146050",
+      "name": "Norfolk",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502150250",
+      "name": "Norwood",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502155745",
+      "name": "Quincy",
+      "mbta_category": "Rapid Transit",
+      "compliance_deadline": "2023-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502156000",
+      "name": "Randolph Town",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502160785",
+      "name": "Sharon",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502167945",
+      "name": "Stoughton",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502172495",
+      "name": "Walpole",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502174175",
+      "name": "Wellesley",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502178690",
+      "name": "Westwood",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502178972",
+      "name": "Weymouth Town",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502182315",
+      "name": "Wrentham",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502300170",
+      "name": "Abington",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502308130",
+      "name": "Bridgewater Town",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Conditional Compliance"
+    },
+    {
+      "geoid": "2502309000",
+      "name": "Brockton",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502311665",
+      "name": "Carver",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Noncompliant"
+    },
+    {
+      "geoid": "2502317895",
+      "name": "Duxbury",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502318455",
+      "name": "East Bridgewater",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Noncompliant"
+    },
+    {
+      "geoid": "2502327795",
+      "name": "Halifax",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Noncompliant"
+    },
+    {
+      "geoid": "2502328285",
+      "name": "Hanover",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502328495",
+      "name": "Hanson",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502330210",
+      "name": "Hingham",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502331645",
+      "name": "Hull",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502333220",
+      "name": "Kingston",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502333920",
+      "name": "Lakeville",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502338855",
+      "name": "Marshfield",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2502340850",
+      "name": "Middleborough",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2502350145",
+      "name": "Norwell",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502352630",
+      "name": "Pembroke",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502354310",
+      "name": "Plymouth",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502354415",
+      "name": "Plympton",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502357600",
+      "name": "Rochester",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502357775",
+      "name": "Rockland",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502360330",
+      "name": "Scituate",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502372985",
+      "name": "Wareham",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2502375260",
+      "name": "West Bridgewater",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2502379530",
+      "name": "Whitman",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502513205",
+      "name": "Chelsea",
+      "mbta_category": "Rapid Transit",
+      "compliance_deadline": "2023-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502556585",
+      "name": "Revere",
+      "mbta_category": "Rapid Transit",
+      "compliance_deadline": "2023-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502581005",
+      "name": "Winthrop Town",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Noncompliant"
+    },
+    {
+      "geoid": "2502701885",
+      "name": "Ashburnham",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502702760",
+      "name": "Auburn",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2502723875",
+      "name": "Fitchburg",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502726430",
+      "name": "Grafton",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502728950",
+      "name": "Harvard",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502730560",
+      "name": "Holden",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Noncompliant"
+    },
+    {
+      "geoid": "2502734165",
+      "name": "Lancaster",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Conditional Compliance"
+    },
+    {
+      "geoid": "2502734795",
+      "name": "Leicester",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502735075",
+      "name": "Leominster",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502737420",
+      "name": "Lunenburg",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502741340",
+      "name": "Millbury",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502746820",
+      "name": "Northborough",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502746925",
+      "name": "Northbridge",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502752420",
+      "name": "Paxton",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502755395",
+      "name": "Princeton",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Interim Compliance"
+    },
+    {
+      "geoid": "2502761800",
+      "name": "Shrewsbury",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502763165",
+      "name": "Southborough",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502767385",
+      "name": "Sterling",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502768610",
+      "name": "Sutton",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502771480",
+      "name": "Upton",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502775015",
+      "name": "Westborough",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502775155",
+      "name": "West Boylston",
+      "mbta_category": "Adjacent Community",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502777010",
+      "name": "Westminster",
+      "mbta_category": "Adjacent Small Town",
+      "compliance_deadline": "2025-12-31",
+      "compliance_status": "Compliant"
+    },
+    {
+      "geoid": "2502782000",
+      "name": "Worcester",
+      "mbta_category": "Commuter Rail",
+      "compliance_deadline": "2024-12-31",
+      "compliance_status": "Compliant"
+    }
+  ]
+}

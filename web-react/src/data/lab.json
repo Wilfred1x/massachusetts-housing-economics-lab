@@ -195,7 +195,9 @@
       "population_density": 827.113705064332,
       "permits_per_1k_beginning_stock": 25.080507671907558,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.24593512942822512
+      "lisa_local_I": 0.24593512942822512,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500107175",
@@ -361,7 +363,9 @@
       "population_density": 499.75635526077286,
       "permits_per_1k_beginning_stock": 14.390348987505385,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.0712512950550476
+      "lisa_local_I": -0.0712512950550476,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2500107980",
@@ -527,7 +531,9 @@
       "population_density": 454.21623792890665,
       "permits_per_1k_beginning_stock": 12.310011305112422,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.007490696476929604
+      "lisa_local_I": 0.007490696476929604,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500112995",
@@ -693,7 +699,9 @@
       "population_density": 413.1597735232172,
       "permits_per_1k_beginning_stock": 22.76379217996786,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.05764931674145122
+      "lisa_local_I": -0.05764931674145122,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500116775",
@@ -859,7 +867,9 @@
       "population_density": 721.8945539074944,
       "permits_per_1k_beginning_stock": 21.498656333979127,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.12404896579797678
+      "lisa_local_I": -0.12404896579797678,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500119295",
@@ -1025,7 +1035,9 @@
       "population_density": 416.03222584402,
       "permits_per_1k_beginning_stock": 15.582763555414216,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.022506332761431453
+      "lisa_local_I": -0.022506332761431453,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500123105",
@@ -1191,7 +1203,9 @@
       "population_density": 749.9150878890823,
       "permits_per_1k_beginning_stock": 26.61999723667849,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.030747445141746835
+      "lisa_local_I": -0.030747445141746835,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500129020",
@@ -1357,7 +1371,9 @@
       "population_density": 651.1237697433061,
       "permits_per_1k_beginning_stock": 16.910722720831366,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.11274967287002312
+      "lisa_local_I": -0.11274967287002312,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500139100",
@@ -1523,7 +1539,9 @@
       "population_density": 657.600648626177,
       "permits_per_1k_beginning_stock": 31.344300593789544,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.11159094403172252
+      "lisa_local_I": 0.11159094403172252,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500151440",
@@ -1689,7 +1707,9 @@
       "population_density": 452.925013427929,
       "permits_per_1k_beginning_stock": 31.326566328316417,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.03444606724536881
+      "lisa_local_I": -0.03444606724536881,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500155500",
@@ -1855,7 +1875,9 @@
       "population_density": 382.9211555379946,
       "permits_per_1k_beginning_stock": 18.37606837606838,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.0020957062159611193
+      "lisa_local_I": -0.0020957062159611193,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500159735",
@@ -2021,7 +2043,9 @@
       "population_density": 478.7199538425946,
       "permits_per_1k_beginning_stock": 14.956835976711503,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.041150555314962055
+      "lisa_local_I": 0.041150555314962055,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500170605",
@@ -2187,7 +2211,9 @@
       "population_density": 81.5145114701023,
       "permits_per_1k_beginning_stock": 17.51152073732719,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500174385",
@@ -2353,7 +2379,9 @@
       "population_density": 222.60159520438904,
       "permits_per_1k_beginning_stock": 25.313763029142738,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.001100138540122227
+      "lisa_local_I": 0.001100138540122227,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500182525",
@@ -2519,7 +2547,9 @@
       "population_density": 1044.2182058389978,
       "permits_per_1k_beginning_stock": 7.667354762606901,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.05654341945618498
+      "lisa_local_I": 0.05654341945618498,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500300555",
@@ -2685,7 +2715,9 @@
       "population_density": 352.7519587504538,
       "permits_per_1k_beginning_stock": 1.3547076089410701,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 2.219933861408322
+      "lisa_local_I": 2.219933861408322,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500300975",
@@ -2851,7 +2883,9 @@
       "population_density": 37.63057242358944,
       "permits_per_1k_beginning_stock": 10.178117048346056,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.1393570514964959
+      "lisa_local_I": -0.1393570514964959,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500304545",
@@ -3017,7 +3051,9 @@
       "population_density": 42.59200146873279,
       "permits_per_1k_beginning_stock": 18.25221238938053,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.4858716465448478
+      "lisa_local_I": -0.4858716465448478,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500313345",
@@ -3183,7 +3219,9 @@
       "population_density": 119.94662816598608,
       "permits_per_1k_beginning_stock": 4.81637567730283,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500314010",
@@ -3349,7 +3387,9 @@
       "population_density": 131.3560248243625,
       "permits_per_1k_beginning_stock": 12.886597938144329,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.4458690392964781
+      "lisa_local_I": 1.4458690392964781,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500316180",
@@ -3515,7 +3555,9 @@
       "population_density": 287.364686748718,
       "permits_per_1k_beginning_stock": 2.8427037271004423,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 1.659379969476638
+      "lisa_local_I": 1.659379969476638,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500321360",
@@ -3681,7 +3723,9 @@
       "population_density": 65.89178416074121,
       "permits_per_1k_beginning_stock": 28.747433264887064,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.05349532478146789
+      "lisa_local_I": -0.05349532478146789,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500324120",
@@ -3847,7 +3891,9 @@
       "population_density": 27.422887084199438,
       "permits_per_1k_beginning_stock": 0.0,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 2.5932698832684173
+      "lisa_local_I": 2.5932698832684173,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500326815",
@@ -4013,7 +4059,9 @@
       "population_density": 160.6913171221618,
       "permits_per_1k_beginning_stock": 38.707799767171124,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.0677890121946362
+      "lisa_local_I": 0.0677890121946362,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500328180",
@@ -4179,7 +4227,9 @@
       "population_density": 21.0737269289214,
       "permits_per_1k_beginning_stock": 21.994134897360706,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.404284621803184
+      "lisa_local_I": 0.404284621803184,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500330315",
@@ -4345,7 +4395,9 @@
       "population_density": 89.67750264689964,
       "permits_per_1k_beginning_stock": 14.12180052956752,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 2.107231681768749
+      "lisa_local_I": 2.107231681768749,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500334340",
@@ -4511,7 +4563,9 @@
       "population_density": 104.94331735378096,
       "permits_per_1k_beginning_stock": 10.013351134846463,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.6174805670391964
+      "lisa_local_I": 0.6174805670391964,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500334655",
@@ -4677,7 +4731,9 @@
       "population_density": 218.73030876475318,
       "permits_per_1k_beginning_stock": 11.7820324005891,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.33003897964205037
+      "lisa_local_I": 0.33003897964205037,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500334970",
@@ -4843,7 +4899,9 @@
       "population_density": 239.38689692652812,
       "permits_per_1k_beginning_stock": 22.680412371134018,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.9720753165367357
+      "lisa_local_I": 0.9720753165367357,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500342460",
@@ -5009,7 +5067,9 @@
       "population_density": 36.08958994544871,
       "permits_per_1k_beginning_stock": 20.477815699658702,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.1010009746829826
+      "lisa_local_I": -0.1010009746829826,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500343300",
@@ -5175,7 +5235,9 @@
       "population_density": 8.673462769195298,
       "permits_per_1k_beginning_stock": 0.0,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500344385",
@@ -5341,7 +5403,9 @@
       "population_density": 19.092860903105446,
       "permits_per_1k_beginning_stock": 21.73913043478261,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 1.0587046604162693
+      "lisa_local_I": 1.0587046604162693,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500345420",
@@ -5507,7 +5571,9 @@
       "population_density": 32.01418155074901,
       "permits_per_1k_beginning_stock": 4.780114722753346,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.16733463632579396
+      "lisa_local_I": -0.16733463632579396,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500346225",
@@ -5673,7 +5739,9 @@
       "population_density": 619.5560381331742,
       "permits_per_1k_beginning_stock": 1.2143290831815423,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 2.4802620178656922
+      "lisa_local_I": 2.4802620178656922,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500351580",
@@ -5839,7 +5907,9 @@
       "population_density": 45.6674186286225,
       "permits_per_1k_beginning_stock": 11.723329425556859,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.2146157262644424
+      "lisa_local_I": 0.2146157262644424,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500353050",
@@ -6005,7 +6075,9 @@
       "population_density": 24.29462566691682,
       "permits_per_1k_beginning_stock": 4.694835680751174,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500353960",
@@ -6171,7 +6243,9 @@
       "population_density": 1073.850130435756,
       "permits_per_1k_beginning_stock": 3.080176535490989,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.8627444105553137
+      "lisa_local_I": 0.8627444105553137,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500356795",
@@ -6337,7 +6411,9 @@
       "population_density": 74.9999787162568,
       "permits_per_1k_beginning_stock": 18.826135105204873,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.04820555731251364
+      "lisa_local_I": -0.04820555731251364,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500359665",
@@ -6503,7 +6579,9 @@
       "population_density": 19.188533003539707,
       "permits_per_1k_beginning_stock": 21.1864406779661,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.4053948726297907
+      "lisa_local_I": -0.4053948726297907,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500360225",
@@ -6669,7 +6747,9 @@
       "population_density": 22.174140702384115,
       "permits_per_1k_beginning_stock": 35.714285714285715,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500361065",
@@ -6835,7 +6915,9 @@
       "population_density": 70.23787117804412,
       "permits_per_1k_beginning_stock": 17.213555675094135,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.1413554751739842
+      "lisa_local_I": 0.1413554751739842,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500367595",
@@ -7001,7 +7083,9 @@
       "population_density": 90.40510664360345,
       "permits_per_1k_beginning_stock": 19.253910950661854,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 1.086457116873963
+      "lisa_local_I": 1.086457116873963,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500371095",
@@ -7167,7 +7251,9 @@
       "population_density": 26.509506376453462,
       "permits_per_1k_beginning_stock": 9.06344410876133,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.04113659387265134
+      "lisa_local_I": 0.04113659387265134,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500373335",
@@ -7333,7 +7419,9 @@
       "population_density": 13.84152122095811,
       "permits_per_1k_beginning_stock": 39.568345323741006,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500377990",
@@ -7499,7 +7587,9 @@
       "population_density": 67.74000394452639,
       "permits_per_1k_beginning_stock": 12.761020881670532,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.0476463024678858
+      "lisa_local_I": 0.0476463024678858,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500379985",
@@ -7665,7 +7755,9 @@
       "population_density": 195.79341276978127,
       "permits_per_1k_beginning_stock": 54.355165428764344,
       "lisa_cluster": "High-Low",
-      "lisa_local_I": -0.06587980704868472
+      "lisa_local_I": -0.06587980704868472,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500380685",
@@ -7831,7 +7923,9 @@
       "population_density": 30.438246188700386,
       "permits_per_1k_beginning_stock": 17.578125,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500500520",
@@ -7997,7 +8091,9 @@
       "population_density": 576.5442951196152,
       "permits_per_1k_beginning_stock": 11.567516525023608,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.319818812212134
+      "lisa_local_I": 0.319818812212134,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500502690",
@@ -8163,7 +8259,9 @@
       "population_density": 1746.1313043758441,
       "permits_per_1k_beginning_stock": 14.043177530915951,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.00948355550897001
+      "lisa_local_I": 0.00948355550897001,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500505280",
@@ -8329,7 +8427,9 @@
       "population_density": 413.56975177892446,
       "permits_per_1k_beginning_stock": 17.893452623017485,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2500516425",
@@ -8495,7 +8595,9 @@
       "population_density": 547.017151109041,
       "permits_per_1k_beginning_stock": 12.099644128113878,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.09031894224336404
+      "lisa_local_I": 0.09031894224336404,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500516950",
@@ -8661,7 +8763,9 @@
       "population_density": 371.88778269264867,
       "permits_per_1k_beginning_stock": 19.108280254777068,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.24571736276576941
+      "lisa_local_I": 0.24571736276576941,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500520100",
@@ -8827,7 +8931,9 @@
       "population_density": 880.2467204276289,
       "permits_per_1k_beginning_stock": 23.59449085572364,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.24926277998788446
+      "lisa_local_I": 0.24926277998788446,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500522130",
@@ -8993,7 +9099,9 @@
       "population_density": 1284.3898232992103,
       "permits_per_1k_beginning_stock": 9.608689597549088,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.6868439028575689
+      "lisa_local_I": 0.6868439028575689,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500523000",
@@ -9159,7 +9267,9 @@
       "population_density": 2840.4037135767385,
       "permits_per_1k_beginning_stock": 7.238398650706271,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.13691273642871415
+      "lisa_local_I": 0.13691273642871415,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500525240",
@@ -9325,7 +9435,9 @@
       "population_density": 269.4177903738751,
       "permits_per_1k_beginning_stock": 18.098247629991384,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.25655255163306273
+      "lisa_local_I": -0.25655255163306273,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500538225",
@@ -9491,7 +9603,9 @@
       "population_density": 1190.3578634066503,
       "permits_per_1k_beginning_stock": 5.104305370616956,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.24621246119541457
+      "lisa_local_I": 0.24621246119541457,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500545000",
@@ -9657,7 +9771,9 @@
       "population_density": 5049.283868222875,
       "permits_per_1k_beginning_stock": 2.5121498837837204,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.7697577754026587
+      "lisa_local_I": 0.7697577754026587,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500546598",
@@ -9823,7 +9939,9 @@
       "population_density": 1643.2331548864902,
       "permits_per_1k_beginning_stock": 16.148636916131274,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.05095977634578952
+      "lisa_local_I": -0.05095977634578952,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500549970",
@@ -9989,7 +10107,9 @@
       "population_density": 691.2583423363171,
       "permits_per_1k_beginning_stock": 11.638185032410135,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.049247451959829325
+      "lisa_local_I": -0.049247451959829325,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500556060",
@@ -10155,7 +10275,9 @@
       "population_density": 757.181693834265,
       "permits_per_1k_beginning_stock": 77.97740322281904,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.13859441737656664
+      "lisa_local_I": 0.13859441737656664,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500556375",
@@ -10321,7 +10443,9 @@
       "population_density": 277.45656536570556,
       "permits_per_1k_beginning_stock": 115.2482269503546,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.04147938221613991
+      "lisa_local_I": 0.04147938221613991,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2500560645",
@@ -10487,7 +10611,9 @@
       "population_density": 853.1491670420535,
       "permits_per_1k_beginning_stock": 23.473458115986496,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.35410984638126064
+      "lisa_local_I": -0.35410984638126064,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500562430",
@@ -10653,7 +10779,9 @@
       "population_density": 2316.7157952647876,
       "permits_per_1k_beginning_stock": 15.275504637206765,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.24896812000496146
+      "lisa_local_I": 0.24896812000496146,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500568750",
@@ -10819,7 +10947,9 @@
       "population_density": 765.4094071981707,
       "permits_per_1k_beginning_stock": 22.47021565374755,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.23936411271325658
+      "lisa_local_I": 0.23936411271325658,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500569170",
@@ -10985,7 +11115,9 @@
       "population_density": 1293.8483507727346,
       "permits_per_1k_beginning_stock": 31.853523952846754,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.09309879137282039
+      "lisa_local_I": -0.09309879137282039,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500577570",
@@ -11151,7 +11283,9 @@
       "population_density": 330.86570681926537,
       "permits_per_1k_beginning_stock": 24.078557976863063,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.1776768928210366
+      "lisa_local_I": 0.1776768928210366,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500701585",
@@ -11317,7 +11451,9 @@
       "population_density": 124.94075630043287,
       "permits_per_1k_beginning_stock": 24.096385542168676,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500713800",
@@ -11483,7 +11619,9 @@
       "population_density": 82.89767084004438,
       "permits_per_1k_beginning_stock": 41.44144144144144,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 2.4445601522667157
+      "lisa_local_I": 2.4445601522667157,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500721150",
@@ -11649,7 +11787,9 @@
       "population_density": 196.84342291297165,
       "permits_per_1k_beginning_stock": 38.89318885448916,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.3741531386654571
+      "lisa_local_I": -0.3741531386654571,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500726325",
@@ -11815,7 +11955,9 @@
       "population_density": 2.3509697896042505,
       "permits_per_1k_beginning_stock": 0.0,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500750390",
@@ -11981,7 +12123,9 @@
       "population_density": 741.9380031474868,
       "permits_per_1k_beginning_stock": 30.627871362940276,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.33179446639930643
+      "lisa_local_I": 0.33179446639930643,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500769940",
@@ -12147,7 +12291,9 @@
       "population_density": 750.5456579269737,
       "permits_per_1k_beginning_stock": 34.58646616541353,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.5677804561683629
+      "lisa_local_I": -0.5677804561683629,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500778235",
@@ -12313,7 +12459,9 @@
       "population_density": 123.05138699048895,
       "permits_per_1k_beginning_stock": 40.2930402930403,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.4991501933099233
+      "lisa_local_I": -0.4991501933099233,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2500901185",
@@ -12479,7 +12627,9 @@
       "population_density": 1415.7863906528862,
       "permits_per_1k_beginning_stock": 14.836402172473175,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.004945484874440216
+      "lisa_local_I": 0.004945484874440216,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500901465",
@@ -12645,7 +12795,9 @@
       "population_density": 1189.4044421655153,
       "permits_per_1k_beginning_stock": 8.845508616745462,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 0.974475773103226
+      "lisa_local_I": 0.974475773103226,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500905595",
@@ -12811,7 +12963,9 @@
       "population_density": 2827.4172697426347,
       "permits_per_1k_beginning_stock": 13.940520446096654,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.26376042197197325
+      "lisa_local_I": 0.26376042197197325,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500907420",
@@ -12977,7 +13131,9 @@
       "population_density": 348.3924629868492,
       "permits_per_1k_beginning_stock": 36.972445064527385,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.49553750943537345
+      "lisa_local_I": -0.49553750943537345,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2500916250",
@@ -13143,7 +13299,9 @@
       "population_density": 2115.9717956889954,
       "permits_per_1k_beginning_stock": 5.391804457225018,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.04145813701851043
+      "lisa_local_I": 0.04145813701851043,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500921850",
@@ -13309,7 +13467,9 @@
       "population_density": 265.0781686161602,
       "permits_per_1k_beginning_stock": 20.809248554913296,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.12641359378688347
+      "lisa_local_I": 0.12641359378688347,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2500925625",
@@ -13475,7 +13635,9 @@
       "population_density": 658.9885585659098,
       "permits_per_1k_beginning_stock": 9.809750297265161,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.346885098975249
+      "lisa_local_I": -0.346885098975249,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500926150",
@@ -13641,7 +13803,9 @@
       "population_density": 1148.2269936247355,
       "permits_per_1k_beginning_stock": 34.883720930232556,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.15284350271468017
+      "lisa_local_I": -0.15284350271468017,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500927620",
@@ -13807,7 +13971,9 @@
       "population_density": 763.1704467496191,
       "permits_per_1k_beginning_stock": 51.85480654168329,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.08650856485172523
+      "lisa_local_I": -0.08650856485172523,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2500927900",
@@ -13973,7 +14139,9 @@
       "population_density": 536.0920696479939,
       "permits_per_1k_beginning_stock": 14.213197969543147,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.02337359748555779
+      "lisa_local_I": 0.02337359748555779,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500929405",
@@ -14139,7 +14307,9 @@
       "population_density": 2049.201771173527,
       "permits_per_1k_beginning_stock": 7.2930072930072924,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.01751610879847214
+      "lisa_local_I": -0.01751610879847214,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500932310",
@@ -14305,7 +14475,9 @@
       "population_density": 433.88936739030777,
       "permits_per_1k_beginning_stock": 16.96814470946054,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.030205008552078184
+      "lisa_local_I": -0.030205008552078184,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500934550",
@@ -14471,7 +14643,9 @@
       "population_density": 12805.027543046075,
       "permits_per_1k_beginning_stock": 2.709439687872548,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.17783927523950313
+      "lisa_local_I": 0.17783927523950313,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500937490",
@@ -14637,7 +14811,9 @@
       "population_density": 9471.085281662768,
       "permits_per_1k_beginning_stock": 31.068875224337283,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 0.33155562070880223
+      "lisa_local_I": 0.33155562070880223,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500937560",
@@ -14803,7 +14979,9 @@
       "population_density": 1325.6169845751442,
       "permits_per_1k_beginning_stock": 19.881123180979706,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 1.1510443298230224
+      "lisa_local_I": 1.1510443298230224,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500937995",
@@ -14969,7 +15147,9 @@
       "population_density": 585.4044221906913,
       "permits_per_1k_beginning_stock": 16.564952048823017,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.1537061358279497
+      "lisa_local_I": 0.1537061358279497,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500938400",
@@ -15135,7 +15315,9 @@
       "population_density": 4661.830017474668,
       "permits_per_1k_beginning_stock": 8.49013308857274,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.35457165734313884
+      "lisa_local_I": 0.35457165734313884,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500940430",
@@ -15301,7 +15483,9 @@
       "population_density": 794.0095947929517,
       "permits_per_1k_beginning_stock": 11.135057471264368,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.10709400108247523
+      "lisa_local_I": -0.10709400108247523,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2500940675",
@@ -15467,7 +15651,9 @@
       "population_density": 2407.444105601215,
       "permits_per_1k_beginning_stock": 24.545454545454543,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.2367951749105183
+      "lisa_local_I": 0.2367951749105183,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500941095",
@@ -15633,7 +15819,9 @@
       "population_density": 729.9680831754554,
       "permits_per_1k_beginning_stock": 33.30161750713606,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.11515634386138558
+      "lisa_local_I": -0.11515634386138558,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500943580",
@@ -15799,7 +15987,9 @@
       "population_density": 3090.7267424565716,
       "permits_per_1k_beginning_stock": 1.740139211136891,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.13359570566150994
+      "lisa_local_I": 0.13359570566150994,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2500945175",
@@ -15965,7 +16155,9 @@
       "population_density": 289.95664371735046,
       "permits_per_1k_beginning_stock": 25.389302640487475,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.18014321253561622
+      "lisa_local_I": 0.18014321253561622,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2500945245",
@@ -16131,7 +16323,9 @@
       "population_density": 2233.715205584285,
       "permits_per_1k_beginning_stock": 47.37146158290006,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.018883816991831816
+      "lisa_local_I": 0.018883816991831816,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500946365",
@@ -16297,7 +16491,9 @@
       "population_density": 1198.0568025068371,
       "permits_per_1k_beginning_stock": 38.363388907791766,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.08031531492693604
+      "lisa_local_I": 0.08031531492693604,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500952490",
@@ -16463,7 +16659,9 @@
       "population_density": 3368.6250105422173,
       "permits_per_1k_beginning_stock": 6.078622770432159,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.4596404849812987
+      "lisa_local_I": 0.4596404849812987,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500957880",
@@ -16629,7 +16827,9 @@
       "population_density": 1003.0495389303582,
       "permits_per_1k_beginning_stock": 14.28911645629912,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.18219029612842327
+      "lisa_local_I": -0.18219029612842327,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500958405",
@@ -16795,7 +16995,9 @@
       "population_density": 343.44843528121095,
       "permits_per_1k_beginning_stock": 34.73104616687844,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.012292289274194864
+      "lisa_local_I": -0.012292289274194864,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500959105",
@@ -16961,7 +17163,9 @@
       "population_density": 5400.9702505944015,
       "permits_per_1k_beginning_stock": 24.705822423717592,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.3912311443490994
+      "lisa_local_I": 0.3912311443490994,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500959245",
@@ -17127,7 +17331,9 @@
       "population_density": 603.7029361236315,
       "permits_per_1k_beginning_stock": 31.410509679968392,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.03964644345100445
+      "lisa_local_I": 0.03964644345100445,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500960015",
@@ -17293,7 +17499,9 @@
       "population_density": 2670.3172063589104,
       "permits_per_1k_beginning_stock": 10.793308148947652,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.097209180415175
+      "lisa_local_I": 1.097209180415175,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2500968645",
@@ -17459,7 +17667,9 @@
       "population_density": 5055.36028259897,
       "permits_per_1k_beginning_stock": 57.96146879631154,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.5223256229138911
+      "lisa_local_I": 0.5223256229138911,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500970150",
@@ -17625,7 +17835,9 @@
       "population_density": 551.6988578554127,
       "permits_per_1k_beginning_stock": 7.433318758198513,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.2540846472209037
+      "lisa_local_I": 0.2540846472209037,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2500974595",
@@ -17791,7 +18003,9 @@
       "population_density": 643.5467031670751,
       "permits_per_1k_beginning_stock": 15.81843191196699,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2500977150",
@@ -17957,7 +18171,9 @@
       "population_density": 341.40832609789004,
       "permits_per_1k_beginning_stock": 40.82774049217002,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.039208530298046135
+      "lisa_local_I": 0.039208530298046135,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2501102095",
@@ -18123,7 +18339,9 @@
       "population_density": 47.33205845460365,
       "permits_per_1k_beginning_stock": 14.475271411338962,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.193733280221806
+      "lisa_local_I": 1.193733280221806,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501105560",
@@ -18289,7 +18507,9 @@
       "population_density": 92.51701850387002,
       "permits_per_1k_beginning_stock": 14.910536779324055,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.2609545183455648
+      "lisa_local_I": 0.2609545183455648,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501109595",
@@ -18455,7 +18675,9 @@
       "population_density": 103.5236978809371,
       "permits_per_1k_beginning_stock": 14.447884416924664,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.899333656215298
+      "lisa_local_I": 0.899333656215298,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501112505",
@@ -18621,7 +18843,9 @@
       "population_density": 42.58934792155313,
       "permits_per_1k_beginning_stock": 3.3670033670033668,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.6264874341970321
+      "lisa_local_I": 1.6264874341970321,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501114885",
@@ -18787,7 +19011,9 @@
       "population_density": 37.764106833111676,
       "permits_per_1k_beginning_stock": 43.525571273122964,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.7202337556684313
+      "lisa_local_I": 0.7202337556684313,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501115200",
@@ -18953,7 +19179,9 @@
       "population_density": 46.52601340252257,
       "permits_per_1k_beginning_stock": 6.493506493506494,
       "lisa_cluster": "High-Low",
-      "lisa_local_I": -0.5078440009858315
+      "lisa_local_I": -0.5078440009858315,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501116670",
@@ -19119,7 +19347,9 @@
       "population_density": 159.18080723255767,
       "permits_per_1k_beginning_stock": 30.317848410757946,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.34087891548759897
+      "lisa_local_I": 0.34087891548759897,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501121780",
@@ -19285,7 +19515,9 @@
       "population_density": 123.47526969727633,
       "permits_per_1k_beginning_stock": 7.772020725388601,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.9885815679398783
+      "lisa_local_I": 0.9885815679398783,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501125730",
@@ -19451,7 +19683,9 @@
       "population_density": 126.3574618700923,
       "permits_per_1k_beginning_stock": 19.261637239165328,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.7998125971985403
+      "lisa_local_I": 0.7998125971985403,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501127060",
@@ -19617,7 +19851,9 @@
       "population_density": 824.9379366664864,
       "permits_per_1k_beginning_stock": 6.454641474005399,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.9570771290167205
+      "lisa_local_I": 0.9570771290167205,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501129475",
@@ -19783,7 +20019,9 @@
       "population_density": 9.085639828035681,
       "permits_per_1k_beginning_stock": 5.649717514124294,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501129650",
@@ -19949,7 +20187,9 @@
       "population_density": 30.72025445835354,
       "permits_per_1k_beginning_stock": 5.347593582887701,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501135180",
@@ -20115,7 +20355,9 @@
       "population_density": 70.55477812249532,
       "permits_per_1k_beginning_stock": 10.075566750629722,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.10003526960675645
+      "lisa_local_I": 0.10003526960675645,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501135285",
@@ -20281,7 +20523,9 @@
       "population_density": 35.51160251868573,
       "permits_per_1k_beginning_stock": 12.195121951219512,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.5906369816652849
+      "lisa_local_I": -0.5906369816652849,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501142040",
@@ -20447,7 +20691,9 @@
       "population_density": 11.415443428898472,
       "permits_per_1k_beginning_stock": 0.0,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501142285",
@@ -20613,7 +20859,9 @@
       "population_density": 281.34235625365795,
       "permits_per_1k_beginning_stock": 7.3224310471076395,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.5231745530806245
+      "lisa_local_I": 0.5231745530806245,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501145490",
@@ -20779,7 +21027,9 @@
       "population_density": 23.54887736741676,
       "permits_per_1k_beginning_stock": 61.507936507936506,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.6808237855567661
+      "lisa_local_I": 0.6808237855567661,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501147835",
@@ -20945,7 +21195,9 @@
       "population_density": 83.82171489969005,
       "permits_per_1k_beginning_stock": 11.118832522585128,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.7385886406013548
+      "lisa_local_I": 0.7385886406013548,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501151265",
@@ -21111,7 +21363,9 @@
       "population_density": 215.9738843721784,
       "permits_per_1k_beginning_stock": 14.04816513761468,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 1.4539870342769414
+      "lisa_local_I": 1.4539870342769414,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501158335",
@@ -21277,7 +21531,9 @@
       "population_density": 19.327572500510765,
       "permits_per_1k_beginning_stock": 3.802281368821293,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.9264630074782119
+      "lisa_local_I": 0.9264630074782119,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501161135",
@@ -21443,7 +21699,9 @@
       "population_density": 67.66734079660823,
       "permits_per_1k_beginning_stock": 6.309148264984227,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.9555527662841945
+      "lisa_local_I": 0.9555527662841945,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501161905",
@@ -21609,7 +21867,9 @@
       "population_density": 72.04151585606922,
       "permits_per_1k_beginning_stock": 13.377926421404682,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.16610621699238157
+      "lisa_local_I": -0.16610621699238157,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501168400",
@@ -21775,7 +22035,9 @@
       "population_density": 256.0412428437756,
       "permits_per_1k_beginning_stock": 2.2346368715083798,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.16017368090722825
+      "lisa_local_I": -0.16017368090722825,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501173265",
@@ -21941,7 +22203,9 @@
       "population_density": 20.777069884624893,
       "permits_per_1k_beginning_stock": 0.0,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.44051505216915376
+      "lisa_local_I": 0.44051505216915376,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501174525",
@@ -22107,7 +22371,9 @@
       "population_density": 26.685390047168084,
       "permits_per_1k_beginning_stock": 0.0,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.6280258607037049
+      "lisa_local_I": 0.6280258607037049,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501179110",
@@ -22273,7 +22539,9 @@
       "population_density": 74.37326741907488,
       "permits_per_1k_beginning_stock": 14.556040756914118,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.29643066179732197
+      "lisa_local_I": 0.29643066179732197,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501300840",
@@ -22439,7 +22707,9 @@
       "population_density": 1223.7002552253027,
       "permits_per_1k_beginning_stock": 15.751244593160859,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.4795812961489879
+      "lisa_local_I": 0.4795812961489879,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501306085",
@@ -22605,7 +22875,9 @@
       "population_density": 22.413666577776993,
       "permits_per_1k_beginning_stock": 9.836065573770492,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.7016203851172603
+      "lisa_local_I": 0.7016203851172603,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501308470",
@@ -22771,7 +23043,9 @@
       "population_density": 106.55409903562021,
       "permits_per_1k_beginning_stock": 23.15914489311164,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 2.098916245885457
+      "lisa_local_I": 2.098916245885457,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501313485",
@@ -22937,7 +23211,9 @@
       "population_density": 33.89211957553313,
       "permits_per_1k_beginning_stock": 7.374631268436578,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.4699433831738123
+      "lisa_local_I": 0.4699433831738123,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501313660",
@@ -23103,7 +23379,9 @@
       "population_density": 2414.040753305631,
       "permits_per_1k_beginning_stock": 3.145541799411219,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.023201377796533
+      "lisa_local_I": 1.023201377796533,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501319645",
@@ -23269,7 +23547,9 @@
       "population_density": 1269.6643480502983,
       "permits_per_1k_beginning_stock": 17.43721004639258,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.305469509120873
+      "lisa_local_I": 0.305469509120873,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501326675",
@@ -23435,7 +23715,9 @@
       "population_density": 43.623880011728396,
       "permits_per_1k_beginning_stock": 12.931034482758621,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.664118122236112
+      "lisa_local_I": 0.664118122236112,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501328075",
@@ -23601,7 +23883,9 @@
       "population_density": 252.2087358748618,
       "permits_per_1k_beginning_stock": 6.597549481621112,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 1.159822483029322
+      "lisa_local_I": 1.159822483029322,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501330665",
@@ -23767,7 +24051,9 @@
       "population_density": 210.29948361099522,
       "permits_per_1k_beginning_stock": 2.156721782890007,
       "lisa_cluster": "High-Low",
-      "lisa_local_I": -0.4746842113954522
+      "lisa_local_I": -0.4746842113954522,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501330840",
@@ -23933,7 +24219,9 @@
       "population_density": 1786.2681225942988,
       "permits_per_1k_beginning_stock": 1.884459101348566,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 1.0534223447425177
+      "lisa_local_I": 1.0534223447425177,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501336300",
@@ -24099,7 +24387,9 @@
       "population_density": 1726.8344748231198,
       "permits_per_1k_beginning_stock": 1.2178148921363954,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.17907828678411739
+      "lisa_local_I": -0.17907828678411739,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501337175",
@@ -24265,7 +24555,9 @@
       "population_density": 768.6541746287905,
       "permits_per_1k_beginning_stock": 22.121788772597526,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.7532130762130017
+      "lisa_local_I": 0.7532130762130017,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501342145",
@@ -24431,7 +24723,9 @@
       "population_density": 183.98745717078597,
       "permits_per_1k_beginning_stock": 14.713896457765667,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 2.335731180436741
+      "lisa_local_I": 2.335731180436741,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501342530",
@@ -24597,7 +24891,9 @@
       "population_density": 53.236984215670844,
       "permits_per_1k_beginning_stock": 37.83783783783784,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501352144",
@@ -24763,7 +25059,9 @@
       "population_density": 392.09740853911535,
       "permits_per_1k_beginning_stock": 6.8811604984191925,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.5977831682755266
+      "lisa_local_I": 1.5977831682755266,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501358650",
@@ -24929,7 +25227,9 @@
       "population_density": 68.50702551579144,
       "permits_per_1k_beginning_stock": 8.038585209003214,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 1.2368771881669793
+      "lisa_local_I": 1.2368771881669793,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501365825",
@@ -25095,7 +25395,9 @@
       "population_density": 299.08583334693014,
       "permits_per_1k_beginning_stock": 20.202020202020204,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.4157503910148205
+      "lisa_local_I": 0.4157503910148205,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501367000",
@@ -25261,7 +25563,9 @@
       "population_density": 4855.66008517685,
       "permits_per_1k_beginning_stock": 6.076528803068888,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.6757312520912881
+      "lisa_local_I": 0.6757312520912881,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501370045",
@@ -25427,7 +25731,9 @@
       "population_density": 17.117105201768958,
       "permits_per_1k_beginning_stock": 25.225225225225223,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501372390",
@@ -25593,7 +25899,9 @@
       "population_density": 122.46165363340027,
       "permits_per_1k_beginning_stock": 4.052684903748734,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.2661470695235888
+      "lisa_local_I": 1.2661470695235888,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501376030",
@@ -25759,7 +26067,9 @@
       "population_density": 872.8158656399228,
       "permits_per_1k_beginning_stock": 14.071352966814022,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.0238773241242
+      "lisa_local_I": 1.0238773241242,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501377890",
@@ -25925,7 +26235,9 @@
       "population_density": 1719.7422348559828,
       "permits_per_1k_beginning_stock": 2.8675501821281872,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.0448031609133261
+      "lisa_local_I": 1.0448031609133261,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501379740",
@@ -26091,7 +26403,9 @@
       "population_density": 661.0299046968734,
       "permits_per_1k_beginning_stock": 20.48487126479985,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.1027182636558606
+      "lisa_local_I": 1.1027182636558606,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501501370",
@@ -26257,7 +26571,9 @@
       "population_density": 1382.199911769385,
       "permits_per_1k_beginning_stock": 33.424018655266224,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.08927654068449181
+      "lisa_local_I": -0.08927654068449181,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501504825",
@@ -26423,7 +26739,9 @@
       "population_density": 292.63280688645574,
       "permits_per_1k_beginning_stock": 33.567134268537075,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.494341992094961
+      "lisa_local_I": 0.494341992094961,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501513590",
@@ -26589,7 +26907,9 @@
       "population_density": 34.198797654198906,
       "permits_per_1k_beginning_stock": 10.606060606060607,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.5052781204814814
+      "lisa_local_I": 1.5052781204814814,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501516040",
@@ -26755,7 +27075,9 @@
       "population_density": 39.32389276247671,
       "permits_per_1k_beginning_stock": 12.024048096192384,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 3.420273442776053
+      "lisa_local_I": 3.420273442776053,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501519365",
@@ -26921,7 +27243,9 @@
       "population_density": 1207.3421835103752,
       "permits_per_1k_beginning_stock": 22.845953002610965,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.4101273982753583
+      "lisa_local_I": 0.4101273982753583,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501526290",
@@ -27087,7 +27411,9 @@
       "population_density": 52.8874483597103,
       "permits_per_1k_beginning_stock": 3.0534351145038165,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.625176593781284
+      "lisa_local_I": 1.625176593781284,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501526535",
@@ -27253,7 +27579,9 @@
       "population_density": 218.56207682175926,
       "permits_per_1k_beginning_stock": 20.0,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501527690",
@@ -27419,7 +27747,9 @@
       "population_density": 229.79871761386204,
       "permits_per_1k_beginning_stock": 19.41747572815534,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.1996556165679998
+      "lisa_local_I": 0.1996556165679998,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501529265",
@@ -27585,7 +27915,9 @@
       "population_density": 209.14689646043163,
       "permits_per_1k_beginning_stock": 22.85027059530968,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.4161191340208096
+      "lisa_local_I": 0.4161191340208096,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501531785",
@@ -27751,7 +28083,9 @@
       "population_density": 84.36327866312949,
       "permits_per_1k_beginning_stock": 12.578616352201259,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.7304328694881674
+      "lisa_local_I": 0.7304328694881674,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501540990",
@@ -27917,7 +28251,9 @@
       "population_density": 14.606217572732339,
       "permits_per_1k_beginning_stock": 38.869257950530034,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -1.7384461667966606
+      "lisa_local_I": -1.7384461667966606,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501546330",
@@ -28083,7 +28419,9 @@
       "population_density": 904.1227835004813,
       "permits_per_1k_beginning_stock": 16.74264401160381,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.1350147642972875
+      "lisa_local_I": 0.1350147642972875,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501552560",
@@ -28249,7 +28587,9 @@
       "population_density": 53.18000686027868,
       "permits_per_1k_beginning_stock": 58.17610062893082,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.20057663872773598
+      "lisa_local_I": 0.20057663872773598,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501554030",
@@ -28415,7 +28755,9 @@
       "population_density": 29.1619437001946,
       "permits_per_1k_beginning_stock": 68.87052341597796,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.9896811338821464
+      "lisa_local_I": 0.9896811338821464,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501562745",
@@ -28581,7 +28923,9 @@
       "population_density": 221.32681626782244,
       "permits_per_1k_beginning_stock": 17.040731504571905,
       "lisa_cluster": null,
-      "lisa_local_I": null
+      "lisa_local_I": null,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501564145",
@@ -28747,7 +29091,9 @@
       "population_density": 1002.3119836737915,
       "permits_per_1k_beginning_stock": 7.455050431223505,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.26904304095853776
+      "lisa_local_I": 0.26904304095853776,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501572880",
@@ -28913,7 +29259,9 @@
       "population_density": 292.30257945779175,
       "permits_per_1k_beginning_stock": 90.09558673988204,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.1563506579331073
+      "lisa_local_I": 1.1563506579331073,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501576380",
@@ -29079,7 +29427,9 @@
       "population_density": 57.107043568351244,
       "permits_per_1k_beginning_stock": 37.641154328732746,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.33564496567090213
+      "lisa_local_I": 0.33564496567090213,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501579915",
@@ -29245,7 +29595,9 @@
       "population_density": 105.49814165233438,
       "permits_per_1k_beginning_stock": 16.47058823529412,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.25170116749056276
+      "lisa_local_I": 0.25170116749056276,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501582175",
@@ -29411,7 +29763,9 @@
       "population_density": 31.94954728261541,
       "permits_per_1k_beginning_stock": 14.47178002894356,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 1.8960603929133422
+      "lisa_local_I": 1.8960603929133422,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501700380",
@@ -29577,7 +29931,9 @@
       "population_density": 1215.8506824188069,
       "permits_per_1k_beginning_stock": 38.64194773285683,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.4555910728774162
+      "lisa_local_I": 0.4555910728774162,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501701605",
@@ -29743,7 +30099,9 @@
       "population_density": 9013.472304473402,
       "permits_per_1k_beginning_stock": 16.875340228633643,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.5231195035473204
+      "lisa_local_I": 1.5231195035473204,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501701955",
@@ -29909,7 +30267,9 @@
       "population_density": 135.68870795977423,
       "permits_per_1k_beginning_stock": 26.48475120385233,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.05154739020301727
+      "lisa_local_I": -0.05154739020301727,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2501702130",
@@ -30075,7 +30435,9 @@
       "population_density": 1529.7046289842383,
       "permits_per_1k_beginning_stock": 27.306168647425014,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.7316305981274869
+      "lisa_local_I": 1.7316305981274869,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501703005",
@@ -30241,7 +30603,9 @@
       "population_density": 966.0872278594283,
       "permits_per_1k_beginning_stock": 34.61538461538462,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.008704349794986133
+      "lisa_local_I": 0.008704349794986133,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501704615",
@@ -30407,7 +30771,9 @@
       "population_density": 1077.9145634650622,
       "permits_per_1k_beginning_stock": 18.51851851851852,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 2.3781896515437406
+      "lisa_local_I": 2.3781896515437406,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501705070",
@@ -30573,7 +30939,9 @@
       "population_density": 5847.670683183653,
       "permits_per_1k_beginning_stock": 2.9308323563892147,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 2.36800933324742
+      "lisa_local_I": 2.36800933324742,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501705805",
@@ -30739,7 +31107,9 @@
       "population_density": 1642.4037126055498,
       "permits_per_1k_beginning_stock": 25.04356806299619,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.166011517561011
+      "lisa_local_I": 1.166011517561011,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501707350",
@@ -30905,7 +31275,9 @@
       "population_density": 534.4097580170863,
       "permits_per_1k_beginning_stock": 8.435259384226065,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.2303984546533122
+      "lisa_local_I": 0.2303984546533122,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2501709840",
@@ -31071,7 +31443,9 @@
       "population_density": 2236.030609399202,
       "permits_per_1k_beginning_stock": 32.04047217537943,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 2.686197483359912
+      "lisa_local_I": 2.686197483359912,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501711000",
@@ -31237,7 +31611,9 @@
       "population_density": 18570.88589394597,
       "permits_per_1k_beginning_stock": 45.487837785744574,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 2.4931261270991287
+      "lisa_local_I": 2.4931261270991287,
+      "mbta_category": "Rapid Transit",
+      "section_3a_community": true
     },
     {
       "geoid": "2501711525",
@@ -31403,7 +31779,9 @@
       "population_density": 342.9923122068223,
       "permits_per_1k_beginning_stock": 14.785608674223756,
       "lisa_cluster": "Low-High",
-      "lisa_local_I": -0.7274987844147947
+      "lisa_local_I": -0.7274987844147947,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2501713135",
@@ -31569,7 +31947,9 @@
       "population_density": 1628.3329725609792,
       "permits_per_1k_beginning_stock": 36.87994248741912,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.5470180201282487
+      "lisa_local_I": 0.5470180201282487,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501715060",
@@ -31735,7 +32115,9 @@
       "population_density": 743.3460276967824,
       "permits_per_1k_beginning_stock": 19.574707787635543,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 1.02410919681165
+      "lisa_local_I": 1.02410919681165,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501717475",
@@ -31901,7 +32283,9 @@
       "population_density": 1575.497492847993,
       "permits_per_1k_beginning_stock": 15.877037412380709,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.39006741498798836
+      "lisa_local_I": 0.39006741498798836,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501717825",
@@ -32067,7 +32451,9 @@
       "population_density": 207.09771193004477,
       "permits_per_1k_beginning_stock": 43.624161073825505,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.008876435096247528
+      "lisa_local_I": 0.008876435096247528,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501721990",
@@ -32233,7 +32619,9 @@
       "population_density": 14647.340318640461,
       "permits_per_1k_beginning_stock": 71.4871674674792,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.1073558015709213
+      "lisa_local_I": 1.1073558015709213,
+      "mbta_category": "Rapid Transit",
+      "section_3a_community": true
     },
     {
       "geoid": "2501724960",
@@ -32399,7 +32787,9 @@
       "population_density": 2890.889457445441,
       "permits_per_1k_beginning_stock": 7.334714251757275,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 0.6701237510692989
+      "lisa_local_I": 0.6701237510692989,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501727480",
@@ -32565,7 +32955,9 @@
       "population_density": 347.52911657482434,
       "permits_per_1k_beginning_stock": 26.297252876262032,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.03412730483374262
+      "lisa_local_I": -0.03412730483374262,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2501730700",
@@ -32731,7 +33123,9 @@
       "population_density": 809.0949236733309,
       "permits_per_1k_beginning_stock": 20.647321428571427,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 0.45277195048853797
+      "lisa_local_I": 0.45277195048853797,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501731085",
@@ -32897,7 +33291,9 @@
       "population_density": 738.124714406823,
       "permits_per_1k_beginning_stock": 78.3049286043298,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.9948599019376901
+      "lisa_local_I": 0.9948599019376901,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501731540",
@@ -33063,7 +33459,9 @@
       "population_density": 1741.6048914677206,
       "permits_per_1k_beginning_stock": 14.71129091577786,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.15236936735859963
+      "lisa_local_I": -0.15236936735859963,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501735215",
@@ -33229,7 +33627,9 @@
       "population_density": 2086.968710473821,
       "permits_per_1k_beginning_stock": 33.24008556853711,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 2.9718226301626784
+      "lisa_local_I": 2.9718226301626784,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501735425",
@@ -33395,7 +33795,9 @@
       "population_density": 488.3221553659826,
       "permits_per_1k_beginning_stock": 2.8278543655001767,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 2.332122107109046
+      "lisa_local_I": 2.332122107109046,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501735950",
@@ -33561,7 +33963,9 @@
       "population_density": 622.113146974265,
       "permits_per_1k_beginning_stock": 35.97497393117831,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.24294434682268115
+      "lisa_local_I": 0.24294434682268115,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501737000",
@@ -33727,7 +34131,9 @@
       "population_density": 8696.821663593139,
       "permits_per_1k_beginning_stock": 11.98966160915139,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 0.12231149447427733
+      "lisa_local_I": 0.12231149447427733,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501737875",
@@ -33893,7 +34299,9 @@
       "population_density": 13064.608229178397,
       "permits_per_1k_beginning_stock": 9.137097435056953,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.1545226895046394
+      "lisa_local_I": 1.1545226895046394,
+      "mbta_category": "Rapid Transit",
+      "section_3a_community": true
     },
     {
       "geoid": "2501738715",
@@ -34059,7 +34467,9 @@
       "population_density": 1996.0752327872847,
       "permits_per_1k_beginning_stock": 22.960084775697634,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.3803994449594293
+      "lisa_local_I": 0.3803994449594293,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501739625",
@@ -34225,7 +34635,9 @@
       "population_density": 2055.847098624456,
       "permits_per_1k_beginning_stock": 4.928219412899079,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.30660205852986505
+      "lisa_local_I": 0.30660205852986505,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501739835",
@@ -34391,7 +34803,9 @@
       "population_density": 7326.7660853363905,
       "permits_per_1k_beginning_stock": 121.28753940600632,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.7016294291542757
+      "lisa_local_I": 1.7016294291542757,
+      "mbta_category": "Rapid Transit",
+      "section_3a_community": true
     },
     {
       "geoid": "2501740115",
@@ -34557,7 +34971,9 @@
       "population_density": 6331.01129959332,
       "permits_per_1k_beginning_stock": 3.393569186391787,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 0.7276642865105001
+      "lisa_local_I": 0.7276642865105001,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501743895",
@@ -34723,7 +35139,9 @@
       "population_density": 2464.980577563568,
       "permits_per_1k_beginning_stock": 9.627349531730959,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.1764547336209468
+      "lisa_local_I": 1.1764547336209468,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501745560",
@@ -34889,7 +35307,9 @@
       "population_density": 4994.693206242755,
       "permits_per_1k_beginning_stock": 32.34923658259347,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.950238604082866
+      "lisa_local_I": 1.950238604082866,
+      "mbta_category": "Rapid Transit",
+      "section_3a_community": true
     },
     {
       "geoid": "2501748955",
@@ -35055,7 +35475,9 @@
       "population_density": 1198.239819079656,
       "permits_per_1k_beginning_stock": 96.7853439336329,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.1713729329521383
+      "lisa_local_I": 1.1713729329521383,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501752805",
@@ -35221,7 +35643,9 @@
       "population_density": 516.6889101496205,
       "permits_per_1k_beginning_stock": 21.12524250916146,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.19383359443714782
+      "lisa_local_I": 0.19383359443714782,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2501756130",
@@ -35387,7 +35811,9 @@
       "population_density": 2567.387839853504,
       "permits_per_1k_beginning_stock": 22.083023675549423,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 0.9322680948160882
+      "lisa_local_I": 0.9322680948160882,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501761380",
@@ -35553,7 +35979,9 @@
       "population_density": 280.4017149552671,
       "permits_per_1k_beginning_stock": 21.236727045596503,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.3121725072258306
+      "lisa_local_I": 1.3121725072258306,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2501761590",
@@ -35719,7 +36147,9 @@
       "population_density": 441.04167833270964,
       "permits_per_1k_beginning_stock": 23.103581055063536,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.02261681291656383
+      "lisa_local_I": -0.02261681291656383,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501762535",
@@ -35885,7 +36315,9 @@
       "population_density": 19667.516546537387,
       "permits_per_1k_beginning_stock": 15.649813761441402,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.961850798634788
+      "lisa_local_I": 1.961850798634788,
+      "mbta_category": "Rapid Transit",
+      "section_3a_community": true
     },
     {
       "geoid": "2501767665",
@@ -36051,7 +36483,9 @@
       "population_density": 3882.2002959662937,
       "permits_per_1k_beginning_stock": 58.562644894667876,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 0.8998381041088636
+      "lisa_local_I": 0.8998381041088636,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501768050",
@@ -36217,7 +36651,9 @@
       "population_density": 413.61630338122194,
       "permits_per_1k_beginning_stock": 22.12051868802441,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.04699413390986987
+      "lisa_local_I": 0.04699413390986987,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2501768260",
@@ -36383,7 +36819,9 @@
       "population_density": 795.4408338301583,
       "permits_per_1k_beginning_stock": 48.6603018170619,
       "lisa_cluster": "Low-High",
-      "lisa_local_I": -0.18457638404217494
+      "lisa_local_I": -0.18457638404217494,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501769415",
@@ -36549,7 +36987,9 @@
       "population_density": 1509.0328740290488,
       "permits_per_1k_beginning_stock": 20.143056811641863,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 1.1200077771224848
+      "lisa_local_I": 1.1200077771224848,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501770360",
@@ -36715,7 +37155,9 @@
       "population_density": 278.2300047553668,
       "permits_per_1k_beginning_stock": 7.867607162235486,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.04361258914823726
+      "lisa_local_I": 0.04361258914823726,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2501771025",
@@ -36881,7 +37323,9 @@
       "population_density": 747.1151947697721,
       "permits_per_1k_beginning_stock": 33.10677483008112,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.29356180461567977
+      "lisa_local_I": 0.29356180461567977,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501772215",
@@ -37047,7 +37491,9 @@
       "population_density": 3759.1088264145537,
       "permits_per_1k_beginning_stock": 92.93346502648828,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 0.7842540421222282
+      "lisa_local_I": 0.7842540421222282,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501772600",
@@ -37213,7 +37659,9 @@
       "population_density": 5092.530669309414,
       "permits_per_1k_beginning_stock": 10.303946530872055,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.9605653621988668
+      "lisa_local_I": 1.9605653621988668,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501773405",
@@ -37379,7 +37827,9 @@
       "population_density": 8894.23685911139,
       "permits_per_1k_beginning_stock": 15.268557634278817,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 2.1616399740440624
+      "lisa_local_I": 2.1616399740440624,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501773790",
@@ -37545,7 +37995,9 @@
       "population_density": 924.8439204475432,
       "permits_per_1k_beginning_stock": 4.279323088893211,
       "lisa_cluster": "Low-High",
-      "lisa_local_I": -0.2025566415160417
+      "lisa_local_I": -0.2025566415160417,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501776135",
@@ -37711,7 +38163,9 @@
       "population_density": 816.3529996808704,
       "permits_per_1k_beginning_stock": 15.815634884771804,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.6049297055858976
+      "lisa_local_I": 0.6049297055858976,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2501777255",
@@ -37877,7 +38331,9 @@
       "population_density": 688.4001800931674,
       "permits_per_1k_beginning_stock": 22.199798183652877,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.2054337088598417
+      "lisa_local_I": 1.2054337088598417,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501780230",
@@ -38043,7 +38499,9 @@
       "population_density": 1374.856197159071,
       "permits_per_1k_beginning_stock": 21.92493496841323,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.6984461100294779
+      "lisa_local_I": 1.6984461100294779,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501780510",
@@ -38209,7 +38667,9 @@
       "population_density": 3880.0515360558807,
       "permits_per_1k_beginning_stock": 17.47692307692308,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.5940591468941692
+      "lisa_local_I": 1.5940591468941692,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501781035",
@@ -38375,7 +38835,9 @@
       "population_density": 3314.952257947352,
       "permits_per_1k_beginning_stock": 84.10384068278805,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.5408413343741607
+      "lisa_local_I": 1.5408413343741607,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2501943790",
@@ -38541,7 +39003,9 @@
       "population_density": 313.5376046756071,
       "permits_per_1k_beginning_stock": 97.69137302551641,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.5154415329582445
+      "lisa_local_I": 0.5154415329582445,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502102935",
@@ -38707,7 +39171,9 @@
       "population_density": 1112.4422574228158,
       "permits_per_1k_beginning_stock": 29.099048684946837,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.0017162167534793176
+      "lisa_local_I": -0.0017162167534793176,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502104930",
@@ -38873,7 +39339,9 @@
       "population_density": 949.1526105358123,
       "permits_per_1k_beginning_stock": 72.76657060518733,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.03795722404606437
+      "lisa_local_I": 0.03795722404606437,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502107740",
@@ -39039,7 +39507,9 @@
       "population_density": 2826.4800341226933,
       "permits_per_1k_beginning_stock": 6.366810433353872,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.31810941855593433
+      "lisa_local_I": 0.31810941855593433,
+      "mbta_category": "Rapid Transit",
+      "section_3a_community": true
     },
     {
       "geoid": "2502109175",
@@ -39205,7 +39675,9 @@
       "population_density": 9361.043061646651,
       "permits_per_1k_beginning_stock": 21.607672456957978,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 2.31806370420537
+      "lisa_local_I": 2.31806370420537,
+      "mbta_category": "Rapid Transit",
+      "section_3a_community": true
     },
     {
       "geoid": "2502111315",
@@ -39371,7 +39843,9 @@
       "population_density": 1320.1650219948529,
       "permits_per_1k_beginning_stock": 53.597962216089996,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.3930489704682627
+      "lisa_local_I": 1.3930489704682627,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502114640",
@@ -39537,7 +40011,9 @@
       "population_density": 861.377344107441,
       "permits_per_1k_beginning_stock": 17.97432239657632,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 1.5472244939482682
+      "lisa_local_I": 1.5472244939482682,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502116495",
@@ -39703,7 +40179,9 @@
       "population_density": 2457.2588412293,
       "permits_per_1k_beginning_stock": 13.614446440389523,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.1603672926700714
+      "lisa_local_I": 1.1603672926700714,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502117405",
@@ -39869,7 +40347,9 @@
       "population_density": 392.8194356955384,
       "permits_per_1k_beginning_stock": 25.375939849624057,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 2.702959925198829
+      "lisa_local_I": 2.702959925198829,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502124820",
@@ -40035,7 +40515,9 @@
       "population_density": 937.5111188260332,
       "permits_per_1k_beginning_stock": 11.927272727272728,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.26574942711314187
+      "lisa_local_I": 0.26574942711314187,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502125172",
@@ -40201,7 +40683,9 @@
       "population_density": 1244.5489796832082,
       "permits_per_1k_beginning_stock": 75.6233595800525,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.07786138988260316
+      "lisa_local_I": 0.07786138988260316,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502130455",
@@ -40367,7 +40851,9 @@
       "population_density": 1568.5737099035719,
       "permits_per_1k_beginning_stock": 10.332950631458095,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.5772011512887375
+      "lisa_local_I": -0.5772011512887375,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502139765",
@@ -40533,7 +41019,9 @@
       "population_density": 906.9375820409678,
       "permits_per_1k_beginning_stock": 45.475424896646764,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 0.9588449534707385
+      "lisa_local_I": 0.9588449534707385,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502139975",
@@ -40699,7 +41187,9 @@
       "population_density": 1164.8012088838823,
       "permits_per_1k_beginning_stock": 62.07035988677719,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.015885881261803236
+      "lisa_local_I": 0.015885881261803236,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502141515",
@@ -40865,7 +41355,9 @@
       "population_density": 738.6495908456759,
       "permits_per_1k_beginning_stock": 127.6913875598086,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.18987157112721498
+      "lisa_local_I": 0.18987157112721498,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502141690",
@@ -41031,7 +41523,9 @@
       "population_density": 2197.151789087621,
       "permits_per_1k_beginning_stock": 9.23142979819665,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.1871768135004051
+      "lisa_local_I": -0.1871768135004051,
+      "mbta_category": "Rapid Transit",
+      "section_3a_community": true
     },
     {
       "geoid": "2502144105",
@@ -41197,7 +41691,9 @@
       "population_density": 2639.3806897002205,
       "permits_per_1k_beginning_stock": 34.839508356176495,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 2.055262182278187
+      "lisa_local_I": 2.055262182278187,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502146050",
@@ -41363,7 +41859,9 @@
       "population_density": 783.5404152442467,
       "permits_per_1k_beginning_stock": 59.63440215762661,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.3047310937912936
+      "lisa_local_I": 0.3047310937912936,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502150250",
@@ -41529,7 +42027,9 @@
       "population_density": 3038.9248500713784,
       "permits_per_1k_beginning_stock": 8.411363275670528,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.3020630992399405
+      "lisa_local_I": 1.3020630992399405,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502154100",
@@ -41695,7 +42195,9 @@
       "population_density": 904.918424645997,
       "permits_per_1k_beginning_stock": 15.21402784940691,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.0009507024640876028
+      "lisa_local_I": -0.0009507024640876028,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502155745",
@@ -41861,7 +42363,9 @@
       "population_density": 6161.321746462107,
       "permits_per_1k_beginning_stock": 28.466252057801356,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.6669632758028887
+      "lisa_local_I": 0.6669632758028887,
+      "mbta_category": "Rapid Transit",
+      "section_3a_community": true
     },
     {
       "geoid": "2502156000",
@@ -42027,7 +42531,9 @@
       "population_density": 3548.5081427527925,
       "permits_per_1k_beginning_stock": 7.592278491236573,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.3659545043510956
+      "lisa_local_I": 0.3659545043510956,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502160785",
@@ -42193,7 +42699,9 @@
       "population_density": 792.5657327792937,
       "permits_per_1k_beginning_stock": 11.701170117011701,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.0520588085749027
+      "lisa_local_I": 1.0520588085749027,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502167945",
@@ -42359,7 +42867,9 @@
       "population_density": 1816.7811127528225,
       "permits_per_1k_beginning_stock": 8.762797154259934,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.7110434278329056
+      "lisa_local_I": 0.7110434278329056,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502172495",
@@ -42525,7 +43035,9 @@
       "population_density": 1290.0975707017253,
       "permits_per_1k_beginning_stock": 11.71400154713228,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.30199137920133
+      "lisa_local_I": 1.30199137920133,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502174175",
@@ -42691,7 +43203,9 @@
       "population_density": 3028.3147985590085,
       "permits_per_1k_beginning_stock": 80.88729554111585,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 2.6963615673138057
+      "lisa_local_I": 2.6963615673138057,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502178690",
@@ -42857,7 +43371,9 @@
       "population_density": 1499.620529697224,
       "permits_per_1k_beginning_stock": 18.738497574033797,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 2.0113353173214277
+      "lisa_local_I": 2.0113353173214277,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502178972",
@@ -43023,7 +43539,9 @@
       "population_density": 3489.7277185831404,
       "permits_per_1k_beginning_stock": 50.95645095645095,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.304360753699735
+      "lisa_local_I": 0.304360753699735,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502182315",
@@ -43189,7 +43707,9 @@
       "population_density": 566.514510771508,
       "permits_per_1k_beginning_stock": 58.66114561766736,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.5944332451855908
+      "lisa_local_I": -0.5944332451855908,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502300170",
@@ -43355,7 +43875,9 @@
       "population_density": 1712.1697393332365,
       "permits_per_1k_beginning_stock": 7.373543725114289,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.014168191300006976
+      "lisa_local_I": 0.014168191300006976,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502308130",
@@ -43521,7 +44043,9 @@
       "population_density": 1045.1521291585748,
       "permits_per_1k_beginning_stock": 42.31625835189309,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.48908612125803186
+      "lisa_local_I": 0.48908612125803186,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502309000",
@@ -43687,7 +44211,9 @@
       "population_density": 4940.042125623672,
       "permits_per_1k_beginning_stock": 9.30273766279791,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.041033526300230466
+      "lisa_local_I": 0.041033526300230466,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502311665",
@@ -43853,7 +44379,9 @@
       "population_density": 313.9447434671415,
       "permits_per_1k_beginning_stock": 27.59056444818871,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.35448880978633845
+      "lisa_local_I": -0.35448880978633845,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502317895",
@@ -44019,7 +44547,9 @@
       "population_density": 682.795387012628,
       "permits_per_1k_beginning_stock": 24.303878963463706,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.02457297578490289
+      "lisa_local_I": 0.02457297578490289,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502318455",
@@ -44185,7 +44715,9 @@
       "population_density": 838.5735827453424,
       "permits_per_1k_beginning_stock": 12.330705478067514,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.4078097546017689
+      "lisa_local_I": 0.4078097546017689,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502327795",
@@ -44351,7 +44883,9 @@
       "population_density": 485.03674591735955,
       "permits_per_1k_beginning_stock": 12.88135593220339,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.04936359846759858
+      "lisa_local_I": 0.04936359846759858,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502328285",
@@ -44517,7 +45051,9 @@
       "population_density": 956.1144663885417,
       "permits_per_1k_beginning_stock": 12.306470821754663,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.4362612308287485
+      "lisa_local_I": 0.4362612308287485,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502328495",
@@ -44683,7 +45219,9 @@
       "population_density": 709.7676902410457,
       "permits_per_1k_beginning_stock": 30.680967822399598,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.36744657696465105
+      "lisa_local_I": 0.36744657696465105,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502330210",
@@ -44849,7 +45387,9 @@
       "population_density": 1093.7966043018007,
       "permits_per_1k_beginning_stock": 14.538014214947232,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.1920527777099106
+      "lisa_local_I": 1.1920527777099106,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502331645",
@@ -45015,7 +45555,9 @@
       "population_density": 3530.1378485275777,
       "permits_per_1k_beginning_stock": 52.81868969019807,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.5542312783602403
+      "lisa_local_I": 1.5542312783602403,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502333220",
@@ -45181,7 +45723,9 @@
       "population_density": 752.3734134081536,
       "permits_per_1k_beginning_stock": 40.15080113100848,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.11927417132096645
+      "lisa_local_I": 0.11927417132096645,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502333920",
@@ -45347,7 +45891,9 @@
       "population_density": 403.5513772434844,
       "permits_per_1k_beginning_stock": 73.36166405725788,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.01402033968906672
+      "lisa_local_I": 0.01402033968906672,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502338540",
@@ -45513,7 +46059,9 @@
       "population_density": 375.8638299643293,
       "permits_per_1k_beginning_stock": 7.255139056831923,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.10160024530900116
+      "lisa_local_I": 0.10160024530900116,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502338855",
@@ -45679,7 +46227,9 @@
       "population_density": 903.3452479691515,
       "permits_per_1k_beginning_stock": 41.41378079257408,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.2853635470599474
+      "lisa_local_I": 0.2853635470599474,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502339450",
@@ -45845,7 +46395,9 @@
       "population_density": 382.67882473883066,
       "permits_per_1k_beginning_stock": 53.6773428232503,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.05889113036249477
+      "lisa_local_I": -0.05889113036249477,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502340850",
@@ -46011,7 +46563,9 @@
       "population_density": 354.9176818889153,
       "permits_per_1k_beginning_stock": 37.5402576489533,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.044547221180304866
+      "lisa_local_I": -0.044547221180304866,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502350145",
@@ -46177,7 +46731,9 @@
       "population_density": 542.4935879251357,
       "permits_per_1k_beginning_stock": 18.092530369604546,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.7797178550428073
+      "lisa_local_I": 0.7797178550428073,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502352630",
@@ -46343,7 +46899,9 @@
       "population_density": 843.761646130808,
       "permits_per_1k_beginning_stock": 8.824827180467716,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.2247852909473777
+      "lisa_local_I": -0.2247852909473777,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502354310",
@@ -46509,7 +47067,9 @@
       "population_density": 663.2247635622354,
       "permits_per_1k_beginning_stock": 111.86564439576487,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.12823684680349948
+      "lisa_local_I": -0.12823684680349948,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502354415",
@@ -46675,7 +47235,9 @@
       "population_density": 199.91998860688085,
       "permits_per_1k_beginning_stock": 20.52238805970149,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -1.1977166925579703
+      "lisa_local_I": -1.1977166925579703,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502357600",
@@ -46841,7 +47403,9 @@
       "population_density": 173.87697766377218,
       "permits_per_1k_beginning_stock": 44.94949494949495,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.01565450152703295
+      "lisa_local_I": 0.01565450152703295,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502357775",
@@ -47007,7 +47571,9 @@
       "population_density": 1764.942874804529,
       "permits_per_1k_beginning_stock": 1.6055659620016056,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.07616578707004133
+      "lisa_local_I": 0.07616578707004133,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502360330",
@@ -47173,7 +47739,9 @@
       "population_density": 1124.9833374037942,
       "permits_per_1k_beginning_stock": 27.183064710127496,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 0.11864867255430181
+      "lisa_local_I": 0.11864867255430181,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502372985",
@@ -47339,7 +47907,9 @@
       "population_density": 650.4866504952572,
       "permits_per_1k_beginning_stock": 25.624852164314436,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.0023564318942319953
+      "lisa_local_I": 0.0023564318942319953,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502375260",
@@ -47505,7 +48075,9 @@
       "population_density": 502.9713212191988,
       "permits_per_1k_beginning_stock": 25.222551928783382,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.37162851020079635
+      "lisa_local_I": 0.37162851020079635,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502379530",
@@ -47671,7 +48243,9 @@
       "population_density": 2205.321132801376,
       "permits_per_1k_beginning_stock": 31.129088990502993,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.15184602573927386
+      "lisa_local_I": 0.15184602573927386,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502507000",
@@ -47837,7 +48411,9 @@
       "population_density": 13786.205317939224,
       "permits_per_1k_beginning_stock": 50.33319973642916,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.191628267493838
+      "lisa_local_I": 1.191628267493838,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502513205",
@@ -48003,7 +48579,9 @@
       "population_density": 17987.230457097263,
       "permits_per_1k_beginning_stock": 23.225713669375132,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.7044740989966503
+      "lisa_local_I": 0.7044740989966503,
+      "mbta_category": "Rapid Transit",
+      "section_3a_community": true
     },
     {
       "geoid": "2502556585",
@@ -48169,7 +48747,9 @@
       "population_density": 10521.312188419248,
       "permits_per_1k_beginning_stock": 34.77795612627074,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 0.7990411135172582
+      "lisa_local_I": 0.7990411135172582,
+      "mbta_category": "Rapid Transit",
+      "section_3a_community": true
     },
     {
       "geoid": "2502581005",
@@ -48335,7 +48915,9 @@
       "population_density": 9409.911995443366,
       "permits_per_1k_beginning_stock": 29.042667622803872,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.8891050634553325
+      "lisa_local_I": 0.8891050634553325,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502701885",
@@ -48501,7 +49083,9 @@
       "population_density": 167.34454867437282,
       "permits_per_1k_beginning_stock": 37.46620316724604,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.2788212031929507
+      "lisa_local_I": -0.2788212031929507,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502702480",
@@ -48667,7 +49251,9 @@
       "population_density": 371.89094804899594,
       "permits_per_1k_beginning_stock": 16.440451156566624,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.6262668513463019
+      "lisa_local_I": 0.6262668513463019,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502702760",
@@ -48833,7 +49419,9 @@
       "population_density": 1095.7995541069622,
       "permits_per_1k_beginning_stock": 25.504322766570606,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.05642965911045864
+      "lisa_local_I": 0.05642965911045864,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502703740",
@@ -48999,7 +49587,9 @@
       "population_density": 125.64498405833827,
       "permits_per_1k_beginning_stock": 18.663194444444443,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.8999433875454442
+      "lisa_local_I": 0.8999433875454442,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502705490",
@@ -49165,7 +49755,9 @@
       "population_density": 260.4077650540608,
       "permits_per_1k_beginning_stock": 347.9648842777334,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.3481552828675074
+      "lisa_local_I": 0.3481552828675074,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502706015",
@@ -49331,7 +49923,9 @@
       "population_density": 832.9291510560288,
       "permits_per_1k_beginning_stock": 27.68166089965398,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.25369685272508835
+      "lisa_local_I": -0.25369685272508835,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502706365",
@@ -49497,7 +50091,9 @@
       "population_density": 287.6263738158597,
       "permits_per_1k_beginning_stock": 163.15505132360886,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.01426761523520055
+      "lisa_local_I": 0.01426761523520055,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502707525",
@@ -49663,7 +50259,9 @@
       "population_density": 308.1472365525273,
       "permits_per_1k_beginning_stock": 52.66044980800878,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.32972946897034555
+      "lisa_local_I": 0.32972946897034555,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502709105",
@@ -49829,7 +50427,9 @@
       "population_density": 222.83637643527848,
       "permits_per_1k_beginning_stock": 21.678321678321677,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.8326195231219677
+      "lisa_local_I": 1.8326195231219677,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502712715",
@@ -49995,7 +50595,9 @@
       "population_density": 318.51622103901593,
       "permits_per_1k_beginning_stock": 26.247689463955638,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.32488299518685937
+      "lisa_local_I": 0.32488299518685937,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502714395",
@@ -50161,7 +50763,9 @@
       "population_density": 2753.1727247799686,
       "permits_per_1k_beginning_stock": 23.821258419582716,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.27406373947674284
+      "lisa_local_I": -0.27406373947674284,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502717300",
@@ -50327,7 +50931,9 @@
       "population_density": 252.61901614505487,
       "permits_per_1k_beginning_stock": 63.731170336037074,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.08066795207934765
+      "lisa_local_I": 0.08066795207934765,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502717685",
@@ -50493,7 +51099,9 @@
       "population_density": 572.6185055790356,
       "permits_per_1k_beginning_stock": 3.5945363048166787,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.5688155184867495
+      "lisa_local_I": 0.5688155184867495,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502718560",
@@ -50659,7 +51267,9 @@
       "population_density": 219.58984479644852,
       "permits_per_1k_beginning_stock": 9.365244536940686,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.0653764322153294
+      "lisa_local_I": 1.0653764322153294,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502723875",
@@ -50825,7 +51435,9 @@
       "population_density": 1502.232152398845,
       "permits_per_1k_beginning_stock": 8.32579185520362,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.07261253053560422
+      "lisa_local_I": -0.07261253053560422,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502725485",
@@ -50991,7 +51603,9 @@
       "population_density": 958.403196855622,
       "permits_per_1k_beginning_stock": 8.21917808219178,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.47609846738310935
+      "lisa_local_I": 0.47609846738310935,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502726430",
@@ -51157,7 +51771,9 @@
       "population_density": 872.775550904946,
       "permits_per_1k_beginning_stock": 80.13793103448276,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.02470163386227251
+      "lisa_local_I": 0.02470163386227251,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502728740",
@@ -51323,7 +51939,9 @@
       "population_density": 69.53120769985398,
       "permits_per_1k_beginning_stock": 23.154848046309695,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.7235334343947856
+      "lisa_local_I": 0.7235334343947856,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502728950",
@@ -51489,7 +52107,9 @@
       "population_density": 261.98177630902484,
       "permits_per_1k_beginning_stock": 30.194472876151483,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.21279907638902007
+      "lisa_local_I": -0.21279907638902007,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502730560",
@@ -51655,7 +52275,9 @@
       "population_density": 571.8860098043324,
       "permits_per_1k_beginning_stock": 24.276505280482787,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.13366321816718008
+      "lisa_local_I": -0.13366321816718008,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502730945",
@@ -51821,7 +52443,9 @@
       "population_density": 1163.381568842486,
       "permits_per_1k_beginning_stock": 13.626373626373628,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.009952050420318928
+      "lisa_local_I": 0.009952050420318928,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502731435",
@@ -51987,7 +52611,9 @@
       "population_density": 106.45127992291256,
       "permits_per_1k_beginning_stock": 32.29337712096333,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.3323341618226356
+      "lisa_local_I": 1.3323341618226356,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502734165",
@@ -52153,7 +52779,9 @@
       "population_density": 313.3003203481943,
       "permits_per_1k_beginning_stock": 29.476787030213707,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.084251605799723
+      "lisa_local_I": -0.084251605799723,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502734795",
@@ -52319,7 +52947,9 @@
       "population_density": 477.73392487275595,
       "permits_per_1k_beginning_stock": 14.30549146285187,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.08674909518685837
+      "lisa_local_I": 0.08674909518685837,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502735075",
@@ -52485,7 +53115,9 @@
       "population_density": 1523.4163332271867,
       "permits_per_1k_beginning_stock": 8.688293370944994,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.02223250496563871
+      "lisa_local_I": -0.02223250496563871,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502737420",
@@ -52651,7 +53283,9 @@
       "population_density": 451.05960375487666,
       "permits_per_1k_beginning_stock": 18.150010933741527,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.1492840280963015
+      "lisa_local_I": -0.1492840280963015,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502740255",
@@ -52817,7 +53451,9 @@
       "population_density": 356.01644414563754,
       "permits_per_1k_beginning_stock": 39.55328059562587,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.197648232771718
+      "lisa_local_I": -0.197648232771718,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502741165",
@@ -52983,7 +53619,9 @@
       "population_density": 2062.9169347908373,
       "permits_per_1k_beginning_stock": 8.45629476227457,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.17197860852275518
+      "lisa_local_I": 0.17197860852275518,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502741340",
@@ -53149,7 +53787,9 @@
       "population_density": 888.3779677948803,
       "permits_per_1k_beginning_stock": 38.597109622841025,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.057380655590724784
+      "lisa_local_I": -0.057380655590724784,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502741585",
@@ -53315,7 +53955,9 @@
       "population_density": 649.9547719062152,
       "permits_per_1k_beginning_stock": 4.562737642585551,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.024523483816889773
+      "lisa_local_I": 0.024523483816889773,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502745105",
@@ -53481,7 +54123,9 @@
       "population_density": 46.86461918325098,
       "permits_per_1k_beginning_stock": 14.373716632443532,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.18964711310429988
+      "lisa_local_I": 0.18964711310429988,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502746820",
@@ -53647,7 +54291,9 @@
       "population_density": 852.6358191875785,
       "permits_per_1k_beginning_stock": 9.33572710951526,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 0.6470556542802247
+      "lisa_local_I": 0.6470556542802247,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502746925",
@@ -53813,7 +54459,9 @@
       "population_density": 953.1860878629711,
       "permits_per_1k_beginning_stock": 31.19237861094038,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.3529980879054795
+      "lisa_local_I": 0.3529980879054795,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502747135",
@@ -53979,7 +54627,9 @@
       "population_density": 223.80189185026475,
       "permits_per_1k_beginning_stock": 3.312825366777094,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 1.3798704140612004
+      "lisa_local_I": 1.3798704140612004,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502750670",
@@ -54145,7 +54795,9 @@
       "population_density": 78.7190560464558,
       "permits_per_1k_beginning_stock": 34.059945504087196,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.900557976530772
+      "lisa_local_I": 0.900557976530772,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502751825",
@@ -54311,7 +54963,9 @@
       "population_density": 504.76804567493684,
       "permits_per_1k_beginning_stock": 10.847947929849937,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.3716679104382709
+      "lisa_local_I": 0.3716679104382709,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502752420",
@@ -54477,7 +55131,9 @@
       "population_density": 340.5329610076347,
       "permits_per_1k_beginning_stock": 16.991818753933295,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.22483639956579543
+      "lisa_local_I": 0.22483639956579543,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502753120",
@@ -54643,7 +55299,9 @@
       "population_density": 21.849819101605554,
       "permits_per_1k_beginning_stock": 11.090573012939002,
       "lisa_cluster": "High-Low",
-      "lisa_local_I": -0.2381365479126215
+      "lisa_local_I": -0.2381365479126215,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502753225",
@@ -54809,7 +55467,9 @@
       "population_density": 78.14853509395287,
       "permits_per_1k_beginning_stock": 30.826140567200987,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.3015788509347023
+      "lisa_local_I": 0.3015788509347023,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502755395",
@@ -54975,7 +55635,9 @@
       "population_density": 99.59984525062484,
       "permits_per_1k_beginning_stock": 30.097817908201655,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.6865038088724974
+      "lisa_local_I": 0.6865038088724974,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502758580",
@@ -55141,7 +55803,9 @@
       "population_density": 34.9353328083422,
       "permits_per_1k_beginning_stock": 29.895366218236173,
       "lisa_cluster": "High-Low",
-      "lisa_local_I": -0.16913452201886245
+      "lisa_local_I": -0.16913452201886245,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502758825",
@@ -55307,7 +55971,9 @@
       "population_density": 266.2741946917955,
       "permits_per_1k_beginning_stock": 79.32462567696719,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.8860752388218526
+      "lisa_local_I": 0.8860752388218526,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502761800",
@@ -55473,7 +56139,9 @@
       "population_density": 1874.1730378828302,
       "permits_per_1k_beginning_stock": 48.01471089014506,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.2506463402692379
+      "lisa_local_I": 0.2506463402692379,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502763165",
@@ -55639,7 +56307,9 @@
       "population_density": 748.9731869593071,
       "permits_per_1k_beginning_stock": 7.914847161572052,
       "lisa_cluster": "High-High",
-      "lisa_local_I": 1.7055071410743536
+      "lisa_local_I": 1.7055071410743536,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502763345",
@@ -55805,7 +56475,9 @@
       "population_density": 885.8460062885781,
       "permits_per_1k_beginning_stock": 5.5646036916395225,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.49197421150223697
+      "lisa_local_I": 0.49197421150223697,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502766105",
@@ -55971,7 +56643,9 @@
       "population_density": 365.5299998938066,
       "permits_per_1k_beginning_stock": 12.504530627038783,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.71283638552766
+      "lisa_local_I": 0.71283638552766,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502767385",
@@ -56137,7 +56811,9 @@
       "population_density": 267.27874935896966,
       "permits_per_1k_beginning_stock": 20.205479452054796,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.0379169804077943
+      "lisa_local_I": -0.0379169804077943,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502768155",
@@ -56303,7 +56979,9 @@
       "population_density": 267.51641552393966,
       "permits_per_1k_beginning_stock": 24.174681570054588,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.7293172314632052
+      "lisa_local_I": 0.7293172314632052,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502768610",
@@ -56469,7 +57147,9 @@
       "population_density": 291.5980995498294,
       "permits_per_1k_beginning_stock": 27.831895352073477,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.27837239110305156
+      "lisa_local_I": 0.27837239110305156,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502769275",
@@ -56635,7 +57315,9 @@
       "population_density": 258.8926374437264,
       "permits_per_1k_beginning_stock": 44.45081732147978,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.6133278901909573
+      "lisa_local_I": 0.6133278901909573,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502771480",
@@ -56801,7 +57483,9 @@
       "population_density": 379.13284813844024,
       "permits_per_1k_beginning_stock": 79.82185680027406,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.7760139935908319
+      "lisa_local_I": -0.7760139935908319,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502771620",
@@ -56967,7 +57651,9 @@
       "population_density": 489.15317236685013,
       "permits_per_1k_beginning_stock": 41.62795019513102,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.0041333251332486024
+      "lisa_local_I": 0.0041333251332486024,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502773090",
@@ -57133,7 +57819,9 @@
       "population_density": 181.92295207128842,
       "permits_per_1k_beginning_stock": 26.01551802829758,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 2.387605406810299
+      "lisa_local_I": 2.387605406810299,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502773895",
@@ -57299,7 +57987,9 @@
       "population_density": 1436.2429851737822,
       "permits_per_1k_beginning_stock": 2.9374201787994894,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.48268238540004016
+      "lisa_local_I": 0.48268238540004016,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502775015",
@@ -57465,7 +58155,9 @@
       "population_density": 1065.2187616541555,
       "permits_per_1k_beginning_stock": 56.8241469816273,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.5098962595788491
+      "lisa_local_I": 0.5098962595788491,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     },
     {
       "geoid": "2502775155",
@@ -57631,7 +58323,9 @@
       "population_density": 600.7922258694597,
       "permits_per_1k_beginning_stock": 13.627254509018035,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": -0.29664107317582517
+      "lisa_local_I": -0.29664107317582517,
+      "mbta_category": "Adjacent Community",
+      "section_3a_community": true
     },
     {
       "geoid": "2502775400",
@@ -57797,7 +58491,9 @@
       "population_density": 188.47525385569455,
       "permits_per_1k_beginning_stock": 30.26634382566586,
       "lisa_cluster": "Low-Low",
-      "lisa_local_I": 0.9455252990198784
+      "lisa_local_I": 0.9455252990198784,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502777010",
@@ -57963,7 +58659,9 @@
       "population_density": 236.27820926873048,
       "permits_per_1k_beginning_stock": 61.03896103896104,
       "lisa_cluster": "High-Low",
-      "lisa_local_I": -0.47642700201608795
+      "lisa_local_I": -0.47642700201608795,
+      "mbta_category": "Adjacent Small Town",
+      "section_3a_community": true
     },
     {
       "geoid": "2502780405",
@@ -58129,7 +58827,9 @@
       "population_density": 242.70337188216018,
       "permits_per_1k_beginning_stock": 21.213503649635037,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.23019843183146402
+      "lisa_local_I": 0.23019843183146402,
+      "mbta_category": "Not a Section 3A community",
+      "section_3a_community": false
     },
     {
       "geoid": "2502782000",
@@ -58295,7 +58995,9 @@
       "population_density": 5542.116309515555,
       "permits_per_1k_beginning_stock": 28.965552410821285,
       "lisa_cluster": "Not Significant",
-      "lisa_local_I": 0.010303996900517915
+      "lisa_local_I": 0.010303996900517915,
+      "mbta_category": "Commuter Rail",
+      "section_3a_community": true
     }
   ],
   "earlier": [
@@ -76886,7 +77588,903 @@
         "notes": "WLS first differences."
       },
       "takeaway": "The first-difference coefficient on \u0394ln(income) is estimated with a wide HC3 interval. ACS 5-year margins of error imply non-trivial measurement noise in both period incomes, and the within-municipality income change has limited independent variation after differencing. The high-precision and renter-weighted re-estimates are reported so the insignificance can be judged against those alternatives. None of these specifications identifies a causal income effect."
-    }
+    },
+    "motivations": {
+      "baseline_log_ols": "Tests whether municipal rents rise with income after vacancy and population scale, the omitted-amenity concern remaining.",
+      "wls_renter_weighted": "Tests whether the rent-income association changes when towns are weighted by renter population.",
+      "quantile_regression": "Tests whether the rent-income association differs across the rent distribution.",
+      "county_fixed_effects": "Tests whether the association survives county-level omitted regional amenities.",
+      "conley_spatial_hac": "Tests whether inference changes once residual spatial autocorrelation is allowed within 15, 30, and 50 km.",
+      "first_difference": "Tests whether within-municipality income changes line up with rent changes after ACS measurement noise.",
+      "mbta_did": "Tests whether Section 3A communities changed permitted multifamily supply relative to other municipalities after enactment."
+    },
+    "conley": {
+      "15km": {
+        "cutoff_km": 15.0,
+        "kernel": "Bartlett",
+        "coefficients": [
+          {
+            "term": "const",
+            "coef": 1.2765590798544926,
+            "conley_se": 0.5537966459011481,
+            "ci95_low": 0.19111765388824242,
+            "ci95_high": 2.3620005058207427
+          },
+          {
+            "term": "ln_income",
+            "coef": 0.45172817752991495,
+            "conley_se": 0.047935130789941084,
+            "ci95_low": 0.3577753211816304,
+            "ci95_high": 0.5456810338781994
+          },
+          {
+            "term": "rental_vacancy_rate",
+            "coef": -0.18625943575076037,
+            "conley_se": 0.33463795429082727,
+            "ci95_low": -0.8421498261607818,
+            "ci95_high": 0.469630954659261
+          },
+          {
+            "term": "ln_population",
+            "coef": 0.08924650874731134,
+            "conley_se": 0.013674424731013846,
+            "ci95_low": 0.06244463627452421,
+            "ci95_high": 0.11604838122009847
+          }
+        ],
+        "min_eigenvalue": 1.2711583496483374e-06,
+        "positive_definite": true
+      },
+      "30km": {
+        "cutoff_km": 30.0,
+        "kernel": "Bartlett",
+        "coefficients": [
+          {
+            "term": "const",
+            "coef": 1.2765590798544926,
+            "conley_se": 0.5397480826167119,
+            "ci95_low": 0.2186528379257373,
+            "ci95_high": 2.334465321783248
+          },
+          {
+            "term": "ln_income",
+            "coef": 0.45172817752991495,
+            "conley_se": 0.04635502826440389,
+            "ci95_low": 0.36087232213168335,
+            "ci95_high": 0.5425840329281466
+          },
+          {
+            "term": "rental_vacancy_rate",
+            "coef": -0.18625943575076037,
+            "conley_se": 0.2922768920618242,
+            "ci95_low": -0.7591221441919358,
+            "ci95_high": 0.3866032726904151
+          },
+          {
+            "term": "ln_population",
+            "coef": 0.08924650874731134,
+            "conley_se": 0.016281863469087745,
+            "ci95_low": 0.05733405634789936,
+            "ci95_high": 0.12115896114672331
+          }
+        ],
+        "min_eigenvalue": 1.7259651705594508e-06,
+        "positive_definite": true
+      },
+      "50km": {
+        "cutoff_km": 50.0,
+        "kernel": "Bartlett",
+        "coefficients": [
+          {
+            "term": "const",
+            "coef": 1.2765590798544926,
+            "conley_se": 0.5153347534924247,
+            "ci95_low": 0.26650296300934007,
+            "ci95_high": 2.2866151966996453
+          },
+          {
+            "term": "ln_income",
+            "coef": 0.45172817752991495,
+            "conley_se": 0.04521233747007949,
+            "ci95_low": 0.36311199608855915,
+            "ci95_high": 0.5403443589712708
+          },
+          {
+            "term": "rental_vacancy_rate",
+            "coef": -0.18625943575076037,
+            "conley_se": 0.28871304046077634,
+            "ci95_low": -0.7521369950538819,
+            "ci95_high": 0.3796181235523612
+          },
+          {
+            "term": "ln_population",
+            "coef": 0.08924650874731134,
+            "conley_se": 0.02001585879717763,
+            "ci95_low": 0.05001542550484318,
+            "ci95_high": 0.12847759198977948
+          }
+        ],
+        "min_eigenvalue": 2.048321710061405e-06,
+        "positive_definite": true
+      }
+    },
+    "mbta_policy_study": {
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "bps_coverage": {
+        "2015": {
+          "matched_municipalities": 351,
+          "name_matches": 13,
+          "unmatched_count": 0
+        },
+        "2016": {
+          "matched_municipalities": 351,
+          "name_matches": 13,
+          "unmatched_count": 0
+        },
+        "2017": {
+          "matched_municipalities": 351,
+          "name_matches": 13,
+          "unmatched_count": 0
+        },
+        "2018": {
+          "matched_municipalities": 351,
+          "name_matches": 12,
+          "unmatched_count": 0
+        },
+        "2019": {
+          "matched_municipalities": 351,
+          "name_matches": 10,
+          "unmatched_count": 0
+        },
+        "2020": {
+          "matched_municipalities": 351,
+          "name_matches": 9,
+          "unmatched_count": 0
+        },
+        "2021": {
+          "matched_municipalities": 351,
+          "name_matches": 8,
+          "unmatched_count": 0
+        },
+        "2022": {
+          "matched_municipalities": 351,
+          "name_matches": 8,
+          "unmatched_count": 0
+        },
+        "2023": {
+          "matched_municipalities": 351,
+          "name_matches": 8,
+          "unmatched_count": 0
+        },
+        "2024": {
+          "matched_municipalities": 351,
+          "name_matches": 4,
+          "unmatched_count": 0
+        }
+      },
+      "n_section_3a": 177,
+      "n_not_section_3a": 174,
+      "did": {
+        "section_3a_vs_not__asinh_multifamily": {
+          "nobs": 3510,
+          "n_municipalities": 351,
+          "outcome": "asinh_multifamily",
+          "coefficient": {
+            "term": "treat_post",
+            "coef": -0.06420892988705985,
+            "cluster_se": 0.13576382713573001,
+            "ci95_low": -0.3303011414764124,
+            "ci95_high": 0.2018832817022927,
+            "p_value": 0.6362518584049399,
+            "conley_30km_se": 0.13773049623561678,
+            "conley_30km_ci95_low": -0.33416070250886876,
+            "conley_30km_ci95_high": 0.20574284273474908
+          },
+          "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+        },
+        "rapid_transit_vs_not_3a__asinh_multifamily": {
+          "nobs": 1860,
+          "n_municipalities": 186,
+          "outcome": "asinh_multifamily",
+          "coefficient": {
+            "term": "treat_post",
+            "coef": 0.7086628856303337,
+            "cluster_se": 0.585064367448438,
+            "ci95_low": -0.43804220320631326,
+            "ci95_high": 1.8553679744669807,
+            "p_value": 0.2257972014557429,
+            "conley_30km_se": 0.3304135119938725,
+            "conley_30km_ci95_low": 0.06105240212234375,
+            "conley_30km_ci95_high": 1.3562733691383237
+          },
+          "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+        },
+        "rapid_transit_vs_adjacent_small__asinh_multifamily": {
+          "nobs": 470,
+          "n_municipalities": 47,
+          "outcome": "asinh_multifamily",
+          "coefficient": {
+            "term": "treat_post",
+            "coef": 0.5925584049247044,
+            "cluster_se": 0.6496071936427438,
+            "ci95_low": -0.6806482987132103,
+            "ci95_high": 1.865765108562619,
+            "p_value": 0.3616742013354798,
+            "conley_30km_se": 0.4044101906097146,
+            "conley_30km_ci95_low": -0.20008556867033633,
+            "conley_30km_ci95_high": 1.385202378519745
+          },
+          "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+        },
+        "section_3a_within_35_miles__asinh_multifamily": {
+          "nobs": 1610,
+          "n_municipalities": 161,
+          "outcome": "asinh_multifamily",
+          "coefficient": {
+            "term": "treat_post",
+            "coef": -0.15360341362525404,
+            "cluster_se": 0.2563309035837377,
+            "ci95_low": -0.6560027527739891,
+            "ci95_high": 0.348795925523481,
+            "p_value": 0.5490136770093741,
+            "conley_30km_se": 0.2563159474437651,
+            "conley_30km_ci95_low": -0.6559826706150336,
+            "conley_30km_ci95_high": 0.34877584336452555
+          },
+          "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+        },
+        "section_3a_vs_not__multifamily_per_1k_stock": {
+          "nobs": 3510,
+          "n_municipalities": 351,
+          "outcome": "multifamily_per_1k_stock",
+          "coefficient": {
+            "term": "treat_post",
+            "coef": -0.32037275902862816,
+            "cluster_se": 0.5193794156961101,
+            "ci95_low": -1.3383377081044614,
+            "ci95_high": 0.697592190047205,
+            "p_value": 0.5373418400234016,
+            "conley_30km_se": 0.6133738099112067,
+            "conley_30km_ci95_low": -1.5225854264545933,
+            "conley_30km_ci95_high": 0.8818399083973371
+          },
+          "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+        },
+        "rapid_transit_vs_not_3a__multifamily_per_1k_stock": {
+          "nobs": 1860,
+          "n_municipalities": 186,
+          "outcome": "multifamily_per_1k_stock",
+          "coefficient": {
+            "term": "treat_post",
+            "coef": -0.9533249082063653,
+            "cluster_se": 2.2594107517944426,
+            "ci95_low": -5.381688608006041,
+            "ci95_high": 3.4750387915933096,
+            "p_value": 0.6730723225099607,
+            "conley_30km_se": 1.3623515380592726,
+            "conley_30km_ci95_low": -3.6235339228025394,
+            "conley_30km_ci95_high": 1.716884106389809
+          },
+          "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+        },
+        "rapid_transit_vs_adjacent_small__multifamily_per_1k_stock": {
+          "nobs": 470,
+          "n_municipalities": 47,
+          "outcome": "multifamily_per_1k_stock",
+          "coefficient": {
+            "term": "treat_post",
+            "coef": -1.4010201810520715,
+            "cluster_se": 2.617186146345001,
+            "ci95_low": -6.530610768725449,
+            "ci95_high": 3.7285704066213055,
+            "p_value": 0.5924317442097862,
+            "conley_30km_se": 1.9118876832490186,
+            "conley_30km_ci95_low": -5.148320040220147,
+            "conley_30km_ci95_high": 2.3462796781160047
+          },
+          "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+        },
+        "section_3a_within_35_miles__multifamily_per_1k_stock": {
+          "nobs": 1610,
+          "n_municipalities": 161,
+          "outcome": "multifamily_per_1k_stock",
+          "coefficient": {
+            "term": "treat_post",
+            "coef": -2.124443926843873,
+            "cluster_se": 2.4334113517476235,
+            "ci95_low": -6.893842535840144,
+            "ci95_high": 2.644954682152398,
+            "p_value": 0.38264609568715446,
+            "conley_30km_se": 2.008917115350859,
+            "conley_30km_ci95_low": -6.061921472931557,
+            "conley_30km_ci95_high": 1.8130336192438103
+          },
+          "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+        },
+        "section_3a_vs_not__asinh_total": {
+          "nobs": 3510,
+          "n_municipalities": 351,
+          "outcome": "asinh_total",
+          "coefficient": {
+            "term": "treat_post",
+            "coef": -0.3066916721163436,
+            "cluster_se": 0.08509185945618714,
+            "ci95_low": -0.47346865202801447,
+            "ci95_high": -0.1399146922046728,
+            "p_value": 0.0003130649972835996,
+            "conley_30km_se": 0.09048192531691189,
+            "conley_30km_ci95_low": -0.48403624573749093,
+            "conley_30km_ci95_high": -0.12934709849519632
+          },
+          "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+        },
+        "rapid_transit_vs_not_3a__asinh_total": {
+          "nobs": 1860,
+          "n_municipalities": 186,
+          "outcome": "asinh_total",
+          "coefficient": {
+            "term": "treat_post",
+            "coef": 0.3528323903783196,
+            "cluster_se": 0.37244102185550826,
+            "ci95_low": -0.37713859882377176,
+            "ci95_high": 1.0828033795804108,
+            "p_value": 0.3434599292640105,
+            "conley_30km_se": 0.18826788859681173,
+            "conley_30km_ci95_low": -0.016172671271431405,
+            "conley_30km_ci95_high": 0.7218374520280706
+          },
+          "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+        },
+        "rapid_transit_vs_adjacent_small__asinh_total": {
+          "nobs": 470,
+          "n_municipalities": 47,
+          "outcome": "asinh_total",
+          "coefficient": {
+            "term": "treat_post",
+            "coef": 0.8493778925670619,
+            "cluster_se": 0.43965753422438264,
+            "ci95_low": -0.012335040044414325,
+            "ci95_high": 1.711090825178538,
+            "p_value": 0.05337086642360137,
+            "conley_30km_se": 0.28457612292696755,
+            "conley_30km_ci95_low": 0.29160869163020553,
+            "conley_30km_ci95_high": 1.407147093503918
+          },
+          "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+        },
+        "section_3a_within_35_miles__asinh_total": {
+          "nobs": 1610,
+          "n_municipalities": 161,
+          "outcome": "asinh_total",
+          "coefficient": {
+            "term": "treat_post",
+            "coef": 0.01838234629454343,
+            "cluster_se": 0.201247494426523,
+            "ci95_low": -0.3760554947603669,
+            "ci95_high": 0.4128201873494538,
+            "p_value": 0.9272208555252289,
+            "conley_30km_se": 0.13238919487749432,
+            "conley_30km_ci95_low": -0.24110047566534543,
+            "conley_30km_ci95_high": 0.2778651682544323
+          },
+          "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+        }
+      },
+      "event_study": {
+        "asinh_multifamily": {
+          "outcome": "asinh_multifamily",
+          "base_year": 2020,
+          "nobs": 3510,
+          "coefficients": [
+            {
+              "year": 2015,
+              "coef": -0.25051046456749804,
+              "cluster_se": 0.2121774630689807,
+              "ci95_low": -0.6663706505137776,
+              "ci95_high": 0.1653497213787815,
+              "p_value": 0.23773590539749512,
+              "base": false
+            },
+            {
+              "year": 2016,
+              "coef": -0.05745514179543999,
+              "cluster_se": 0.2111597827720983,
+              "ci95_low": -0.471320711012054,
+              "ci95_high": 0.35641042742117407,
+              "p_value": 0.7855503551094075,
+              "base": false
+            },
+            {
+              "year": 2017,
+              "coef": -0.19072432767665742,
+              "cluster_se": 0.19280099609326812,
+              "ci95_low": -0.5686073362029106,
+              "ci95_high": 0.18715868084959575,
+              "p_value": 0.3225511353137752,
+              "base": false
+            },
+            {
+              "year": 2018,
+              "coef": -0.1522968605234217,
+              "cluster_se": 0.1850591101030179,
+              "ci95_low": -0.5150060513363692,
+              "ci95_high": 0.21041233028952586,
+              "p_value": 0.4105288498435439,
+              "base": false
+            },
+            {
+              "year": 2019,
+              "coef": -0.07468882265711142,
+              "cluster_se": 0.14178677110605672,
+              "ci95_low": -0.35258578750920694,
+              "ci95_high": 0.20320814219498412,
+              "p_value": 0.5983542723354369,
+              "base": false
+            },
+            {
+              "year": 2020,
+              "coef": 0.0,
+              "cluster_se": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "base": true
+            },
+            {
+              "year": 2021,
+              "coef": -0.0907397999016941,
+              "cluster_se": 0.16352995526354444,
+              "ci95_low": -0.4112526226116875,
+              "ci95_high": 0.22977302280829925,
+              "p_value": 0.578975494760567,
+              "base": false
+            },
+            {
+              "year": 2022,
+              "coef": -0.17123371900841905,
+              "cluster_se": 0.1813217815618902,
+              "ci95_low": -0.5266178804823627,
+              "ci95_high": 0.18415044246552453,
+              "p_value": 0.3449837950559954,
+              "base": false
+            },
+            {
+              "year": 2023,
+              "coef": -0.1571783846801932,
+              "cluster_se": 0.2015378931943191,
+              "ci95_low": -0.5521853968611388,
+              "ci95_high": 0.23782862750075232,
+              "p_value": 0.4354527125224775,
+              "base": false
+            },
+            {
+              "year": 2024,
+              "coef": -0.3214675607714748,
+              "cluster_se": 0.21656126418179658,
+              "ci95_low": -0.7459198390142601,
+              "ci95_high": 0.1029847174713105,
+              "p_value": 0.1376979128866035,
+              "base": false
+            }
+          ],
+          "pretrend_f": 2.3043574019793707,
+          "pretrend_p": 0.8056266736106893,
+          "pretrend_df": 5,
+          "motivation": "The event study tests whether Section 3A communities and other municipalities had parallel permit paths before the January 2021 enactment, and how gaps evolved afterward."
+        },
+        "multifamily_per_1k_stock": {
+          "outcome": "multifamily_per_1k_stock",
+          "base_year": 2020,
+          "nobs": 3510,
+          "coefficients": [
+            {
+              "year": 2015,
+              "coef": 1.148220839275501,
+              "cluster_se": 1.1725413746833553,
+              "ci95_low": -1.1499180254869605,
+              "ci95_high": 3.4463597040379623,
+              "p_value": 0.3274523832253541,
+              "base": false
+            },
+            {
+              "year": 2016,
+              "coef": 1.592996803173921,
+              "cluster_se": 1.2057071625210771,
+              "ci95_low": -0.770145811269372,
+              "ci95_high": 3.956139417617214,
+              "p_value": 0.1864301245528467,
+              "base": false
+            },
+            {
+              "year": 2017,
+              "coef": 0.8382972271160575,
+              "cluster_se": 1.0239353993934244,
+              "ci95_low": -1.1685792781906903,
+              "ci95_high": 2.845173732422805,
+              "p_value": 0.41295686338411874,
+              "base": false
+            },
+            {
+              "year": 2018,
+              "coef": 1.1330427598211683,
+              "cluster_se": 1.1365016478254473,
+              "ci95_low": -1.0944595382871327,
+              "ci95_high": 3.3605450579294693,
+              "p_value": 0.31878560161928127,
+              "base": false
+            },
+            {
+              "year": 2019,
+              "coef": -0.045787505026740206,
+              "cluster_se": 0.5692087536109437,
+              "ci95_low": -1.1614161617891232,
+              "ci95_high": 1.0698411517356428,
+              "p_value": 0.9358868215032812,
+              "base": false
+            },
+            {
+              "year": 2020,
+              "coef": 0.0,
+              "cluster_se": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "base": true
+            },
+            {
+              "year": 2021,
+              "coef": 0.43939860007560805,
+              "cluster_se": 0.6353339915923454,
+              "ci95_low": -0.8058331415994624,
+              "ci95_high": 1.6846303417506785,
+              "p_value": 0.489186968368436,
+              "base": false
+            },
+            {
+              "year": 2022,
+              "coef": 0.6345639306017449,
+              "cluster_se": 1.002983990693431,
+              "ci95_low": -1.3312485682276365,
+              "ci95_high": 2.6003764294311265,
+              "p_value": 0.5269452252419806,
+              "base": false
+            },
+            {
+              "year": 2023,
+              "coef": 0.7194098031567435,
+              "cluster_se": 1.1086372056659601,
+              "ci95_low": -1.453479191869663,
+              "ci95_high": 2.89229879818315,
+              "p_value": 0.516394198617351,
+              "base": false
+            },
+            {
+              "year": 2024,
+              "coef": 0.03631671295783082,
+              "cluster_se": 1.314132016193092,
+              "ci95_low": -2.5393347097116368,
+              "ci95_high": 2.6119681356272983,
+              "p_value": 0.9779528568681548,
+              "base": false
+            }
+          ],
+          "pretrend_f": 2.2125421075830167,
+          "pretrend_p": 0.8190222870748762,
+          "pretrend_df": 5,
+          "motivation": "The event study tests whether Section 3A communities and other municipalities had parallel permit paths before the January 2021 enactment, and how gaps evolved afterward."
+        },
+        "asinh_total": {
+          "outcome": "asinh_total",
+          "base_year": 2020,
+          "nobs": 3510,
+          "coefficients": [
+            {
+              "year": 2015,
+              "coef": 0.13997350570517508,
+              "cluster_se": 0.1259547512242822,
+              "ci95_low": -0.10689327037612031,
+              "ci95_high": 0.38684028178647045,
+              "p_value": 0.26643927128113576,
+              "base": false
+            },
+            {
+              "year": 2016,
+              "coef": 0.27146900161397775,
+              "cluster_se": 0.11937089445512412,
+              "ci95_low": 0.037506347679602425,
+              "ci95_high": 0.5054316555483531,
+              "p_value": 0.02295612242441386,
+              "base": false
+            },
+            {
+              "year": 2017,
+              "coef": 0.11171121456528159,
+              "cluster_se": 0.11750930746778149,
+              "ci95_low": -0.11860279591981375,
+              "ci95_high": 0.3420252250503769,
+              "p_value": 0.3417777935123082,
+              "base": false
+            },
+            {
+              "year": 2018,
+              "coef": 0.07508869026025944,
+              "cluster_se": 0.1188918499429302,
+              "ci95_low": -0.15793505368322425,
+              "ci95_high": 0.3081124342037431,
+              "p_value": 0.5276669900808771,
+              "base": false
+            },
+            {
+              "year": 2019,
+              "coef": 0.0018819790900124022,
+              "cluster_se": 0.0878290699784336,
+              "ci95_low": -0.17025983486336554,
+              "ci95_high": 0.17402379304339033,
+              "p_value": 0.9829044397455807,
+              "base": false
+            },
+            {
+              "year": 2020,
+              "coef": 0.0,
+              "cluster_se": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "base": true
+            },
+            {
+              "year": 2021,
+              "coef": -0.09470093431476244,
+              "cluster_se": 0.10023825212390278,
+              "ci95_low": -0.29116429835085744,
+              "ci95_high": 0.10176242972133258,
+              "p_value": 0.3447822159654379,
+              "base": false
+            },
+            {
+              "year": 2022,
+              "coef": -0.12502931736745865,
+              "cluster_se": 0.10608598649705228,
+              "ci95_low": -0.3329540301660836,
+              "ci95_high": 0.08289539543116631,
+              "p_value": 0.23857110978933194,
+              "base": false
+            },
+            {
+              "year": 2023,
+              "coef": -0.24006209684718693,
+              "cluster_se": 0.14437997674551425,
+              "ci95_low": -0.5230416513571254,
+              "ci95_high": 0.04291745766275151,
+              "p_value": 0.09637040836420761,
+              "base": false
+            },
+            {
+              "year": 2024,
+              "coef": -0.3668914124463494,
+              "cluster_se": 0.1454604438773804,
+              "ci95_low": -0.6519886436212248,
+              "ci95_high": -0.08179418127147398,
+              "p_value": 0.011659812490073558,
+              "base": false
+            }
+          ],
+          "pretrend_f": 6.330598693486045,
+          "pretrend_p": 0.27536604195512154,
+          "pretrend_df": 5,
+          "motivation": "The event study tests whether Section 3A communities and other municipalities had parallel permit paths before the January 2021 enactment, and how gaps evolved afterward."
+        }
+      },
+      "event_study_rapid_transit": {
+        "outcome": "asinh_multifamily",
+        "base_year": 2020,
+        "nobs": 1860,
+        "coefficients": [
+          {
+            "year": 2015,
+            "coef": -0.17429028255499418,
+            "cluster_se": 0.8510862113252035,
+            "ci95_low": -1.8423886044910385,
+            "ci95_high": 1.4938080393810502,
+            "p_value": 0.8377395627366222,
+            "base": false
+          },
+          {
+            "year": 2016,
+            "coef": -0.7926044990790712,
+            "cluster_se": 0.8537762748311623,
+            "ci95_low": -2.4659752486029203,
+            "ci95_high": 0.8807662504447779,
+            "p_value": 0.3532252595696356,
+            "base": false
+          },
+          {
+            "year": 2017,
+            "coef": -1.3303911957668735,
+            "cluster_se": 0.7515303132974404,
+            "ci95_low": -2.8033635431199597,
+            "ci95_high": 0.14258115158621298,
+            "p_value": 0.07668668680826346,
+            "base": false
+          },
+          {
+            "year": 2018,
+            "coef": -0.981838089281434,
+            "cluster_se": 0.5141160241509689,
+            "ci95_low": -1.9894869804922577,
+            "ci95_high": 0.02581080192938967,
+            "p_value": 0.05616415400367043,
+            "base": false
+          },
+          {
+            "year": 2019,
+            "coef": -0.2711772048620899,
+            "cluster_se": 0.4609625426978238,
+            "ci95_low": -1.1746471867718313,
+            "ci95_high": 0.6322927770476516,
+            "p_value": 0.55634122259081,
+            "base": false
+          },
+          {
+            "year": 2020,
+            "coef": 0.0,
+            "cluster_se": 0.0,
+            "ci95_low": 0.0,
+            "ci95_high": 0.0,
+            "base": true
+          },
+          {
+            "year": 2021,
+            "coef": 0.02965012076657947,
+            "cluster_se": 0.36833018520261457,
+            "ci95_low": -0.692263776649513,
+            "ci95_high": 0.7515640181826719,
+            "p_value": 0.9358405876224721,
+            "base": false
+          },
+          {
+            "year": 2022,
+            "coef": 0.09532272827770905,
+            "cluster_se": 0.8311803343861497,
+            "ci95_low": -1.5337607917771034,
+            "ci95_high": 1.7244062483325213,
+            "p_value": 0.9086959370280088,
+            "base": false
+          },
+          {
+            "year": 2023,
+            "coef": 0.1594738552702154,
+            "cluster_se": 0.9248684639457304,
+            "ci95_low": -1.6532350245002978,
+            "ci95_high": 1.9721827350407284,
+            "p_value": 0.8631005206279067,
+            "base": false
+          },
+          {
+            "year": 2024,
+            "coef": 0.34579015593812656,
+            "cluster_se": 0.9583836405564766,
+            "ci95_low": -1.532607262924948,
+            "ci95_high": 2.2241875748012014,
+            "p_value": 0.7182447984625561,
+            "base": false
+          }
+        ],
+        "pretrend_f": 20.18603871148352,
+        "pretrend_p": 0.001153141667829889,
+        "pretrend_df": 5,
+        "motivation": "The event study tests whether Section 3A communities and other municipalities had parallel permit paths before the January 2021 enactment, and how gaps evolved afterward."
+      },
+      "identification_limits": [
+        "Section 3A was enacted in January 2021, but compliance deadlines run from December 2023 to December 2025.",
+        "Municipal zoning changes can precede or lag permit issuance, so annual permits are an early supply indicator rather than a completed-rent outcome.",
+        "Anticipation before formal compliance deadlines can contaminate pre-deadline years.",
+        "Staggered deadlines mean a single post indicator does not match every community's legal compliance date.",
+        "Boston is exempt from Section 3A and is included among the 174 municipalities not classified as Section 3A communities."
+      ],
+      "panel_rows": 3510,
+      "unused_non_3a_rows": 1740
+    },
+    "measurement_error": {
+      "reliability_ratios": {
+        "ln_median_renter_income_2024": {
+          "n": 303,
+          "var_observed": 0.13552365403481204,
+          "mean_noise_variance": 0.075288209149328,
+          "reliability_ratio": 0.4444644391746648
+        },
+        "ln_median_gross_rent_2024": {
+          "n": 333,
+          "var_observed": 0.0949083432136308,
+          "mean_noise_variance": 0.027419412906467485,
+          "reliability_ratio": 0.7110958638826024
+        },
+        "delta_ln_median_renter_income": {
+          "n": 286,
+          "var_observed": 0.12113966389780728,
+          "mean_noise_variance": 0.12647489077825813,
+          "reliability_ratio": -0.0440419488446957
+        },
+        "ln_median_renter_income_cv_lt_10": {
+          "n": 52,
+          "var_observed": 0.1528715418282118,
+          "mean_noise_variance": 0.004733939768708632,
+          "reliability_ratio": 0.9690332176146405
+        },
+        "delta_ln_median_renter_income_cv_lt_10": {
+          "n": 52,
+          "var_observed": 0.022843595606981838,
+          "mean_noise_variance": 0.01283759089098507,
+          "reliability_ratio": 0.4380223187342087
+        }
+      },
+      "cross_section_baseline_coef": 0.5231370222250356,
+      "monte_carlo": {
+        "draws": 1000,
+        "seed": 42,
+        "mean_coef": 0.3267392741783188,
+        "mean_attenuation": 0.19639774804671678,
+        "p025": 0.25165209032345,
+        "p975": 0.3997909172831909,
+        "note": "Intervals combine coefficient sampling variation from the perturbed ACS draws; they are not HC3 confidence intervals."
+      },
+      "simex_cross_section": {
+        "seed": 42,
+        "draws_per_zeta": 200,
+        "zeta": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "mean_coef": [
+          0.5231370222250356,
+          0.4038670978547495,
+          0.32894883296138405,
+          0.2774390886121139,
+          0.23564924368510187
+        ],
+        "extrapolated_zeta_minus_1": 0.8127383630273213,
+        "naive_coef": 0.5231370222250356
+      },
+      "simex_first_difference": {
+        "seed": 42,
+        "draws_per_zeta": 200,
+        "zeta": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "mean_coef": [
+          0.18669314248182942,
+          0.1244990141902041,
+          0.08709285489058434,
+          0.06687142818168051,
+          0.059591527820598005
+        ],
+        "extrapolated_zeta_minus_1": 0.3566951080971754,
+        "naive_coef": 0.18669314248182942,
+        "reliable_for_extrapolation": false,
+        "flag": "First-difference reliability is too low for SIMEX extrapolation to be treated as reliable."
+      },
+      "method_notes": [
+        "SE = MOE / 1.645. The delta-method SE for ln(x) is SE(x) / x.",
+        "Reliability ratio lambda = 1 - mean(noise variance) / variance(observed).",
+        "SIMEX follows Cook and Stefanski (1994): add noise at multipliers zeta and extrapolate the quadratic fit to zeta = -1."
+      ]
+    },
+    "central_question": "What explains municipal rental prices and multifamily housing supply across Massachusetts' 351 municipalities, and what do spatial spillovers, ACS survey measurement error, and the MBTA Communities Act reveal about what municipal-level public data can and cannot causally identify?"
   },
   "simulator": {
     "disclosure": "All Policy Lab outputs are hypothetical comparative-static simulations. They are not forecasts of Massachusetts rents and are not estimated from the municipal Census panel.",

@@ -1,0 +1,91 @@
+{
+  "reliability_ratios": {
+    "ln_median_renter_income_2024": {
+      "n": 303,
+      "var_observed": 0.13552365403481204,
+      "mean_noise_variance": 0.075288209149328,
+      "reliability_ratio": 0.4444644391746648
+    },
+    "ln_median_gross_rent_2024": {
+      "n": 333,
+      "var_observed": 0.0949083432136308,
+      "mean_noise_variance": 0.027419412906467485,
+      "reliability_ratio": 0.7110958638826024
+    },
+    "delta_ln_median_renter_income": {
+      "n": 286,
+      "var_observed": 0.12113966389780728,
+      "mean_noise_variance": 0.12647489077825813,
+      "reliability_ratio": -0.0440419488446957
+    },
+    "ln_median_renter_income_cv_lt_10": {
+      "n": 52,
+      "var_observed": 0.1528715418282118,
+      "mean_noise_variance": 0.004733939768708632,
+      "reliability_ratio": 0.9690332176146405
+    },
+    "delta_ln_median_renter_income_cv_lt_10": {
+      "n": 52,
+      "var_observed": 0.022843595606981838,
+      "mean_noise_variance": 0.01283759089098507,
+      "reliability_ratio": 0.4380223187342087
+    }
+  },
+  "cross_section_baseline_coef": 0.5231370222250356,
+  "monte_carlo": {
+    "draws": 1000,
+    "seed": 42,
+    "mean_coef": 0.3267392741783188,
+    "mean_attenuation": 0.19639774804671678,
+    "p025": 0.25165209032345,
+    "p975": 0.3997909172831909,
+    "note": "Intervals combine coefficient sampling variation from the perturbed ACS draws; they are not HC3 confidence intervals."
+  },
+  "simex_cross_section": {
+    "seed": 42,
+    "draws_per_zeta": 200,
+    "zeta": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "mean_coef": [
+      0.5231370222250356,
+      0.4038670978547495,
+      0.32894883296138405,
+      0.2774390886121139,
+      0.23564924368510187
+    ],
+    "extrapolated_zeta_minus_1": 0.8127383630273213,
+    "naive_coef": 0.5231370222250356
+  },
+  "simex_first_difference": {
+    "seed": 42,
+    "draws_per_zeta": 200,
+    "zeta": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "mean_coef": [
+      0.18669314248182942,
+      0.1244990141902041,
+      0.08709285489058434,
+      0.06687142818168051,
+      0.059591527820598005
+    ],
+    "extrapolated_zeta_minus_1": 0.3566951080971754,
+    "naive_coef": 0.18669314248182942,
+    "reliable_for_extrapolation": false,
+    "flag": "First-difference reliability is too low for SIMEX extrapolation to be treated as reliable."
+  },
+  "method_notes": [
+    "SE = MOE / 1.645. The delta-method SE for ln(x) is SE(x) / x.",
+    "Reliability ratio lambda = 1 - mean(noise variance) / variance(observed).",
+    "SIMEX follows Cook and Stefanski (1994): add noise at multipliers zeta and extrapolate the quadratic fit to zeta = -1."
+  ]
+}

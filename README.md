@@ -8,7 +8,7 @@
 - Technical appendix PDF: https://wilfred1x.github.io/massachusetts-housing-economics-lab/downloads/technical_appendix.pdf
 - v6.0.0 release: https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v6.0.0
 
-Empirical research platform examining Massachusetts housing affordability, supply, and rent dynamics across all 351 municipalities.
+Applied economics study of municipal rental prices and multifamily housing supply across all 351 Massachusetts municipalities, including spatial spillovers, ACS measurement error, and the MBTA Communities Act.
 
 **Author:** Wilfred Assolloh, Bunker Hill Community College  
 **Contact:** wilfredassolloh@gmail.com  

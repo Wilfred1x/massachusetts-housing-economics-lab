@@ -471,6 +471,10 @@ def main() -> None:
     _write_json(WEB_PUBLIC_DATA / "spatial_results.json", spatial)
     latest.to_csv(WEB_PUBLIC_DATA / "municipalities_acs2024.csv", index=False)
     earlier.to_csv(WEB_PUBLIC_DATA / "municipalities_acs2019.csv", index=False)
+    print("Running v7 MBTA, Conley, and measurement-error analyses...")
+    from scripts.run_v7 import main as run_v7
+
+    run_v7()
     print("Pipeline complete.")
     print(json.dumps(analysis["headline"], indent=2))
 

@@ -153,9 +153,11 @@ export default function AnalysisPage({ lab }: { lab: LabBundle }) {
         </table>
       </section>
 
+      <p className="text-sm leading-6">Motivation: Tests whether municipal rents rise with income after vacancy and population scale. County fixed effects test omitted regional amenities. First differences test within-town changes after ACS measurement noise.</p>
       <RegressionTable title="Cross-section log OLS, HC3" model={baseline} />
       <RegressionTable title="County fixed effects, HC3" model={county} />
       <RegressionTable title="Two-period first-difference panel, HC3" model={panel} />
+      <V7Study lab={lab} />
       <DiagnosticsLab lab={lab} />
 
       <section className="rounded-2xl border-l-4 border-brick bg-white p-5">
@@ -172,6 +174,83 @@ export default function AnalysisPage({ lab }: { lab: LabBundle }) {
         </p>
       </section>
     </div>
+  );
+}
+
+function V7Study({ lab }: { lab: LabBundle }) {
+  const analysis = lab.analysis as {
+    conley?: Record<string, { coefficients: { term: string; conley_se: number; ci95_low: number; ci95_high: number }[] }>;
+    mbta_policy_study?: {
+      did: Record<string, { coefficient: { coef: number; cluster_se: number; p_value: number; conley_30km_se: number }; motivation: string; nobs: number }>;
+      event_study: Record<string, { pretrend_f: number; pretrend_p: number; coefficients: { year: number; coef: number; ci95_low: number; ci95_high: number }[] }>;
+      identification_limits: string[];
+    };
+    measurement_error?: {
+      reliability_ratios: Record<string, { reliability_ratio: number }>;
+      simex_cross_section: { naive_coef: number; extrapolated_zeta_minus_1: number; zeta: number[]; mean_coef: number[] };
+      simex_first_difference: { flag: string; extrapolated_zeta_minus_1: number };
+      monte_carlo: { mean_coef: number; mean_attenuation: number; p025: number; p975: number };
+    };
+  };
+  const did = analysis.mbta_policy_study?.did.section_3a_vs_not__asinh_multifamily;
+  const event = analysis.mbta_policy_study?.event_study.asinh_multifamily;
+  const conley = analysis.conley?.["30km"]?.coefficients.find((row) => row.term === "ln_income");
+  const me = analysis.measurement_error;
+  if (!did || !event || !me) return null;
+  return (
+    <section className="space-y-4">
+      <article className="rounded-2xl border border-mist bg-white p-4">
+        <h3 className="font-serif text-xl text-navy">Conley spatial standard errors</h3>
+        <p className="mt-2 text-sm">Motivation: residual Moran’s I remains positive, so HC3 alone is not the primary cross-sectional inference.</p>
+        <p className="mt-2 text-sm">ln(income) Conley 30 km SE {conley ? conley.conley_se.toFixed(3) : "n/a"}; 95% CI [{conley ? conley.ci95_low.toFixed(3) : "n/a"}, {conley ? conley.ci95_high.toFixed(3) : "n/a"}].</p>
+      </article>
+      <article className="rounded-2xl border border-mist bg-white p-4">
+        <h3 className="font-serif text-xl text-navy">MBTA Communities Act permit study</h3>
+        <p className="mt-2 text-sm">{did.motivation}</p>
+        <p className="mt-2 text-sm">
+          TWFE DiD on asinh(5+ unit permits): {did.coefficient.coef.toFixed(3)} (clustered SE {did.coefficient.cluster_se.toFixed(3)},
+          p={did.coefficient.p_value.toFixed(3)}; Conley 30 km SE {did.coefficient.conley_30km_se.toFixed(3)}; N={did.nobs}).
+        </p>
+        <p className="mt-2 text-sm">Pre-trend joint test: F={event.pretrend_f.toFixed(2)}, p={event.pretrend_p.toFixed(3)}.</p>
+        <div className="mt-3 h-64">
+          <ResponsiveContainer>
+            <ScatterChart>
+              <CartesianGrid />
+              <XAxis dataKey="year" type="number" label={{ value: "Year", position: "insideBottom", offset: -2 }} />
+              <YAxis dataKey="coef" label={{ value: "Event-study coefficient (asinh units)", angle: -90, position: "insideLeft" }} />
+              <Tooltip />
+              <Scatter data={event.coefficients} fill="#1b3348" />
+            </ScatterChart>
+          </ResponsiveContainer>
+        </div>
+        <ul className="mt-3 list-disc pl-5 text-sm">
+          {(analysis.mbta_policy_study?.identification_limits ?? []).map((item) => <li key={item}>{item}</li>)}
+        </ul>
+      </article>
+      <article className="rounded-2xl border border-mist bg-white p-4">
+        <h3 className="font-serif text-xl text-navy">ACS measurement error and SIMEX</h3>
+        <p className="mt-2 text-sm">
+          Reliability ratios: ln(renter income) {me.reliability_ratios.ln_median_renter_income_2024.reliability_ratio.toFixed(3)};
+          ln(rent) {me.reliability_ratios.ln_median_gross_rent_2024.reliability_ratio.toFixed(3)};
+          Δln(renter income) {me.reliability_ratios.delta_ln_median_renter_income.reliability_ratio.toFixed(3)}.
+        </p>
+        <p className="mt-2 text-sm">
+          Cross-sectional SIMEX extrapolation to ζ=−1: {me.simex_cross_section.extrapolated_zeta_minus_1.toFixed(3)}
+          from naive {me.simex_cross_section.naive_coef.toFixed(3)}. {me.simex_first_difference.flag}
+        </p>
+        <div className="mt-3 h-56">
+          <ResponsiveContainer>
+            <ScatterChart>
+              <CartesianGrid />
+              <XAxis dataKey="zeta" type="number" label={{ value: "Added-noise multiplier ζ", position: "insideBottom", offset: -2 }} />
+              <YAxis dataKey="coef" label={{ value: "SIMEX coefficient", angle: -90, position: "insideLeft" }} />
+              <Tooltip />
+              <Scatter data={me.simex_cross_section.zeta.map((zeta, i) => ({ zeta, coef: me.simex_cross_section.mean_coef[i] }))} fill="#8f3d2c" />
+            </ScatterChart>
+          </ResponsiveContainer>
+        </div>
+      </article>
+    </section>
   );
 }
 

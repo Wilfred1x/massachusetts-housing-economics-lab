@@ -24,6 +24,24 @@ type Indicator = (typeof INDICATORS)[number][0];
 
 const STOPS = ["#2f5d50", "#7aa37a", "#e0c36a", "#d07a3a", "#8f3d2c"];
 
+function formatLayerValue(indicator: Indicator, value: number): string {
+  if (indicator === "median_gross_rent") return money(value);
+  if (indicator === "rent_to_income_renter" || indicator === "rent_burden_30_rate" || indicator === "rental_vacancy_rate" || indicator === "real_rent_growth" || indicator === "median_gross_rent_cv") {
+    return pct(value);
+  }
+  if (indicator === "population_density") return `${num(value, 0)} /sq mi`;
+  if (indicator === "distance_to_boston_miles") return `${num(value, 1)} mi`;
+  return num(value, 1);
+}
+
+function quintileLabels(values: number[], breaks: number[], indicator: Indicator): string[] {
+  if (!values.length || breaks.length < 4) return STOPS.map(() => "No numeric values");
+  const min = Math.min(...values);
+  const max = Math.max(...values);
+  const edges = [min, ...breaks, max];
+  return STOPS.map((_, i) => `${formatLayerValue(indicator, edges[i])} – ${formatLayerValue(indicator, edges[i + 1])}`);
+}
+
 function quantileBreaks(values: number[]): number[] {
   if (!values.length) return [];
   const sorted = [...values].sort((a, b) => a - b);
@@ -68,6 +86,7 @@ export default function MapPage({ lab }: { lab: LabBundle }) {
     .map((row) => row[indicator])
     .filter((v): v is number => typeof v === "number");
   const breaks = quantileBreaks(values.length ? values : [0, 1]);
+  const legendLabels = quintileLabels(values, breaks, indicator);
 
   const selectedTown = byId.get(selected);
   const compareTown = byId.get(compare);
@@ -182,7 +201,7 @@ export default function MapPage({ lab }: { lab: LabBundle }) {
           {STOPS.map((color, i) => (
             <span key={color} className="inline-flex items-center gap-1">
               <i className="inline-block h-3 w-3 rounded-sm" style={{ background: color }} />
-              {i === 0 ? "Lowest quintile" : i === STOPS.length - 1 ? "Highest quintile" : `Quintile ${i + 1}`}
+              {legendLabels[i]}
             </span>
           ))}
         </div>

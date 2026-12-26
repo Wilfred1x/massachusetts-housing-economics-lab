@@ -131,6 +131,26 @@
       "source_url": "https://www.census.gov/programs-surveys/acs/technical-documentation.html",
       "retrieval_date": "2026-12-26",
       "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "mbta_category",
+      "label": "MBTA Communities Section 3A statutory category",
+      "unit": "category",
+      "source_agency": "Massachusetts EOHLC",
+      "table_or_code": "760 CMR 72 community category table, as of 2025-01-14",
+      "source_url": "https://www.mass.gov/doc/section-3a-regulations-community-categories-and-reqs/download",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "bps_multifamily_units",
+      "label": "BPS imputed 5+ unit residential permits",
+      "unit": "housing units",
+      "source_agency": "U.S. Census Bureau",
+      "table_or_code": "BPS annual place files ne2015a-ne2024a",
+      "source_url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
     }
   ]
 }

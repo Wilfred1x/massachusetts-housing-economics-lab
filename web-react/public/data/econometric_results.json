@@ -1,0 +1,153 @@
+{
+  "motivation": {
+    "baseline_log_ols": "Tests whether municipal rents rise with income after vacancy and population scale, the omitted-amenity concern remaining.",
+    "wls_renter_weighted": "Tests whether the rent-income association changes when towns are weighted by renter population.",
+    "quantile_regression": "Tests whether the rent-income association differs across the rent distribution.",
+    "county_fixed_effects": "Tests whether the association survives county-level omitted regional amenities.",
+    "conley_spatial_hac": "Tests whether inference changes once residual spatial autocorrelation is allowed within 15, 30, and 50 km.",
+    "first_difference": "Tests whether within-municipality income changes line up with rent changes after ACS measurement noise.",
+    "mbta_did": "Tests whether Section 3A communities changed permitted multifamily supply relative to other municipalities after enactment."
+  },
+  "baseline_ols_coefficients": [
+    {
+      "term": "const",
+      "coef": 1.2765590798544926,
+      "hc3_se": 0.5211601081618391,
+      "hc3_ci95_low": 0.25510403767828893,
+      "hc3_ci95_high": 2.298014122030696
+    },
+    {
+      "term": "ln_income",
+      "coef": 0.45172817752991495,
+      "hc3_se": 0.044807935377272484,
+      "hc3_ci95_low": 0.36390623796886273,
+      "hc3_ci95_high": 0.5395501170909672
+    },
+    {
+      "term": "rental_vacancy_rate",
+      "coef": -0.18625943575076037,
+      "hc3_se": 0.44762025718659004,
+      "hc3_ci95_low": -1.063579018587033,
+      "hc3_ci95_high": 0.6910601470855124
+    },
+    {
+      "term": "ln_population",
+      "coef": 0.08924650874731134,
+      "hc3_se": 0.011753752037365143,
+      "hc3_ci95_low": 0.06620957807086138,
+      "hc3_ci95_high": 0.1122834394237613
+    }
+  ],
+  "conley": {
+    "15km": {
+      "cutoff_km": 15.0,
+      "kernel": "Bartlett",
+      "coefficients": [
+        {
+          "term": "const",
+          "coef": 1.2765590798544926,
+          "conley_se": 0.5537966459011481,
+          "ci95_low": 0.19111765388824242,
+          "ci95_high": 2.3620005058207427
+        },
+        {
+          "term": "ln_income",
+          "coef": 0.45172817752991495,
+          "conley_se": 0.047935130789941084,
+          "ci95_low": 0.3577753211816304,
+          "ci95_high": 0.5456810338781994
+        },
+        {
+          "term": "rental_vacancy_rate",
+          "coef": -0.18625943575076037,
+          "conley_se": 0.33463795429082727,
+          "ci95_low": -0.8421498261607818,
+          "ci95_high": 0.469630954659261
+        },
+        {
+          "term": "ln_population",
+          "coef": 0.08924650874731134,
+          "conley_se": 0.013674424731013846,
+          "ci95_low": 0.06244463627452421,
+          "ci95_high": 0.11604838122009847
+        }
+      ],
+      "min_eigenvalue": 1.2711583496483374e-06,
+      "positive_definite": true
+    },
+    "30km": {
+      "cutoff_km": 30.0,
+      "kernel": "Bartlett",
+      "coefficients": [
+        {
+          "term": "const",
+          "coef": 1.2765590798544926,
+          "conley_se": 0.5397480826167119,
+          "ci95_low": 0.2186528379257373,
+          "ci95_high": 2.334465321783248
+        },
+        {
+          "term": "ln_income",
+          "coef": 0.45172817752991495,
+          "conley_se": 0.04635502826440389,
+          "ci95_low": 0.36087232213168335,
+          "ci95_high": 0.5425840329281466
+        },
+        {
+          "term": "rental_vacancy_rate",
+          "coef": -0.18625943575076037,
+          "conley_se": 0.2922768920618242,
+          "ci95_low": -0.7591221441919358,
+          "ci95_high": 0.3866032726904151
+        },
+        {
+          "term": "ln_population",
+          "coef": 0.08924650874731134,
+          "conley_se": 0.016281863469087745,
+          "ci95_low": 0.05733405634789936,
+          "ci95_high": 0.12115896114672331
+        }
+      ],
+      "min_eigenvalue": 1.7259651705594508e-06,
+      "positive_definite": true
+    },
+    "50km": {
+      "cutoff_km": 50.0,
+      "kernel": "Bartlett",
+      "coefficients": [
+        {
+          "term": "const",
+          "coef": 1.2765590798544926,
+          "conley_se": 0.5153347534924247,
+          "ci95_low": 0.26650296300934007,
+          "ci95_high": 2.2866151966996453
+        },
+        {
+          "term": "ln_income",
+          "coef": 0.45172817752991495,
+          "conley_se": 0.04521233747007949,
+          "ci95_low": 0.36311199608855915,
+          "ci95_high": 0.5403443589712708
+        },
+        {
+          "term": "rental_vacancy_rate",
+          "coef": -0.18625943575076037,
+          "conley_se": 0.28871304046077634,
+          "ci95_low": -0.7521369950538819,
+          "ci95_high": 0.3796181235523612
+        },
+        {
+          "term": "ln_population",
+          "coef": 0.08924650874731134,
+          "conley_se": 0.02001585879717763,
+          "ci95_low": 0.05001542550484318,
+          "ci95_high": 0.12847759198977948
+        }
+      ],
+      "min_eigenvalue": 2.048321710061405e-06,
+      "positive_definite": true
+    }
+  },
+  "primary_inference": "Conley 30 km spatial HAC standard errors are the primary cross-sectional inference. HC3, SAR, and SEM are reported alongside.",
+  "nobs": 333
+}

@@ -7,12 +7,14 @@ export default function OverviewPage({ lab }: { lab: LabBundle }) {
   return (
     <div className="space-y-8">
       <section className="rounded-2xl bg-white p-6 shadow-card">
-        <p className="text-sm uppercase tracking-[0.18em] text-brick">Phase 1–4 research platform</p>
-        <h2 className="mt-2 font-serif text-3xl text-navy">Housing affordability across 351 Massachusetts municipalities</h2>
+        <p className="text-sm uppercase tracking-[0.18em] text-brick">Applied municipal housing economics</p>
+        <h2 className="mt-2 font-serif text-3xl text-navy">What explains rents and multifamily supply across 351 Massachusetts municipalities?</h2>
         <p className="mt-4 max-w-3xl leading-7">
-          This lab measures observed rents, incomes, vacancy, tenure, and permitted housing supply for every
-          Massachusetts city and town. Cross-sectional and two-period panel models describe associations in the
-          ACS record. The Policy Lab is a separate hypothetical calculator and is not a forecast.
+          The central question is what municipal rental prices and multifamily housing supply reveal once spatial
+          spillovers, ACS survey measurement error, and the MBTA Communities Act (M.G.L. c. 40A, § 3A) are taken
+          seriously. Cross-sectional associations, Conley spatial standard errors, first differences, and the
+          Section 3A permit study are reported as identification exercises, not as automatic causal findings.
+          The Policy Lab remains a separate hypothetical calculator and is not a forecast.
         </p>
       </section>
 
