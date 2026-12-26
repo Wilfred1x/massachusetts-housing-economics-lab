@@ -3,16 +3,16 @@
 **One-click access**
 
 - Live web app: https://wilfred1x.github.io/massachusetts-housing-economics-lab/
-- Executive brief PDF: https://wilfred1x.github.io/massachusetts-housing-economics-lab/executive_research_brief.pdf
-- Main working paper PDF: https://wilfred1x.github.io/massachusetts-housing-economics-lab/main_working_paper.pdf
-- Technical appendix PDF: https://wilfred1x.github.io/massachusetts-housing-economics-lab/technical_appendix.pdf
-- v5.0.0 release: https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v5.0.0
+- Executive brief PDF: https://wilfred1x.github.io/massachusetts-housing-economics-lab/downloads/executive_research_brief.pdf
+- Main working paper PDF: https://wilfred1x.github.io/massachusetts-housing-economics-lab/downloads/main_working_paper.pdf
+- Technical appendix PDF: https://wilfred1x.github.io/massachusetts-housing-economics-lab/downloads/technical_appendix.pdf
+- v6.0.0 release: https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v6.0.0
 
 Empirical research platform examining Massachusetts housing affordability, supply, and rent dynamics across all 351 municipalities.
 
 **Author:** Wilfred Assolloh, Bunker Hill Community College  
 **Contact:** wilfredassolloh@gmail.com  
-**Version:** 5.0.0
+**Version:** 6.0.0
 
 AI-assisted tools were used during project development, including programming, debugging, statistical implementation, cross-checking numerical results, and document preparation.
 
@@ -22,7 +22,8 @@ AI-assisted tools were used during project development, including programming, d
 - Descriptive statistics, HC3 OLS models, and a two-period municipality panel
 - Linear and constant-elasticity equilibrium solvers, implemented in Python and TypeScript
 - An 8-route React application with a 351-town Leaflet map and a clearly labeled hypothetical Policy Lab
-- A v5.0.0 publication suite: executive brief, main working paper, and technical appendix
+- A v6.0.0 publication suite: executive brief, main working paper, and technical appendix
+- Replication guide: `docs/REPLICATION_GUIDE.md`
 
 Observed Census values and hypothetical simulator outputs are kept separate throughout the site and the papers.
 

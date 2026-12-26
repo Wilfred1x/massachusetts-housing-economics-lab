@@ -47,7 +47,7 @@ table { font-size: 8.5pt; margin: 0.25em 0 0.45em 0; }
 </head>
 <body>
 
-<p class="kicker">Massachusetts Housing Economics Lab · Executive Research Brief · v5.0.0</p>
+<p class="kicker">Massachusetts Housing Economics Lab · Executive Research Brief · v6.0.0</p>
 <h1>Housing affordability across 351 Massachusetts municipalities</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
 wilfredassolloh@gmail.com · 26 December 2026</p>
@@ -56,81 +56,76 @@ equilibrium scenarios. Every figure is taken from the verified processed files i
 <h2>Observed Massachusetts evidence</h2>
 <div class="observed">
 <p>The ACS 2020–2024 statewide median gross rent is $1,762
-(MOE $9). Statewide median household income is
-$103,960 (MOE $527).
-The unweighted municipal median rent is $1,592.
-The unweighted municipal median renter rent-to-income ratio is 32.8%.
-The unweighted municipal median share of renter households paying at least 30 percent of income
-on rent is 51.5%.</p>
-<p>ACS median gross rent is published for 333 of 351 municipalities;
-18 towns have missing rent and are not filled with zeros.
-Census BPS 2024 imputed residential permits sum to 14,338 units across the 351 towns.
-The earlier non-overlapping ACS vintage is 2015–2019, when the statewide median gross rent was
-$1,282.</p>
+(MOE $9). That statewide median is not the household-weighted
+municipal median and is not the unweighted municipal median of $1,592.
+The ratio of median rent to median renter income is distinct from the B25070 household rent-burden distribution.
+ACS median gross rent is missing for 18 municipalities; those values are not imputed.</p>
 </div>
 <table>
-<thead><tr><th>Observed indicator</th><th>Value</th><th>Source</th></tr></thead>
+<thead><tr><th>Result</th><th>Estimate</th><th>95% CI or note</th></tr></thead>
 <tbody>
-<tr><td>Municipalities</td><td>351</td><td>TIGER county subdivisions, state FIPS 25</td></tr>
-<tr><td>ACS vintages</td><td>2020–2024 and 2015–2019</td><td>ACS 5-year estimates</td></tr>
-<tr><td>MA median gross rent, 2024</td><td>$1,762</td><td>ACS table B25064</td></tr>
-<tr><td>MA renter-occupied units, 2024</td><td>1,043,884</td><td>ACS table B25003</td></tr>
-<tr><td>Pearson rent–income correlation</td><td>0.507</td><td>Municipal panel, N=333</td></tr>
-<tr><td>Mean municipal real rent growth</td><td>7.9%</td><td>CPI-U adjusted, N=327</td></tr>
+<tr><td>WLS ln(income), renter-weighted</td><td>0.836</td><td>[0.754, 0.918]</td></tr>
+<tr><td>Quantile regression, q=0.50, ln(income)</td><td>0.684</td><td>[0.573, 0.795]</td></tr>
+<tr><td>Global Moran’s I, ln(rent)</td><td>0.522</td><td>permutation p=0.001</td></tr>
+<tr><td>Moran’s I, baseline OLS residuals</td><td>0.160</td><td>permutation p=0.001</td></tr>
+<tr><td>SAR ρ / SEM λ</td><td>0.398 / 0.374</td><td>exact log-determinant MLE</td></tr>
+<tr><td>First-difference Δln(income)</td><td>-0.064</td><td>[-0.263, 0.135]; p=0.527</td></tr>
 </tbody>
 </table>
-<h2>Econometric associations</h2>
+<p>The first-difference income coefficient is imprecise. Within-municipality variance of Δln(income) is
+0.0189, close to the ACS MOE noise
+approximation 0.0167.
+The high-precision subsample with rent and income CV below 10 percent has N=
+160.
+Classical measurement error in a regressor attenuates OLS toward zero; classical error in the dependent variable
+inflates standard errors without biasing coefficients. ACS uncertainty does not necessarily attenuate every coefficient.</p>
+<h2>Coverage, reliability, and missing rents</h2>
 <div class="observed">
-<p>In the baseline log OLS model of ln(median gross rent), N=333, R²=0.413,
-the HC3 coefficient on ln(median household income) is 0.554
-(SE 0.056, p-value <0.001).
-The two-period first-difference panel uses 327 municipalities.
-These coefficients are conditional associations, not causal effects of income or permits.</p>
+<p>The panel covers all 351 municipalities. ACS median gross rent is published for
+333 towns. The 18 towns without a published rent are listed
+in the technical appendix with population and renter-occupied counts. Census jam value −666666666 is recorded as missing.
+Coefficients of variation use SE = MOE/1.645. Reliability classes are High when CV &lt; 15%, Moderate when
+15% ≤ CV &lt; 30%, and Low when CV ≥ 30%.</p>
+<p>Statewide median household income is $103,960
+(MOE $527). The unweighted municipal median renter rent-to-income ratio is
+32.8%. The unweighted municipal median share of renter households
+paying at least 30 percent of income on rent is 51.5%.
+These municipal summaries are not substitutes for the statewide ACS median or for the household-level B25070 distribution.</p>
+<p>Baseline log-log OLS ln(income) coefficient:
+0.554
+[0.444, 0.665].
+Expanded-control ln(income) coefficient:
+0.088
+[-0.122, 0.297].
+Bootstrap 95% CI for the baseline income coefficient:
+[0.442, 0.664].</p>
 </div>
-<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>0.3036</td><td>0.6179</td><td>0.623</td></tr><tr><td>ln_income</td><td>0.5544</td><td>0.0563</td><td><0.001</td></tr><tr><td>vacancy</td><td>-0.1424</td><td>0.4886</td><td>0.771</td></tr><tr><td>permits</td><td>-0.0009</td><td>0.0015</td><td>0.558</td></tr><tr><td>renter_share</td><td>0.4991</td><td>0.1437</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0532</td><td>0.0159</td><td><0.001</td></tr></tbody></table>
-<h2>Municipal dispersion and panel results</h2>
-<div class="observed">
-<p>Published municipal median rents range from $555
-to $3,168.
-The household-weighted municipal median rent is $1,839.
-Highest published rents include Lincoln ($3,168),
-Dover, Lexington, Wellesley, and Brookline. Lowest published rents include Plympton
-($555),
-Worthington, Tisbury, Orange, and Boxford.</p>
-<p>In the first-difference panel, the HC3 coefficient on the change in ln(income) is
--0.071
-(SE 0.101,
-p-value 0.481).
-The within-town income association is imprecise. Mean municipal real rent growth is
-7.9%
-(p-value <0.001).</p>
-</div>
-<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>0.2705</td><td>0.0253</td><td><0.001</td></tr><tr><td>d_ln_income</td><td>-0.0714</td><td>0.1014</td><td>0.481</td></tr><tr><td>d_rental_vacancy_rate</td><td>-0.0717</td><td>0.2735</td><td>0.793</td></tr><tr><td>d_permits_per_1k</td><td>-0.0033</td><td>0.0020</td><td>0.100</td></tr><tr><td>d_renter_share</td><td>0.7147</td><td>0.4257</td><td>0.093</td></tr><tr><td>d_ln_population</td><td>0.3942</td><td>0.2246</td><td>0.079</td></tr></tbody></table>
+<h2 style="page-break-before: always;">Municipalities without a published ACS median rent</h2>
 <table>
-<thead><tr><th>Highest published median rents</th><th>Rent</th><th>Lowest published median rents</th><th>Rent</th></tr></thead>
+<thead><tr><th>Municipality</th><th>Population</th><th>Renter-occupied units</th></tr></thead>
 <tbody>
-<tr><td>Lincoln</td><td>$3,168</td><td>Plympton</td><td>$555</td></tr><tr><td>Dover</td><td>$2,917</td><td>Worthington</td><td>$633</td></tr><tr><td>Lexington</td><td>$2,891</td><td>Tisbury</td><td>$690</td></tr><tr><td>Wellesley</td><td>$2,886</td><td>Orange</td><td>$775</td></tr><tr><td>Brookline</td><td>$2,835</td><td>Boxford</td><td>$776</td></tr>
+<tr><td>Aquinnah</td><td>666</td><td>50</td></tr><tr><td>Berkley</td><td>6,829</td><td>75</td></tr><tr><td>Cheshire</td><td>3,216</td><td>166</td></tr><tr><td>Gosnold</td><td>31</td><td>10</td></tr><tr><td>Granby</td><td>6,080</td><td>118</td></tr><tr><td>Hawley</td><td>277</td><td>7</td></tr><tr><td>Heath</td><td>765</td><td>42</td></tr><tr><td>Monroe</td><td>122</td><td>14</td></tr><tr><td>Montgomery</td><td>796</td><td>12</td></tr><tr><td>Mount Washington</td><td>193</td><td>10</td></tr><tr><td>Peru</td><td>630</td><td>5</td></tr><tr><td>Savoy</td><td>795</td><td>14</td></tr><tr><td>Southampton</td><td>6,230</td><td>214</td></tr><tr><td>Tolland</td><td>540</td><td>13</td></tr><tr><td>Truro</td><td>1,708</td><td>159</td></tr><tr><td>Washington</td><td>526</td><td>19</td></tr><tr><td>Wenham</td><td>4,929</td><td>183</td></tr><tr><td>Windsor</td><td>1,065</td><td>17</td></tr>
 </tbody>
 </table>
-<p class="small">Eighteen municipalities have no published ACS 2024 median gross rent and are omitted from
-rent rankings. Missing values are not replaced with zeros.</p>
-<h2>Hypothetical scenario takeaways</h2>
+<p class="small">Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent.</p>
+<h2>How to read the spatial and scenario results</h2>
+<p>Moran’s I on ln(rent) and on OLS residuals is positive and unusual under 999 permutations. HC3 standard errors
+do not remove residual spatial association. SAR and SEM are spatial robustness models, not causal estimates of local policy.
+The Monte Carlo range uses literature-backed elasticity draws and a hypothetical 10 percent supply expansion.
+It is not a forecast of Massachusetts rents and is not a regression confidence interval.</p>
+<h2>Hypothetical scenarios</h2>
 <div class="hypothetical">
-<p>Calibrated to the statewide ACS median rent of $1,762 and
-1,043,884 renter-occupied units, a hypothetical 10 percent supply
-expansion in the constant-elasticity model with εs=0.86 and εd=−0.67 changes equilibrium rent by
--6.04 percent, to $1,656.
-A hypothetical 5 percent rent reduction requires a supply shift of
-8.16 percent under the same elasticities.
-These are comparative statics, not forecasts of Massachusetts rents.</p>
+<p>Policy Lab results are hypothetical comparative statics, not forecasts. Metropolitan elasticity benchmarks are not
+municipal rental-market estimates. A seeded Monte Carlo of 2000 draws after a 10 percent
+supply expansion produces rent percentiles p5 $1,655, p50 $1,676, and p95 $1,690.
+These bands describe simulated elasticity uncertainty, not regression confidence intervals.</p>
 </div>
-<h2>Documents and access</h2>
-<p>
-<a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/">Live web application</a> ·
-<a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/main_working_paper.pdf">Main working paper</a> ·
-<a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/technical_appendix.pdf">Technical appendix</a> ·
+<p class="small">
+<a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/">Live application</a> ·
+<a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/downloads/main_working_paper.pdf">Main working paper</a> ·
+<a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/downloads/technical_appendix.pdf">Technical appendix</a> ·
 <a href="https://github.com/Wilfred1x/massachusetts-housing-economics-lab">GitHub repository</a> ·
-<a href="https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v5.0.0">v5.0.0 release</a>
+<a href="https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v6.0.0">v6.0.0 release</a>
 </p>
 <p class="small">AI-assisted tools were used during project development, including programming, debugging, statistical implementation, cross-checking numerical results, and document preparation.</p>
 

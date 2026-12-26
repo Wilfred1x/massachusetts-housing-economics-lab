@@ -40,284 +40,157 @@ li { margin: 0.15em 0; }
 </head>
 <body>
 
-<p class="kicker">Massachusetts Housing Economics Lab · Working Paper · v5.0.0</p>
-<h1>Municipal rents, income, vacancy, and permitted supply in Massachusetts</h1>
-<p class="meta"><strong>Wilfred Assolloh</strong><br/>Bunker Hill Community College<br/>
+<p class="kicker">Massachusetts Housing Economics Lab · Working Paper · v6.0.0</p>
+<h1>Municipal rents, income, spatial association, and permitted supply in Massachusetts</h1>
+<p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
 wilfredassolloh@gmail.com · 26 December 2026</p>
-
 <h2>Abstract</h2>
-<p>This paper measures housing affordability across all 351 Massachusetts cities and towns using
-ACS 2015–2019 and ACS 2020–2024 5-year estimates, Census Building Permits Survey annual place files,
-BLS CPI-U annual averages, and Census cartographic boundaries. The ACS 2024 statewide median gross
-rent is $1,762. Across municipalities with published rents, the
-unweighted median is $1,592. A log-linear municipal
-regression finds a positive association between household income and rent after vacancy, permits,
-renter share, and population controls. A two-period first-difference model is reported with explicit
-causal caveats. Hypothetical supply-demand scenarios are presented separately and are not estimates
-from the municipal panel.</p>
-
+<p>This paper reports ACS, BPS, CPI-U, and TIGER evidence for all 351 Massachusetts municipalities.
+The ACS 2020–2024 statewide median gross rent is $1,762
+(MOE $9). Cross-sectional rent–income associations are precise.
+The two-period first-difference income coefficient is not. Spatial statistics show that municipal rents
+and baseline OLS residuals are spatially clustered. All regressions are descriptive associations.</p>
 <h2>1. Introduction</h2>
-<p>Massachusetts housing costs vary widely across a compact set of 351 municipalities. This paper
-asks four questions. How widely do median gross rents and renter rent-to-income ratios vary?
-Are higher municipal rents associated with higher incomes, lower rental vacancy, or recent permitted
-supply? Did real rents rise between the non-overlapping ACS 5-year periods? Under transparent
-supply-demand assumptions, how sensitive is hypothetical rent to supply expansion?</p>
-<p>The empirical sections use only fetched public data. Missing ACS values remain missing. The
-policy section reports mathematical comparative statics calibrated to the statewide ACS median rent.</p>
-
-<h2>2. Literature review</h2>
-<p>Saiz (2010) estimates metropolitan housing supply elasticities from physical and regulatory
-constraints and reports a Boston-area elasticity of 0.86, with Springfield at 1.52. The paper
-treats those figures as published metropolitan benchmarks, not as municipal elasticities for
-each of the 351 towns. Glaeser and Gyourko (2003) argue that building restrictions can drive a
-wedge between house prices and construction costs, and they distinguish that regulatory channel
-from a pure land-scarcity channel. Glaeser, Gyourko, and Saks (2005) develop the same
-supply-restriction argument for Manhattan and report that prices in regulated markets can sit
-well above the marginal cost of adding housing. Glaeser and Gyourko (2018) review the economics
-of housing supply and interpret the gap between prices and production costs as a regulatory tax,
-while noting that the evidence does not by itself prove the welfare cost of every local rule.
-Molloy (2020) reviews the literature and concludes that housing supply regulation raises average
-prices and rents, while emphasizing that distributional and sorting effects remain less settled.
-Albouy, Ehrlich, and Liu (2016) estimate that housing demand is price and income inelastic, with
-a preferred uncompensated price elasticity near −0.67 and an income elasticity near 0.67.</p>
-<p>These published estimates enter this project only as cited benchmarks for the hypothetical
-simulator. The municipal regressions below do not re-estimate Saiz elasticities or Albouy demand
-elasticities. The literature motivates the separation between observed local rents and a
-transparent comparative-static calculator, and it also motivates caution: a cross-sectional
-association between permits and rents is not the same object as a metropolitan supply elasticity.</p>
-
-<h2>3. Economic theoretical framework</h2>
-<p>Linear demand is Qd = a − bP and linear supply is Qs = c + dP, with b &gt; 0 and d &gt; 0.
-Setting Qd = Qs yields P* = (a − c)/(b + d) and Q* = a − bP*. Constant-elasticity demand is
-Qd = A P^εd and supply is Qs = B P^εs, with εd &lt; 0 &lt; εs. Setting the two curves equal yields
-P* = (A/B)^(1/(εs − εd)) and Q* = A (P*)^εd. Local slopes or scales are calibrated so the baseline
-equilibrium equals the chosen rent and quantity. A supply expansion shifts the relevant supply
-curve and produces a new hypothetical equilibrium. These identities are documented in the
-technical appendix and implemented in both Python and TypeScript.</p>
-
-<h2>4. Data and municipal coverage</h2>
-<p>The unit of observation is the Massachusetts county subdivision. The 2024 cartographic boundary
-file contains 351 municipalities. ACS 2024 5-year tables cover 2020–2024; ACS 2019 5-year tables
-cover 2015–2019. Dollar values in each vintage are already inflation-adjusted by Census to the
-final year of the period. Real comparisons convert both vintages to 2024 dollars with BLS CPI-U
-series CUUR0000SA0. The 2019 annual average is 255.657;
-the 2024 annual average is 313.689.</p>
-<p>ACS median gross rent is missing for 18 municipalities
-in 2024 and 15 municipalities in 2019. Median household
-income is missing for 2 municipalities in 2024. Median
-renter household income is missing for 48 municipalities.
-Five towns report the ACS top-code value 250,001 for median household income and have no published
-MOE. Census 90 percent margins of error are retained. Reliability flags use
-CV = (MOE/1.645)/estimate.</p>
-<p>BPS annual place files for 2019, 2024, and 2025 match all 351 municipalities. Four 2024 offices
-required a documented county-and-name match because the BPS MCD code differed from the TIGER GEOID.
-Seven municipalities changed county-subdivision codes between the 2019 and 2024 ACS vintages and
-were aligned by county and normalized name. In 2024, 77
-permit offices reported zero months; imputed annual totals are retained and months reported are recorded.</p>
-
-<h2>5. Empirical and econometric results</h2>
-<h3>5.1 Descriptive patterns</h3>
-<p>Among 333 municipalities with published ACS 2024 median gross rent,
-the unweighted mean is $1,635 and the household-weighted median
-is $1,839. The highest published municipal rents are
-Lincoln ($3,168); Dover ($2,917); Lexington ($2,891); Wellesley ($2,886); Brookline ($2,835). The lowest published municipal rents are Plympton ($555); Worthington ($633); Tisbury ($690); Orange ($775); Boxford ($776). The unweighted municipal median
-renter rent-to-income ratio is 32.8% among
-296 towns with both inputs. The municipal mean rent-burden rate
-(share paying at least 30 percent) is 49.8%.</p>
-<p>The Pearson correlation between municipal median rent and median household income is
+<p>The municipal frame covers every Massachusetts city and town. Observed Census records are kept
+separate from hypothetical Policy Lab scenarios. The statewide ACS median is not a household-weighted
+municipal median. The ratio of median rent to median renter income is not the B25070 rent-burden distribution.</p>
+<h2>2. Literature</h2>
+<p>Saiz (2010) estimates metropolitan housing supply elasticities from physical and regulatory constraints and reports
+a Boston-area supply elasticity of 0.86. That estimate is a metropolitan benchmark. It is not re-estimated from this
+municipal rental panel and is not treated as a town-level elasticity.</p>
+<p>Glaeser and Gyourko (2003) distinguish high housing prices caused by construction costs from prices associated with
+building restrictions. Glaeser, Gyourko, and Saks (2005) argue that regulation can hold prices well above the marginal
+cost of additional housing. Glaeser and Gyourko (2018) review the economic implications of housing supply, including
+the gap between market prices and minimum profitable production costs in tightly regulated markets.
+Gyourko, Saiz, and Summers (2008) construct the Wharton Residential Land Use Regulatory Index.
+Molloy (2020) reviews evidence that housing supply regulation raises average prices and rents.
+Hilber and Vermeulen (2016) study supply constraints and house prices in England.
+Hsieh and Moretti (2019) analyze housing constraints and spatial misallocation across U.S. metropolitan areas.
+Ganong and Shoag (2017) link rising housing prices in high-income places to slower regional income convergence.</p>
+<p>Albouy, Ehrlich, and Liu (2016), an NBER working paper, estimate that housing demand is price and income inelastic.
+The Policy Lab uses their preferred uncompensated demand elasticity of −0.67 only as a hypothetical benchmark.
+The municipal regressions do not re-estimate that elasticity.</p>
+<p>Moran (1950) introduced a statistic for continuous stochastic phenomena that later became the standard global measure
+of spatial association. Anselin (1995) developed local indicators of spatial association that decompose a global statistic
+into observation-level contributions. White (1980) and Breusch and Pagan (1979) provide heteroskedasticity tests.
+MacKinnon and White (1985) study finite-sample properties of heteroskedasticity-consistent covariance estimators,
+including the HC3 form used here. Cook (1977) defines the influence measure reported in the diagnostics.
+Koenker and Bassett (1978) introduce regression quantiles.</p>
+<h2>3. Theoretical framework</h2>
+<p>Linear equilibrium solves P* = (a − c)/(b + d). Constant-elasticity equilibrium solves
+P* = (A/B)^(1/(εs − εd)). The isoelastic comparative statics are ∂ln P*/∂ln As = −1/(εs − εd) and
+∂ln P*/∂ln Ad = 1/(εs − εd). A rent ceiling below P* creates a shortage and deadweight loss in the linear model.</p>
+<h2>4. Data</h2>
+<p>Latest ACS vintage: 2020–2024. Earlier vintage: 2015–2019. Coverage is 351 municipalities.
+Median gross rent is missing for 18 towns. New municipal covariates include
+bachelor’s-or-higher share, unemployment, median year built, average household size, land area, population density,
+distance to Boston City Hall, and 2020–2024 BPS permits normalized by 2015–2019 housing stock.</p>
+<h2>5. Empirical results</h2>
+<p>Descriptive municipal median rent is $1,592
+across towns with a published ACS rent. Pearson correlation between municipal median rent and median household income is
 0.507
-(p-value <0.001,
-N=333). The Spearman correlation is
-0.516. Mean municipal real rent
-growth between the two ACS vintages is
-7.9%
-(p-value <0.001,
-N=327). The municipal mean
-rent-burden rate is not distinguishable from 0.50
-(p-value 0.849).</p>
-<table>
-<thead><tr><th>Municipal indicator</th><th>N</th><th>Mean</th><th>Median</th><th>P10</th><th>P90</th></tr></thead>
-<tbody>
-<tr><td>Median gross rent</td><td>333</td><td>$1,635</td><td>$1,592</td><td>$1,082</td><td>$2,310</td></tr>
-<tr><td>Median household income</td><td>349</td><td>$120,399</td><td>$113,750</td><td>$75,561</td><td>$180,026</td></tr>
-<tr><td>Renter rent-to-income</td><td>296</td><td>33.4%</td><td>32.8%</td><td>22.8%</td><td>44.8%</td></tr>
-<tr><td>Rent burden ≥30%</td><td>351</td><td>49.8%</td><td>51.5%</td><td>29.4%</td><td>66.7%</td></tr>
-<tr><td>Severe burden ≥50%</td><td>351</td><td>24.1%</td><td>24.5%</td><td>6.1%</td><td>37.2%</td></tr>
-<tr><td>Rental vacancy</td><td>351</td><td>3.6%</td><td>1.6%</td><td>0.0%</td><td>8.5%</td></tr>
-<tr><td>2024 permits per 1,000 units</td><td>351</td><td>4.90</td><td>2.89</td><td>0.28</td><td>11.21</td></tr>
-</tbody>
-</table>
-
-<h3>5.2 Cross-sectional log OLS</h3>
-<p>The baseline specification is ln(median gross rent) on ln(median household income), rental
-vacancy, 2024 permits per 1,000 housing units, renter share, and ln(population), with HC3 standard
-errors. The estimation sample is 333 municipalities. R² is 0.413.
-The coefficient on ln(income) is 0.554
-(SE 0.056). Vacancy and permits are imprecisely estimated
-in this cross section. Breusch–Pagan and White tests reject homoskedasticity, which is why HC3
-standard errors are reported. All baseline VIFs are below 3.</p>
-<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>0.3036</td><td>0.6179</td><td>0.623</td></tr><tr><td>ln_income</td><td>0.5544</td><td>0.0563</td><td><0.001</td></tr><tr><td>vacancy</td><td>-0.1424</td><td>0.4886</td><td>0.771</td></tr><tr><td>permits</td><td>-0.0009</td><td>0.0015</td><td>0.558</td></tr><tr><td>renter_share</td><td>0.4991</td><td>0.1437</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0532</td><td>0.0159</td><td><0.001</td></tr></tbody></table>
-
-<h3>5.3 County indicators and robustness</h3>
-<p>Adding county indicators raises R² to 0.471. The HC3 coefficient on
-ln(income) is 0.406
-(SE 0.078). Dropping municipal ln(rent) outliers leaves
-N=332 and an income coefficient of 0.554.
-Household-weighted WLS raises the income coefficient to 0.743.
-Replacing all-household income with renter-household income yields N=296 and a
-coefficient of 0.486 on ln(renter income).</p>
-<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>2.2404</td><td>0.8985</td><td>0.013</td></tr><tr><td>ln_income</td><td>0.4058</td><td>0.0782</td><td><0.001</td></tr><tr><td>vacancy</td><td>-0.1651</td><td>0.4793</td><td>0.730</td></tr><tr><td>permits</td><td>-0.0005</td><td>0.0014</td><td>0.715</td></tr><tr><td>renter_share</td><td>0.3079</td><td>0.1761</td><td>0.080</td></tr><tr><td>ln_population</td><td>0.0453</td><td>0.0204</td><td>0.026</td></tr></tbody></table>
-<p>Outlier-trimmed specification:</p>
-<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>0.3209</td><td>0.6187</td><td>0.604</td></tr><tr><td>ln_income</td><td>0.5545</td><td>0.0564</td><td><0.001</td></tr><tr><td>vacancy</td><td>-0.1691</td><td>0.4936</td><td>0.732</td></tr><tr><td>permits</td><td>-0.0009</td><td>0.0014</td><td>0.514</td></tr><tr><td>renter_share</td><td>0.4812</td><td>0.1430</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0521</td><td>0.0159</td><td>0.001</td></tr></tbody></table>
-<p>Household-weighted WLS:</p>
-<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>-1.8329</td><td>0.5396</td><td><0.001</td></tr><tr><td>ln_income</td><td>0.7433</td><td>0.0413</td><td><0.001</td></tr><tr><td>vacancy</td><td>0.1274</td><td>0.3157</td><td>0.687</td></tr><tr><td>permits</td><td>-0.0012</td><td>0.0016</td><td>0.449</td></tr><tr><td>renter_share</td><td>0.6841</td><td>0.1113</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0424</td><td>0.0213</td><td>0.046</td></tr></tbody></table>
-<p>Renter-income specification:</p>
-<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>1.0834</td><td>0.5067</td><td>0.032</td></tr><tr><td>ln_renter_income</td><td>0.4857</td><td>0.0460</td><td><0.001</td></tr><tr><td>vacancy</td><td>-0.2457</td><td>0.2578</td><td>0.340</td></tr><tr><td>permits</td><td>0.0029</td><td>0.0013</td><td>0.027</td></tr><tr><td>renter_share</td><td>-0.2807</td><td>0.1239</td><td>0.023</td></tr><tr><td>ln_population</td><td>0.1074</td><td>0.0151</td><td><0.001</td></tr></tbody></table>
-
-<h3>5.4 Two-period panel</h3>
-<p>The panel first-differences ACS 2015–2019 and ACS 2020–2024 outcomes for
-327 municipalities. This is algebraically equivalent to a two-period
-municipality fixed-effects regression. The HC3 coefficient on the change in ln(income) is
--0.071
-(SE 0.101,
-p=0.481). The within-town income association
-is imprecise. Permits, renter share, and population changes are likewise imprecise at conventional
-5 percent levels.</p>
-<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>0.2705</td><td>0.0253</td><td><0.001</td></tr><tr><td>d_ln_income</td><td>-0.0714</td><td>0.1014</td><td>0.481</td></tr><tr><td>d_rental_vacancy_rate</td><td>-0.0717</td><td>0.2735</td><td>0.793</td></tr><tr><td>d_permits_per_1k</td><td>-0.0033</td><td>0.0020</td><td>0.100</td></tr><tr><td>d_renter_share</td><td>0.7147</td><td>0.4257</td><td>0.093</td></tr><tr><td>d_ln_population</td><td>0.3942</td><td>0.2246</td><td>0.079</td></tr></tbody></table>
-
-<h2>6. Policy scenario and sensitivity results</h2>
+(N=333).</p>
+<h3>Simple and multiple linear models</h3>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>905.9655</td><td>75.5802</td><td>[757.831, 1,054.100]</td><td><0.001</td></tr><tr><td>median_hh_income</td><td>0.0060</td><td>0.0007</td><td>[0.005, 0.007]</td><td><0.001</td></tr></tbody></table>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>417.8038</td><td>105.0706</td><td>[211.869, 623.738]</td><td><0.001</td></tr><tr><td>median_hh_income</td><td>0.0078</td><td>0.0007</td><td>[0.006, 0.009]</td><td><0.001</td></tr><tr><td>rental_vacancy_rate</td><td>-49.3773</td><td>526.2204</td><td>[-1,080.750, 981.996]</td><td>0.925</td></tr><tr><td>permits_per_1k_units_2024</td><td>-1.8471</td><td>3.4656</td><td>[-8.640, 4.945]</td><td>0.594</td></tr><tr><td>renter_share</td><td>1,281.4190</td><td>169.2271</td><td>[949.740, 1,613.098]</td><td><0.001</td></tr></tbody></table>
+<h3>Semi-log model</h3>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>6.6399</td><td>0.0636</td><td>[6.515, 6.765]</td><td><0.001</td></tr><tr><td>median_hh_income</td><td>0.0000</td><td>0.0000</td><td>[0.000, 0.000]</td><td><0.001</td></tr><tr><td>rental_vacancy_rate</td><td>-0.2787</td><td>0.4396</td><td>[-1.140, 0.583]</td><td>0.526</td></tr><tr><td>permits_per_1k_units_2024</td><td>-0.0001</td><td>0.0022</td><td>[-0.004, 0.004]</td><td>0.962</td></tr><tr><td>renter_share</td><td>0.7645</td><td>0.1048</td><td>[0.559, 0.970]</td><td><0.001</td></tr></tbody></table>
+<h3>Baseline log-log OLS</h3>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>0.3036</td><td>0.6179</td><td>[-0.907, 1.515]</td><td>0.623</td></tr><tr><td>ln_income</td><td>0.5544</td><td>0.0563</td><td>[0.444, 0.665]</td><td><0.001</td></tr><tr><td>rental_vacancy_rate</td><td>-0.1424</td><td>0.4886</td><td>[-1.100, 0.815]</td><td>0.771</td></tr><tr><td>permits_per_1k_units_2024</td><td>-0.0009</td><td>0.0015</td><td>[-0.004, 0.002]</td><td>0.558</td></tr><tr><td>renter_share</td><td>0.4991</td><td>0.1437</td><td>[0.218, 0.781]</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0532</td><td>0.0159</td><td>[0.022, 0.084]</td><td><0.001</td></tr></tbody></table>
+<h3>WLS weighted by renter-occupied units</h3>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>-2.7407</td><td>0.6016</td><td>[-3.920, -1.562]</td><td><0.001</td></tr><tr><td>ln_income</td><td>0.8361</td><td>0.0420</td><td>[0.754, 0.918]</td><td><0.001</td></tr><tr><td>rental_vacancy_rate</td><td>0.1114</td><td>0.4548</td><td>[-0.780, 1.003]</td><td>0.807</td></tr><tr><td>permits_per_1k_units_2024</td><td>0.0001</td><td>0.0021</td><td>[-0.004, 0.004]</td><td>0.948</td></tr><tr><td>renter_share</td><td>0.8260</td><td>0.1144</td><td>[0.602, 1.050]</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0220</td><td>0.0249</td><td>[-0.027, 0.071]</td><td>0.377</td></tr></tbody></table>
+<h3>County fixed effects</h3>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>2.2404</td><td>0.8985</td><td>[0.479, 4.001]</td><td>0.013</td></tr><tr><td>ln_income</td><td>0.4058</td><td>0.0782</td><td>[0.253, 0.559]</td><td><0.001</td></tr><tr><td>rental_vacancy_rate</td><td>-0.1651</td><td>0.4793</td><td>[-1.105, 0.774]</td><td>0.730</td></tr><tr><td>permits_per_1k_units_2024</td><td>-0.0005</td><td>0.0014</td><td>[-0.003, 0.002]</td><td>0.715</td></tr><tr><td>renter_share</td><td>0.3079</td><td>0.1761</td><td>[-0.037, 0.653]</td><td>0.080</td></tr><tr><td>ln_population</td><td>0.0453</td><td>0.0204</td><td>[0.005, 0.085]</td><td>0.026</td></tr></tbody></table>
+<h3>Quantile regression, q = 0.25</h3>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>-1.0425</td><td>0.7189</td><td>[-2.457, 0.372]</td><td>0.148</td></tr><tr><td>ln_income</td><td>0.6463</td><td>0.0671</td><td>[0.514, 0.778]</td><td><0.001</td></tr><tr><td>rental_vacancy_rate</td><td>-0.7171</td><td>0.2788</td><td>[-1.266, -0.169]</td><td>0.011</td></tr><tr><td>permits_per_1k_units_2024</td><td>0.0006</td><td>0.0029</td><td>[-0.005, 0.006]</td><td>0.826</td></tr><tr><td>renter_share</td><td>0.6206</td><td>0.1693</td><td>[0.287, 0.954]</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0672</td><td>0.0186</td><td>[0.031, 0.104]</td><td><0.001</td></tr></tbody></table>
+<h3>Quantile regression, q = 0.50</h3>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>-1.2118</td><td>0.6202</td><td>[-2.432, 0.008]</td><td>0.052</td></tr><tr><td>ln_income</td><td>0.6843</td><td>0.0564</td><td>[0.573, 0.795]</td><td><0.001</td></tr><tr><td>rental_vacancy_rate</td><td>-0.6754</td><td>0.2492</td><td>[-1.166, -0.185]</td><td>0.007</td></tr><tr><td>permits_per_1k_units_2024</td><td>-0.0001</td><td>0.0019</td><td>[-0.004, 0.004]</td><td>0.965</td></tr><tr><td>renter_share</td><td>0.6188</td><td>0.1682</td><td>[0.288, 0.950]</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0533</td><td>0.0169</td><td>[0.020, 0.087]</td><td>0.002</td></tr></tbody></table>
+<h3>Quantile regression, q = 0.75</h3>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>-0.0173</td><td>0.5768</td><td>[-1.152, 1.118]</td><td>0.976</td></tr><tr><td>ln_income</td><td>0.6200</td><td>0.0531</td><td>[0.515, 0.725]</td><td><0.001</td></tr><tr><td>rental_vacancy_rate</td><td>0.2901</td><td>0.2597</td><td>[-0.221, 0.801]</td><td>0.265</td></tr><tr><td>permits_per_1k_units_2024</td><td>-0.0008</td><td>0.0014</td><td>[-0.004, 0.002]</td><td>0.534</td></tr><tr><td>renter_share</td><td>0.6083</td><td>0.1877</td><td>[0.239, 0.977]</td><td>0.001</td></tr><tr><td>ln_population</td><td>0.0185</td><td>0.0169</td><td>[-0.015, 0.052]</td><td>0.275</td></tr></tbody></table>
+<h3>Expanded controls</h3>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>6.0051</td><td>1.2680</td><td>[3.520, 8.490]</td><td><0.001</td></tr><tr><td>ln_income</td><td>0.0876</td><td>0.1070</td><td>[-0.122, 0.297]</td><td>0.413</td></tr><tr><td>rental_vacancy_rate</td><td>-0.3441</td><td>0.3702</td><td>[-1.070, 0.381]</td><td>0.353</td></tr><tr><td>permits_per_1k_beginning_stock</td><td>0.0005</td><td>0.0005</td><td>[-0.001, 0.002]</td><td>0.346</td></tr><tr><td>renter_share</td><td>0.2322</td><td>0.1597</td><td>[-0.081, 0.545]</td><td>0.146</td></tr><tr><td>ln_population</td><td>-0.0031</td><td>0.0259</td><td>[-0.054, 0.048]</td><td>0.905</td></tr><tr><td>bachelors_or_higher_share</td><td>0.6171</td><td>0.1141</td><td>[0.393, 0.841]</td><td><0.001</td></tr><tr><td>ln_density</td><td>0.0488</td><td>0.0296</td><td>[-0.009, 0.107]</td><td>0.099</td></tr><tr><td>distance_to_boston_miles</td><td>-0.0022</td><td>0.0009</td><td>[-0.004, -0.000]</td><td>0.011</td></tr><tr><td>housing_age_2024</td><td>-0.0034</td><td>0.0014</td><td>[-0.006, -0.001]</td><td>0.017</td></tr><tr><td>unemployment_rate</td><td>-0.3028</td><td>0.8299</td><td>[-1.929, 1.324]</td><td>0.715</td></tr></tbody></table>
+<p>With education, density, distance to Boston, housing age, and unemployment included, the ln(income)
+coefficient is 0.088
+[-0.122, 0.297]. This attenuation relative to the baseline
+specification is an observed result of the expanded control set, not a causal income effect.</p>
+<h2>6. Diagnostics</h2>
+<p>Breusch–Pagan p=<0.001. White p=<0.001.
+Ramsey RESET p=0.010. HC3 standard errors are reported throughout.
+The most influential municipality by Cook’s distance is Plainfield
+(D=0.591).</p>
+<h2>7. Robustness and first differences</h2>
+<h3>Unweighted OLS robustness baseline</h3>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>0.3036</td><td>0.6179</td><td>[-0.907, 1.515]</td><td>0.623</td></tr><tr><td>ln_income</td><td>0.5544</td><td>0.0563</td><td>[0.444, 0.665]</td><td><0.001</td></tr><tr><td>rental_vacancy_rate</td><td>-0.1424</td><td>0.4886</td><td>[-1.100, 0.815]</td><td>0.771</td></tr><tr><td>permits_per_1k_units_2024</td><td>-0.0009</td><td>0.0015</td><td>[-0.004, 0.002]</td><td>0.558</td></tr><tr><td>renter_share</td><td>0.4991</td><td>0.1437</td><td>[0.218, 0.781]</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0532</td><td>0.0159</td><td>[0.022, 0.084]</td><td><0.001</td></tr></tbody></table>
+<h3>Excluding Boston</h3>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>0.3023</td><td>0.6183</td><td>[-0.910, 1.514]</td><td>0.625</td></tr><tr><td>ln_income</td><td>0.5544</td><td>0.0563</td><td>[0.444, 0.665]</td><td><0.001</td></tr><tr><td>rental_vacancy_rate</td><td>-0.1420</td><td>0.4886</td><td>[-1.100, 0.816]</td><td>0.771</td></tr><tr><td>permits_per_1k_units_2024</td><td>-0.0009</td><td>0.0015</td><td>[-0.004, 0.002]</td><td>0.559</td></tr><tr><td>renter_share</td><td>0.4999</td><td>0.1439</td><td>[0.218, 0.782]</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0533</td><td>0.0161</td><td>[0.022, 0.085]</td><td><0.001</td></tr></tbody></table>
+<h3>Nonlinear income specification</h3>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>-38.3566</td><td>12.8174</td><td>[-63.478, -13.235]</td><td>0.003</td></tr><tr><td>ln_income</td><td>7.1728</td><td>2.2033</td><td>[2.854, 11.491]</td><td>0.001</td></tr><tr><td>rental_vacancy_rate</td><td>-0.0402</td><td>0.5278</td><td>[-1.075, 0.994]</td><td>0.939</td></tr><tr><td>permits_per_1k_units_2024</td><td>-0.0009</td><td>0.0013</td><td>[-0.003, 0.002]</td><td>0.499</td></tr><tr><td>renter_share</td><td>0.5770</td><td>0.1464</td><td>[0.290, 0.864]</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0509</td><td>0.0160</td><td>[0.020, 0.082]</td><td>0.001</td></tr><tr><td>ln_income_sq</td><td>-0.2830</td><td>0.0946</td><td>[-0.468, -0.098]</td><td>0.003</td></tr></tbody></table>
+<h3>Permits normalized by beginning-period housing stock</h3>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>0.4781</td><td>0.6345</td><td>[-0.765, 1.722]</td><td>0.451</td></tr><tr><td>ln_income</td><td>0.5386</td><td>0.0577</td><td>[0.425, 0.652]</td><td><0.001</td></tr><tr><td>rental_vacancy_rate</td><td>-0.2060</td><td>0.4691</td><td>[-1.125, 0.713]</td><td>0.661</td></tr><tr><td>permits_per_1k_units_2024</td><td>0.0007</td><td>0.0006</td><td>[-0.000, 0.002]</td><td>0.225</td></tr><tr><td>renter_share</td><td>0.5067</td><td>0.1446</td><td>[0.223, 0.790]</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0518</td><td>0.0159</td><td>[0.021, 0.083]</td><td>0.001</td></tr></tbody></table>
+<p>Robustness ln(income) coefficients:
+unweighted OLS 0.554
+[0.444, 0.665];
+excluding Boston 0.554;
+excluding the top 5 percent of rents 0.451;
+excluding rent CV at least 15 percent 0.701.
+Bootstrap 95% CI for baseline ln(income), 1,000 resamples, seed 42:
+[0.442, 0.664].
+Leave-one-county-out estimates are tabulated in the technical appendix.
+The first-difference coefficient on Δln(income) is -0.064
+[-0.263, 0.135], p=0.527.
+Signal variance is 0.0189; the ACS MOE noise approximation is
+0.0167. The high-precision subsample has N=160.
+Classical measurement error in X attenuates OLS toward zero; classical error in Y inflates standard errors.
+ACS uncertainty does not necessarily attenuate every coefficient.</p>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>SE</th><th>95% CI</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>0.2731</td><td>0.0257</td><td>[0.223, 0.323]</td><td><0.001</td></tr><tr><td>d_ln_income</td><td>-0.0643</td><td>0.1015</td><td>[-0.263, 0.135]</td><td>0.527</td></tr><tr><td>d_vacancy</td><td>-0.0423</td><td>0.2525</td><td>[-0.537, 0.453]</td><td>0.867</td></tr><tr><td>d_renter_share</td><td>0.8375</td><td>0.4325</td><td>[-0.010, 1.685]</td><td>0.053</td></tr><tr><td>d_ln_population</td><td>0.4265</td><td>0.2228</td><td>[-0.010, 0.863]</td><td>0.056</td></tr></tbody></table>
+<h2>8. Spatial economics</h2>
+<p>Queen-contiguity weights are row-standardized. Towns with no shared boundary use a documented nearest-centroid fallback:
+2500155500, 2501943790.
+Global Moran’s I for ln(rent) is 0.522
+(permutation p=0.001, N=333).
+Residual Moran’s I is 0.160
+(p=0.001). HC3 standard errors do not remove this spatial pattern.
+LISA counts at p&lt;0.05: High-High 50, Low-Low 41,
+High-Low 6, Low-High 3,
+Not Significant 233.
+SAR ρ=0.398 (AIC -30.52);
+SEM λ=0.374 (AIC -14.20).</p>
+<h2>9. Policy Lab</h2>
 <div class="hypothetical">
-<p>The following results are hypothetical comparative statics. They are calibrated to the ACS 2024
-statewide median gross rent of $1,762 and
-1,043,884 statewide renter-occupied units. Default elasticities are the
-Saiz (2010) Boston-area supply elasticity 0.86 and the Albouy, Ehrlich, and Liu (2016) demand
-elasticity −0.67. A 10 percent supply expansion changes isoelastic equilibrium rent by
--6.04 percent and linear equilibrium rent by
--6.54 percent. A hypothetical 5 percent rent cut requires an isoelastic
-supply shift of 8.16 percent.
-These calculations do not estimate the causal effect of Massachusetts permitting.</p>
-<p>The stored sensitivity matrix shows that, after the same hypothetical 10 percent supply expansion,
-the isoelastic rent decline is larger when supply is less elastic and demand is less elastic.
-At εs=0.40 and εd=−0.30 the stored price change is
--12.73 percent; at εs=2.50 and εd=−1.20 it is
--2.54 percent. Best, baseline, and worst labeled
-scenario bands are stored in the simulator validation file and are likewise hypothetical.</p>
+<p>Hypothetical scenarios are not empirical forecasts. A binding ceiling at 90 percent of the statewide median
+produces shortage 159,714 and deadweight loss 18,061,060 in the
+calibrated linear model. Analytical and numerical solvers agree within
+2.27e-13. Monte Carlo rent percentiles after a 10 percent
+supply expansion: p5 $1,655, p25 $1,667, p50 $1,676,
+p75 $1,682, p95 $1,690. Convergence absolute difference:
+0.312. These percentiles are not regression confidence intervals.</p>
 </div>
-
-<h2>7. Discussion</h2>
-<p>The municipal record shows a wide rent distribution and a strong cross-sectional association
-between income and rent. Real municipal rents rose on average between the two ACS vintages.
-Cross-sectional permit intensity is not a precise predictor of rent levels after the other controls.
-The panel estimates do not support a precise within-town income elasticity. The hypothetical
-simulator shows that, under inelastic supply, a given supply expansion produces a larger rent
-response than under elastic supply. That comparative-static pattern is a property of the model,
-not a measured Massachusetts policy effect.</p>
-<p>Several measurement features matter for interpretation. ACS 5-year estimates describe average
-conditions over 2020–2024 or 2015–2019, not a single calendar year. Dollar values are already
-expressed in the final year of each period, so the real-rent comparison uses CPI-U only to place
-the two vintages on a common 2024-dollar basis. Municipal medians are not the same object as the
-statewide ACS median: the statewide 2024 median rent is $1,762,
-while the unweighted municipal median is $1,592 and the
-household-weighted municipal median is $1,839.</p>
-<p>The baseline regression sample excludes towns with missing rent or income. That exclusion is
-required because the log specification cannot use missing values, but it also means the
-coefficients describe the 333 towns with published rents and the other required covariates, not
-every one of the 351 municipalities. Rent-to-income ratios are missing for
-55 municipalities because rent or
-renter income is unpublished. Those towns remain in the municipal file with null ratios.</p>
-<p>The county-indicator specification reduces the income coefficient from
-0.554 to 0.406.
-That change is consistent with county-level differences absorbing part of the cross-sectional
-income-rent association. It does not identify a causal income effect. Likewise, the near-zero
-and imprecise permit coefficients in the cross section should not be read as evidence that new
-supply has no effect on rents. Permits are an annual flow, ACS rents are a five-year average, and
-both variables are jointly determined with local demand.</p>
-<p>The first-difference intercept of 0.270 indicates
-that log rents rose on average even after the included covariates. Because the dependent variable
-is a change in log median rent, that intercept is a residual average change, not a policy effect.
-The panel R² of 0.089 is modest, which is expected when five-year ACS
-changes are noisy and the included covariates are incomplete measures of local demand and supply.</p>
-<table>
-<thead><tr><th>Highest published rents</th><th>Rent</th><th>Lowest published rents</th><th>Rent</th></tr></thead>
-<tbody>
-<tr><td>Lincoln</td><td>$3,168</td><td>Plympton</td><td>$555</td></tr><tr><td>Dover</td><td>$2,917</td><td>Worthington</td><td>$633</td></tr><tr><td>Lexington</td><td>$2,891</td><td>Tisbury</td><td>$690</td></tr><tr><td>Wellesley</td><td>$2,886</td><td>Orange</td><td>$775</td></tr><tr><td>Brookline</td><td>$2,835</td><td>Boxford</td><td>$776</td></tr>
-</tbody>
-</table>
-
-<h2>7.1 Observed versus hypothetical interpretation</h2>
-<p>The observed results answer descriptive and associational questions. They show that municipal
-rents differ sharply, that income and rent move together across towns, and that average real
-municipal rents rose between the two ACS vintages. They do not show that a particular town’s
-permitting caused its rent level. The hypothetical results answer a different question: given a
-stated demand curve, supply curve, and baseline equilibrium, how would the model rent change
-after a specified shift? Those two kinds of statements are printed in separate sections so that a
-reader cannot mistake a simulator output for a Census estimate.</p>
-<p>The live application keeps the same separation. The map and empirical pages display ACS and BPS
-values, including margins of error and missingness. The Policy Lab displays equilibrium diagrams
-and elasticity sliders and labels every result as hypothetical. This paper follows that design.</p>
-
-<h2>8. Limitations and causal caveats</h2>
-<ul>
-<li>ACS 5-year estimates are period averages, not point-in-time annual rents.</li>
-<li>Published ACS margins of error imply measurement error that can attenuate coefficients.</li>
-<li>Building permits are a noisy proxy for completed supply and may be imputed.</li>
-<li>Unobserved demand shocks, zoning changes, and pandemic-era migration can confound first differences.</li>
-<li>Two periods identify within-municipality associations; they do not establish causality.</li>
-<li>Statewide ACS medians are not averages of municipal medians.</li>
-</ul>
-
-<h2>9. Conclusion</h2>
-<p>All 351 Massachusetts municipalities can be placed on a common ACS, BPS, CPI, and TIGER frame.
-Observed rents and incomes are strongly associated across towns. Within-town changes are harder
-to interpret precisely. Hypothetical equilibrium calculations remain useful only when labeled as
-such. The accompanying technical appendix reports diagnostics, derivations, and reproduction commands.</p>
-
+<h2>10. Discussion</h2>
+<p>The cross-sectional association between municipal median rent and median household income is precise in the
+baseline log-log model, the renter-weighted WLS model, and the median quantile regression. The expanded specification
+that adds education, density, distance to Boston, housing age, and unemployment produces a much smaller and
+statistically imprecise income coefficient. That change is reported as a robustness result. It does not identify
+which covariate is responsible, and it is not a causal decomposition.</p>
+<p>The first-difference income coefficient remains imprecise after restricting to higher-precision towns and after
+renter weighting. The within-town income-change variance is close to the ACS margin-of-error noise approximation,
+so the panel has limited independent signal for that coefficient. Spatial residual association remains after HC3
+estimation, which is why Moran’s I, SAR, and SEM are reported alongside the OLS tables.</p>
+<p>Section 16 clarifications apply throughout. The household-weighted municipal median is not the statewide median
+gross rent of $1,762 (MOE $9).
+The ratio of median rent to median renter income is not the B25070 household rent-burden distribution.
+Classical measurement error in a regressor attenuates OLS toward zero. Classical measurement error in the dependent
+variable inflates standard errors without biasing coefficients. ACS uncertainty does not necessarily attenuate every
+coefficient. Metropolitan elasticity estimates are not municipal rental-market estimates. Hypothetical Policy Lab
+scenarios are not empirical forecasts.</p>
+<h2>11. Limitations and conclusion</h2>
+<p>ACS five-year averages, margins of error, imputed permits, island fallback weights, and a two-period design limit
+causal interpretation. The municipal record covers all 351 cities and towns. Missing rents remain missing.
+No causal claim is made.</p>
 <h2>Author contributions and disclosure</h2>
-<p>Wilfred Assolloh, Bunker Hill Community College, is the sole author.
-AI-assisted tools were used during project development, including programming, debugging, statistical implementation, cross-checking numerical results, and document preparation.</p>
-<p>Related files: <a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/">live application</a>,
-<a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/executive_research_brief.pdf">executive brief</a>,
-<a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/technical_appendix.pdf">technical appendix</a>,
-<a href="https://github.com/Wilfred1x/massachusetts-housing-economics-lab">repository</a>.</p>
-
-<h2>Bibliography</h2>
-<ol><li>Albouy, David, Gabriel Ehrlich, and Yingyi Liu. 2016. “Housing Demand, Cost-of-Living Inequality, and the Affordability Crisis.” NBER Working Paper 22816.</li><li>Glaeser, Edward L., and Joseph Gyourko. 2003. “The Impact of Building Restrictions on Housing Affordability.” Federal Reserve Bank of New York Economic Policy Review 9(2): 21–39.</li><li>Glaeser, Edward L., Joseph Gyourko, and Raven Saks. 2005. “Why Is Manhattan So Expensive? Regulation and the Rise in Housing Prices.” Journal of Law and Economics 48(2): 331–370.</li><li>Glaeser, Edward L., and Joseph Gyourko. 2018. “The Economic Implications of Housing Supply.” Journal of Economic Perspectives 32(1): 3–30.</li><li>Molloy, Raven. 2020. “The Effect of Housing Supply Regulation on Housing Affordability: A Review.” Regional Science and Urban Economics 80: 103350.</li><li>Saiz, Albert. 2010. “The Geographic Determinants of Housing Supply.” Quarterly Journal of Economics 125(3): 1253–1296.</li><li>U.S. Bureau of Labor Statistics. CPI-U, U.S. city average, all items, series CUUR0000SA0.</li><li>U.S. Census Bureau. American Community Survey 5-Year Estimates, 2019 and 2024.</li><li>U.S. Census Bureau. Building Permits Survey annual place files, Northeast Region.</li><li>U.S. Census Bureau. Cartographic boundary file cb_2024_25_cousub_500k.</li></ol>
-<h2>Statewide ACS benchmarks</h2>
-<p>The statewide ACS estimates below are Census state-level figures. They are not averages of
-municipal medians.</p>
-<table>
-<thead><tr><th>Statewide ACS indicator</th><th>2015–2019</th><th>2020–2024</th></tr></thead>
-<tbody>
-<tr><td>Median gross rent</td><td>$1,282</td><td>$1,762</td></tr>
-<tr><td>Median household income</td><td>$81,215</td><td>$103,960</td></tr>
-<tr><td>Median renter household income</td><td>$45,195</td><td>$60,987</td></tr>
-<tr><td>Population</td><td>6,850,553</td><td>7,044,056</td></tr>
-<tr><td>Households</td><td>2,617,497</td><td>2,785,042</td></tr>
-<tr><td>Housing units</td><td>2,897,259</td><td>3,030,406</td></tr>
-<tr><td>Renter-occupied units</td><td>984,732</td><td>1,043,884</td></tr>
-</tbody>
-</table>
-<p class="note">BPS 2019 imputed units summed across municipalities: 17,365.
-BPS 2024 imputed units summed across municipalities: 14,338.</p>
-<p>The statewide median gross rent rose from $1,282
-in the 2015–2019 ACS to $1,762 in the 2020–2024 ACS.
-Those two figures are expressed in 2019 dollars and 2024 dollars respectively. A real comparison
-requires the CPI-U conversion documented in the technical appendix. The municipal real-rent growth
-statistics in Section 5 already use that conversion. Readers should not treat the nominal statewide
-increase as a real increase without the CPI adjustment.</p>
-<h2>Municipal Pearson correlations</h2>
-<p>The matrix below uses pairwise complete municipal observations from the ACS 2024 panel.</p>
-<table>
-<thead><tr><th></th><th>median_gross_rent</th><th>median_hh_income</th><th>rent_to_income_renter</th><th>rent_burden_30_rate</th><th>rental_vacancy_rate</th><th>renter_share</th><th>permits_per_1k_units_2024</th><th>population</th></tr></thead>
-<tbody>
-<tr><th>median_gross_rent</th><td>1.00</td><td>0.51</td><td>0.30</td><td>0.07</td><td>-0.01</td><td>0.12</td><td>0.02</td><td>0.18</td></tr><tr><th>median_hh_income</th><td>0.51</td><td>1.00</td><td>0.00</td><td>-0.05</td><td>0.03</td><td>-0.36</td><td>0.15</td><td>-0.09</td></tr><tr><th>rent_to_income_renter</th><td>0.30</td><td>0.00</td><td>1.00</td><td>0.61</td><td>-0.01</td><td>0.08</td><td>0.10</td><td>0.09</td></tr><tr><th>rent_burden_30_rate</th><td>0.07</td><td>-0.05</td><td>0.61</td><td>1.00</td><td>-0.04</td><td>0.08</td><td>0.01</td><td>0.06</td></tr><tr><th>rental_vacancy_rate</th><td>-0.01</td><td>0.03</td><td>-0.01</td><td>-0.04</td><td>1.00</td><td>-0.04</td><td>0.17</td><td>-0.01</td></tr><tr><th>renter_share</th><td>0.12</td><td>-0.36</td><td>0.08</td><td>0.08</td><td>-0.04</td><td>1.00</td><td>-0.12</td><td>0.51</td></tr><tr><th>permits_per_1k_units_2024</th><td>0.02</td><td>0.15</td><td>0.10</td><td>0.01</td><td>0.17</td><td>-0.12</td><td>1.00</td><td>-0.01</td></tr><tr><th>population</th><td>0.18</td><td>-0.09</td><td>0.09</td><td>0.06</td><td>-0.01</td><td>0.51</td><td>-0.01</td><td>1.00</td></tr>
-</tbody>
-</table>
-<p>Reproduction files are <code>data/processed/analysis_results.json</code>,
-<code>data/processed/municipalities_acs2024.csv</code>,
-<code>data/processed/municipalities_acs2019.csv</code>, and
-<code>data/processed/simulator_validation.json</code>. The publication builder reads those files
-directly and does not hardcode the estimates reported above.</p>
+<p>Wilfred Assolloh, Bunker Hill Community College, is the sole author.</p>
+<p>AI-assisted tools were used during project development, including programming, debugging, statistical implementation, cross-checking numerical results, and document preparation.</p>
+<h2>References</h2>
+<ol><li>Anselin, Luc. 1995. “Local Indicators of Spatial Association—LISA.” Geographical Analysis 27(2): 93–115.</li><li>Breusch, T. S., and A. R. Pagan. 1979. “A Simple Test for Heteroscedasticity and Random Coefficient Variation.” Econometrica 47(5): 1287–1294.</li><li>Cook, R. Dennis. 1977. “Detection of Influential Observation in Linear Regression.” Technometrics 19(1): 15–18.</li><li>Ganong, Peter, and Daniel Shoag. 2017. “Why Has Regional Income Convergence in the U.S. Declined?” Journal of Urban Economics 102: 76–90.</li><li>Glaeser, Edward L., and Joseph Gyourko. 2003. “The Impact of Building Restrictions on Housing Affordability.” Federal Reserve Bank of New York Economic Policy Review 9(2): 21–39.</li><li>Glaeser, Edward L., Joseph Gyourko, and Raven Saks. 2005. “Why Is Manhattan So Expensive? Regulation and the Rise in Housing Prices.” Journal of Law and Economics 48(2): 331–369.</li><li>Glaeser, Edward L., and Joseph Gyourko. 2018. “The Economic Implications of Housing Supply.” Journal of Economic Perspectives 32(1): 3–30.</li><li>Gyourko, Joseph, Albert Saiz, and Anita Summers. 2008. “A New Measure of the Local Regulatory Environment for Housing Markets: The Wharton Residential Land Use Regulatory Index.” Urban Studies 45(3): 693–729.</li><li>Hilber, Christian A. L., and Wouter Vermeulen. 2016. “The Impact of Supply Constraints on House Prices in England.” Economic Journal 126(591): 358–405.</li><li>Hsieh, Chang-Tai, and Enrico Moretti. 2019. “Housing Constraints and Spatial Misallocation.” American Economic Journal: Macroeconomics 11(2): 1–39.</li><li>Koenker, Roger, and Gilbert Bassett Jr. 1978. “Regression Quantiles.” Econometrica 46(1): 33–50.</li><li>MacKinnon, James G., and Halbert White. 1985. “Some Heteroskedasticity-Consistent Covariance Matrix Estimators with Improved Finite Sample Properties.” Journal of Econometrics 29(3): 305–325.</li><li>Molloy, Raven. 2020. “The Effect of Housing Supply Regulation on Housing Affordability: A Review.” Regional Science and Urban Economics 80: 103350.</li><li>Moran, P. A. P. 1950. “Notes on Continuous Stochastic Phenomena.” Biometrika 37(1–2): 17–23.</li><li>Saiz, Albert. 2010. “The Geographic Determinants of Housing Supply.” Quarterly Journal of Economics 125(3): 1253–1296.</li><li>White, Halbert. 1980. “A Heteroskedasticity-Consistent Covariance Matrix Estimator and a Direct Test for Heteroskedasticity.” Econometrica 48(4): 817–838.</li><li>Albouy, David, Gabriel Ehrlich, and Yingyi Liu. 2016. “Housing Demand, Cost-of-Living Inequality, and the Affordability Crisis.” NBER Working Paper 22816. This working paper is the source of the demand-elasticity benchmark; it is not counted among the peer-reviewed journal articles above.</li><li>U.S. Bureau of Labor Statistics. CPI-U, U.S. city average, all items, series CUUR0000SA0.</li><li>U.S. Census Bureau. American Community Survey 5-Year Estimates, 2019 and 2024.</li><li>U.S. Census Bureau. Building Permits Survey annual place files, Northeast Region.</li><li>U.S. Census Bureau. Cartographic boundary file cb_2024_25_cousub_500k.</li></ol>
 
 </body>
 </html>

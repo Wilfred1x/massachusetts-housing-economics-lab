@@ -18,22 +18,30 @@ DISCLOSURE = (
 
 LIVE_APP = "https://wilfred1x.github.io/massachusetts-housing-economics-lab/"
 REPO = "https://github.com/Wilfred1x/massachusetts-housing-economics-lab"
-RELEASE = "https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v5.0.0"
-BRIEF_PDF = f"{LIVE_APP}executive_research_brief.pdf"
-PAPER_PDF = f"{LIVE_APP}main_working_paper.pdf"
-APPENDIX_PDF = f"{LIVE_APP}technical_appendix.pdf"
+RELEASE = "https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v6.0.0"
+BRIEF_PDF = f"{LIVE_APP}downloads/executive_research_brief.pdf"
+PAPER_PDF = f"{LIVE_APP}downloads/main_working_paper.pdf"
+APPENDIX_PDF = f"{LIVE_APP}downloads/technical_appendix.pdf"
 
 
 def load_bundle() -> dict:
     analysis = json.loads((PROCESSED / "analysis_results.json").read_text(encoding="utf-8"))
     quality = json.loads((PROCESSED / "data_quality_report.json").read_text(encoding="utf-8"))
     simulator = json.loads((PROCESSED / "simulator_validation.json").read_text(encoding="utf-8"))
+    audit = json.loads((PROCESSED / "missing_rent_audit.json").read_text(encoding="utf-8"))
+    dictionary = json.loads((PROCESSED / "data_dictionary.json").read_text(encoding="utf-8"))
+    robustness = json.loads((PROCESSED / "robustness_suite.json").read_text(encoding="utf-8"))
+    spatial = json.loads((PROCESSED / "spatial_results.json").read_text(encoding="utf-8"))
     latest = pd.read_csv(PROCESSED / "municipalities_acs2024.csv")
     earlier = pd.read_csv(PROCESSED / "municipalities_acs2019.csv")
     return {
         "analysis": analysis,
         "quality": quality,
         "simulator": simulator,
+        "audit": audit,
+        "dictionary": dictionary,
+        "robustness": robustness,
+        "spatial": spatial,
         "latest": latest,
         "earlier": earlier,
     }

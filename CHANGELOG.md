@@ -1,5 +1,12 @@
 # Changelog
 
+## 6.0.0 — 2026-12-26
+
+- Expanded the municipal panel with education, unemployment, housing age, household size, density, distance to Boston, and 2020–2024 permit rates.
+- Added the missing-rent audit, CV reliability flags, machine-readable data dictionary, robustness suite, and spatial Moran, LISA, SAR, and SEM results.
+- Regenerated the executive brief, working paper, and technical appendix from the verified v6.0.0 processed outputs.
+- Added `docs/REPLICATION_GUIDE.md`.
+
 ## 5.0.0 — 2026-12-26
 
 - Added the executive research brief, main working paper, and technical appendix in PDF and DOCX.

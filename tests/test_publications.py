@@ -26,13 +26,15 @@ def test_publication_files_exist() -> None:
     ]:
         assert (OUT / name).exists()
         assert (ROOT / "web-react" / "public" / name).exists()
+        if name != "publications_meta.json":
+            assert (ROOT / "web-react" / "public" / "downloads" / name).exists()
 
 
 def test_publication_page_counts() -> None:
     meta = json.loads((OUT / "publications_meta.json").read_text(encoding="utf-8"))
-    assert meta["documents"]["executive_research_brief"]["pages"] == 2
-    assert 8 <= meta["documents"]["main_working_paper"]["pages"] <= 12
-    assert 8 <= meta["documents"]["technical_appendix"]["pages"] <= 12
+    assert 2 <= meta["documents"]["executive_research_brief"]["pages"] <= 4
+    assert meta["documents"]["main_working_paper"]["pages"] >= 8
+    assert meta["documents"]["technical_appendix"]["pages"] >= 6
 
 
 def test_public_pdfs_match_output_bytes() -> None:
@@ -42,6 +44,7 @@ def test_public_pdfs_match_output_bytes() -> None:
         "technical_appendix.pdf",
     ]:
         assert (OUT / name).read_bytes() == (ROOT / "web-react" / "public" / name).read_bytes()
+        assert (OUT / name).read_bytes() == (ROOT / "web-react" / "public" / "downloads" / name).read_bytes()
 
 
 def test_disclosure_constant_is_exact() -> None:

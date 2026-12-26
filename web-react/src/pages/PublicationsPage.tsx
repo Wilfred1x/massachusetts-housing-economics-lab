@@ -44,7 +44,7 @@ export default function PublicationsPage() {
     <div className="space-y-6">
       <h2 className="font-serif text-3xl text-navy">Publications and downloads</h2>
       <p className="max-w-3xl leading-7">
-        The v5.0.0 suite is generated from the verified processed ACS, BPS, CPI-U, and econometric outputs.
+        The v6.0.0 suite is generated from the verified processed ACS, BPS, CPI-U, spatial, and econometric outputs.
         Observed Census statistics and hypothetical simulator results are labeled separately in every document.
       </p>
       <section className="grid gap-4 md:grid-cols-3">
@@ -60,13 +60,13 @@ export default function PublicationsPage() {
               <div className="mt-4 flex flex-wrap gap-2">
                 <a
                   className="rounded bg-navy px-3 py-2 text-sm text-paper"
-                  href={`${base}${doc.key}.pdf`}
+                  href={`${base}downloads/${doc.key}.pdf`}
                   target="_blank"
                   rel="noreferrer"
                 >
                   Open PDF
                 </a>
-                <a className="rounded border border-navy px-3 py-2 text-sm text-navy" href={`${base}${doc.key}.docx`}>
+                <a className="rounded border border-navy px-3 py-2 text-sm text-navy" href={`${base}downloads/${doc.key}.docx`}>
                   Download DOCX
                 </a>
               </div>
