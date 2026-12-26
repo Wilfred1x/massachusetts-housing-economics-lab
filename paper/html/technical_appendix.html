@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Technical Appendix</title>
+  <style>
+@page {
+  size: letter;
+  margin: 0.7in 0.75in 0.75in 0.75in;
+  @bottom-center {
+    content: counter(page);
+    font-family: "Liberation Serif", "Times New Roman", serif;
+    font-size: 9pt;
+    color: #333;
+  }
+}
+html, body {
+  font-family: "Liberation Serif", "Times New Roman", serif;
+  font-size: 11pt;
+  line-height: 1.42;
+  color: #1a1a1a;
+}
+h1 { font-size: 16.5pt; margin: 0 0 0.25em 0; line-height: 1.2; }
+h2 { font-size: 12.5pt; margin: 0.95em 0 0.35em 0; page-break-after: avoid; }
+h3 { font-size: 11pt; margin: 0.75em 0 0.3em 0; page-break-after: avoid; }
+p { margin: 0.35em 0 0.55em 0; orphans: 3; widows: 3; }
+a { color: #1b3348; }
+.kicker { font-size: 9pt; letter-spacing: 0.08em; text-transform: uppercase; color: #8f3d2c; }
+.meta { font-size: 10pt; margin-bottom: 0.6em; }
+.note { font-size: 9.5pt; color: #333; }
+table { width: 100%; border-collapse: collapse; margin: 0.4em 0 0.8em 0; page-break-inside: avoid; font-size: 9.3pt; }
+th, td { border: 0.4pt solid #bbb; padding: 3px 5px; text-align: left; vertical-align: top; }
+th { background: #f0ebe1; }
+.observed { border-left: 3px solid #2f5d50; padding-left: 0.6em; }
+.hypothetical { border-left: 3px solid #b0893e; padding-left: 0.6em; }
+ul, ol { margin: 0.3em 0 0.6em 1.2em; }
+li { margin: 0.15em 0; }
+.small { font-size: 9pt; }
+</style>
+</head>
+<body>
+
+<p class="kicker">Massachusetts Housing Economics Lab · Technical Appendix · v5.0.0</p>
+<h1>Data, diagnostics, derivations, and reproduction</h1>
+<p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
+wilfredassolloh@gmail.com · 26 December 2026</p>
+<p>This appendix documents the verified municipal extracts and the hypothetical solvers.
+It does not introduce statistics that are absent from <code>data/processed/</code>.</p>
+
+<h2>A. Data dictionary and variable definitions</h2>
+<table>
+<thead><tr><th>Variable</th><th>Definition</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>geoid</td><td>10-digit county-subdivision GEOID</td><td>TIGER cb_2024_25_cousub_500k</td></tr>
+<tr><td>median_gross_rent</td><td>Median gross rent, dollars per month</td><td>ACS B25064_001E</td></tr>
+<tr><td>median_gross_rent_moe</td><td>90 percent margin of error</td><td>ACS B25064_001M</td></tr>
+<tr><td>median_hh_income</td><td>Median household income</td><td>ACS B19013_001E</td></tr>
+<tr><td>median_renter_hh_income</td><td>Median renter household income</td><td>ACS B25119_003E</td></tr>
+<tr><td>rent_burden_30_rate</td><td>Share of computed renter households paying ≥30 percent</td><td>ACS B25070</td></tr>
+<tr><td>severe_rent_burden_50_rate</td><td>Share paying ≥50 percent</td><td>ACS B25070_010E</td></tr>
+<tr><td>rental_vacancy_rate</td><td>Vacant-for-rent / rental stock</td><td>ACS B25003 and B25004</td></tr>
+<tr><td>rent_to_income_renter</td><td>Annualized median rent / renter income</td><td>Derived</td></tr>
+<tr><td>median_gross_rent_real</td><td>Rent in 2024 dollars</td><td>ACS and BLS CUUR0000SA0</td></tr>
+<tr><td>permits_per_1k_units_2024</td><td>Imputed permit units / housing units × 1,000</td><td>BPS and ACS B25001</td></tr>
+</tbody>
+</table>
+<p>The full dictionary is <code>data/DATA_DICTIONARY.md</code>. Additional derived fields include
+homeownership rate, renter share, real income, population growth, household growth, housing-stock
+growth, and real rent growth. ACS jam values such as −666666666 are treated as missing. A ratio is
+missing whenever its numerator or denominator is missing or the denominator is zero.</p>
+<table>
+<thead><tr><th>ACS table</th><th>Role in the municipal panel</th></tr></thead>
+<tbody>
+<tr><td>B25064</td><td>Median gross rent and MOE</td></tr>
+<tr><td>B19013</td><td>Median household income and MOE</td></tr>
+<tr><td>B25119</td><td>Median household income by tenure, including renters</td></tr>
+<tr><td>B25070</td><td>Gross rent as a percentage of household income</td></tr>
+<tr><td>B25001</td><td>Total housing units</td></tr>
+<tr><td>B25003</td><td>Occupied, owner-occupied, and renter-occupied units</td></tr>
+<tr><td>B25004</td><td>Vacancy status, including vacant-for-rent</td></tr>
+<tr><td>B01003</td><td>Total population</td></tr>
+<tr><td>B11001</td><td>Households</td></tr>
+</tbody>
+</table>
+
+<h2>B. Data quality and MOE reliability</h2>
+<p>Latest ACS coverage is 351 of 351 municipalities. Duplicate GEOIDs: 0.
+BPS 2024 matches: 351, including
+4 name matches. GEOID crosswalk rows from 2019 to 2024:
+7.</p>
+<table>
+<thead><tr><th>Indicator</th><th>Missing, 2024</th><th>Missing, 2019</th></tr></thead>
+<tbody><tr><td>median_gross_rent</td><td>18</td><td>15</td></tr><tr><td>median_hh_income</td><td>2</td><td>1</td></tr><tr><td>median_renter_hh_income</td><td>48</td><td>31</td></tr><tr><td>population</td><td>0</td><td>0</td></tr><tr><td>households</td><td>0</td><td>0</td></tr><tr><td>housing_units</td><td>0</td><td>0</td></tr><tr><td>occupied_units</td><td>0</td><td>0</td></tr><tr><td>owner_occupied</td><td>0</td><td>0</td></tr><tr><td>renter_occupied</td><td>0</td><td>0</td></tr><tr><td>rental_vacancy_rate</td><td>0</td><td>1</td></tr><tr><td>homeownership_rate</td><td>0</td><td>0</td></tr><tr><td>renter_share</td><td>0</td><td>0</td></tr><tr><td>rent_burden_30_rate</td><td>0</td><td>4</td></tr><tr><td>severe_rent_burden_50_rate</td><td>0</td><td>4</td></tr><tr><td>rent_to_income_renter</td><td>55</td><td>36</td></tr><tr><td>median_gross_rent_real</td><td>18</td><td>15</td></tr></tbody>
+</table>
+<p>ACS 2024 median-gross-rent reliability counts:
+reliable 307,
+caution 14,
+unreliable 12,
+missing 18.</p>
+<p>Five towns report median household income of 250,001, the ACS top code, and have no published MOE:
+Carlisle, Sherborn, Weston, Dover, and Wellesley.</p>
+<p>Municipalities with missing ACS 2024 median gross rent:
+Truro, Cheshire, Mount Washington, Peru, Savoy, Washington, Windsor, Berkley, Aquinnah, Gosnold,
+Wenham, Hawley, Heath, Monroe, Montgomery, Tolland, Granby, and Southampton.</p>
+<table>
+<thead><tr><th>Earlier GEOID</th><th>2024 GEOID</th><th>Municipality</th></tr></thead>
+<tbody>
+<tr><td>2500546575</td><td>2500546598</td><td>North Attleborough Town</td></tr><tr><td>2500901260</td><td>2500901185</td><td>Amesbury</td></tr><tr><td>2500940710</td><td>2500940675</td><td>Methuen</td></tr><tr><td>2501127100</td><td>2501127060</td><td>Greenfield</td></tr><tr><td>2501501325</td><td>2501501370</td><td>Amherst Town</td></tr><tr><td>2501519370</td><td>2501519365</td><td>Easthampton</td></tr><tr><td>2501773440</td><td>2501773405</td><td>Watertown</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr><th>CPI-U year</th><th>Annual average, CUUR0000SA0</th></tr></thead>
+<tbody>
+<tr><td>2015</td><td>237.017</td></tr><tr><td>2016</td><td>240.007</td></tr><tr><td>2017</td><td>245.12</td></tr><tr><td>2018</td><td>251.107</td></tr><tr><td>2019</td><td>255.657</td></tr><tr><td>2020</td><td>258.811</td></tr><tr><td>2021</td><td>270.97</td></tr><tr><td>2022</td><td>292.655</td></tr><tr><td>2023</td><td>304.702</td></tr><tr><td>2024</td><td>313.689</td></tr><tr><td>2025</td><td>321.943</td></tr>
+</tbody>
+</table>
+
+<h2>C. Diagnostic tables</h2>
+<h3>C.1 Baseline OLS diagnostics</h3>
+<p>N=333; R²=0.413; covariance=HC3.
+Breusch–Pagan LM p=<0.001.
+White LM p=<0.001.
+Jarque–Bera p=<0.001.
+Residual mean 0.000000,
+SD 0.236.</p>
+<table><thead><tr><th>Term</th><th>VIF</th></tr></thead><tbody><tr><td>ln_income</td><td>1.557</td></tr><tr><td>vacancy</td><td>1.045</td></tr><tr><td>permits</td><td>1.077</td></tr><tr><td>renter_share</td><td>2.555</td></tr><tr><td>ln_population</td><td>2.086</td></tr></tbody></table>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>0.3036</td><td>0.6179</td><td>0.623</td></tr><tr><td>ln_income</td><td>0.5544</td><td>0.0563</td><td><0.001</td></tr><tr><td>vacancy</td><td>-0.1424</td><td>0.4886</td><td>0.771</td></tr><tr><td>permits</td><td>-0.0009</td><td>0.0015</td><td>0.558</td></tr><tr><td>renter_share</td><td>0.4991</td><td>0.1437</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0532</td><td>0.0159</td><td><0.001</td></tr></tbody></table>
+
+<h3>C.2 County-indicator specification</h3>
+<p>N=333; R²=0.471.
+Breusch–Pagan LM p=<0.001.</p>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>2.2404</td><td>0.8985</td><td>0.013</td></tr><tr><td>ln_income</td><td>0.4058</td><td>0.0782</td><td><0.001</td></tr><tr><td>vacancy</td><td>-0.1651</td><td>0.4793</td><td>0.730</td></tr><tr><td>permits</td><td>-0.0005</td><td>0.0014</td><td>0.715</td></tr><tr><td>renter_share</td><td>0.3079</td><td>0.1761</td><td>0.080</td></tr><tr><td>ln_population</td><td>0.0453</td><td>0.0204</td><td>0.026</td></tr></tbody></table>
+
+<h3>C.3 Robustness specifications</h3>
+<p>Outlier-trimmed OLS: N=332,
+R²=0.423,
+ln(income) coefficient 0.554.</p>
+<p>Household-weighted WLS: N=333,
+R²=0.663,
+ln(income) coefficient 0.743.</p>
+<p>Renter-income OLS: N=296,
+R²=0.497,
+ln(renter income) coefficient 0.486.</p>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>0.3209</td><td>0.6187</td><td>0.604</td></tr><tr><td>ln_income</td><td>0.5545</td><td>0.0564</td><td><0.001</td></tr><tr><td>vacancy</td><td>-0.1691</td><td>0.4936</td><td>0.732</td></tr><tr><td>permits</td><td>-0.0009</td><td>0.0014</td><td>0.514</td></tr><tr><td>renter_share</td><td>0.4812</td><td>0.1430</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0521</td><td>0.0159</td><td>0.001</td></tr></tbody></table>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>-1.8329</td><td>0.5396</td><td><0.001</td></tr><tr><td>ln_income</td><td>0.7433</td><td>0.0413</td><td><0.001</td></tr><tr><td>vacancy</td><td>0.1274</td><td>0.3157</td><td>0.687</td></tr><tr><td>permits</td><td>-0.0012</td><td>0.0016</td><td>0.449</td></tr><tr><td>renter_share</td><td>0.6841</td><td>0.1113</td><td><0.001</td></tr><tr><td>ln_population</td><td>0.0424</td><td>0.0213</td><td>0.046</td></tr></tbody></table>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>1.0834</td><td>0.5067</td><td>0.032</td></tr><tr><td>ln_renter_income</td><td>0.4857</td><td>0.0460</td><td><0.001</td></tr><tr><td>vacancy</td><td>-0.2457</td><td>0.2578</td><td>0.340</td></tr><tr><td>permits</td><td>0.0029</td><td>0.0013</td><td>0.027</td></tr><tr><td>renter_share</td><td>-0.2807</td><td>0.1239</td><td>0.023</td></tr><tr><td>ln_population</td><td>0.1074</td><td>0.0151</td><td><0.001</td></tr></tbody></table>
+<p>County-indicator VIF values for the non-county regressors remain below 4. Middlesex and Worcester
+county indicators have the largest VIFs in that specification, at
+5.14 and
+4.63.</p>
+
+<h3>C.4 Panel diagnostics</h3>
+<p>First-difference sample: 327 municipalities.
+R²=0.089. Covariance=HC3.</p>
+<table><thead><tr><th>Term</th><th>Coefficient</th><th>HC3 SE</th><th>p-value</th></tr></thead><tbody><tr><td>const</td><td>0.2705</td><td>0.0253</td><td><0.001</td></tr><tr><td>d_ln_income</td><td>-0.0714</td><td>0.1014</td><td>0.481</td></tr><tr><td>d_rental_vacancy_rate</td><td>-0.0717</td><td>0.2735</td><td>0.793</td></tr><tr><td>d_permits_per_1k</td><td>-0.0033</td><td>0.0020</td><td>0.100</td></tr><tr><td>d_renter_share</td><td>0.7147</td><td>0.4257</td><td>0.093</td></tr><tr><td>d_ln_population</td><td>0.3942</td><td>0.2246</td><td>0.079</td></tr></tbody></table>
+
+<h2>D. Mathematical derivations</h2>
+<h3>D.1 Linear equilibrium</h3>
+<p>Let Qd = a − bP and Qs = c + dP. Equilibrium requires a − bP = c + dP, so
+P* = (a − c)/(b + d) and Q* = a − bP*. Calibration to a baseline (P0, Q0) with local slopes
+b = |εd| Q0/P0 and d = εs Q0/P0 sets a = Q0 + b P0 and c = Q0 − d P0. A supply shift of
+s percent adds (s/100) Q0 to the supply intercept.</p>
+<h3>D.2 Constant-elasticity equilibrium</h3>
+<p>Let Qd = A P^εd and Qs = B P^εs. Equilibrium requires A P^εd = B P^εs, so
+P* = (A/B)^(1/(εs − εd)). Calibration sets A = Q0 / P0^εd and B = Q0 / P0^εs.
+A supply shift of s percent multiplies B by (1 + s/100). The target-rent calculator searches for
+the supply shift that moves the simulated equilibrium price to the requested target. The
+affordability calculator reports monthly income times a chosen rent-burden threshold; it is an
+accounting identity, not an estimated willingness-to-pay function.</p>
+<p>Known-answer linear example: a=100, b=2, c=10, d=1 implies P*=30 and Q*=40.
+Known-answer isoelastic example: A=100, εd=−1, B=1, εs=1 implies P*=10 and Q*=10.
+Calibration checks recover the chosen baseline rent and quantity in both models.</p>
+<h3>D.3 Surplus and rent-savings metrics</h3>
+<p>Linear consumer surplus uses the inverse demand integral. Constant-elasticity surplus is not
+reported as a finite triangle; the lab reports the change in equilibrium rent instead.</p>
+
+<h2>E. Elasticity sensitivity matrix</h2>
+<p>Hypothetical percent change in isoelastic equilibrium rent after a 10 percent supply expansion.
+Rows are supply elasticities; columns are demand elasticities.</p>
+<table>
+<thead><tr><th>εs \ εd</th><th>-1.2</th><th>-0.9</th><th>-0.67</th><th>-0.5</th><th>-0.3</th></tr></thead>
+<tbody><tr><td>0.4</td><td>-5.78</td><td>-7.07</td><td>-8.52</td><td>-10.05</td><td>-12.73</td></tr><tr><td>0.86</td><td>-4.52</td><td>-5.27</td><td>-6.04</td><td>-6.77</td><td>-7.89</td></tr><tr><td>1.2</td><td>-3.89</td><td>-4.44</td><td>-4.97</td><td>-5.45</td><td>-6.16</td></tr><tr><td>1.52</td><td>-3.44</td><td>-3.86</td><td>-4.26</td><td>-4.61</td><td>-5.10</td></tr><tr><td>2.5</td><td>-2.54</td><td>-2.76</td><td>-2.96</td><td>-3.13</td><td>-3.35</td></tr></tbody>
+</table>
+
+<h2>F. Known-answer and extreme-value validation</h2>
+<p>Linear known answer: Qd = 100 − 2P, Qs = 10 + P implies P* = 30.0
+and Q* = 40.0.
+Isoelastic known answer: A=100, εd=−1, B=1, εs=1 implies P* = 10.0
+and Q* = 10.0.</p>
+<table><thead><tr><th>Check</th><th>Result</th></tr></thead><tbody><tr><td>inelastic_supply_price_drop</td><td>pass</td></tr><tr><td>elastic_supply_smaller_price_drop</td><td>pass</td></tr><tr><td>linear_calibration_recovers_baseline</td><td>pass</td></tr><tr><td>isoelastic_calibration_recovers_baseline</td><td>pass</td></tr></tbody></table>
+<p>All stored extreme-value checks passed: True.</p>
+
+<h2>G. Additional municipal rankings and correlations</h2>
+<p>The stored Spearman correlation matrix uses the same municipal indicators and pairwise complete
+observations. Rank correlations are reported because several municipal distributions are skewed.</p>
+<table>
+<thead><tr><th></th><th>median_gross_rent</th><th>median_hh_income</th><th>rent_to_income_renter</th><th>rent_burden_30_rate</th><th>rental_vacancy_rate</th><th>renter_share</th><th>permits_per_1k_units_2024</th><th>population</th></tr></thead>
+<tbody>
+<tr><th>median_gross_rent</th><td>1.00</td><td>0.52</td><td>0.33</td><td>0.06</td><td>0.15</td><td>0.11</td><td>0.06</td><td>0.43</td></tr><tr><th>median_hh_income</th><td>0.52</td><td>1.00</td><td>-0.02</td><td>-0.11</td><td>0.03</td><td>-0.32</td><td>0.13</td><td>0.07</td></tr><tr><th>rent_to_income_renter</th><td>0.33</td><td>-0.02</td><td>1.00</td><td>0.65</td><td>0.20</td><td>0.16</td><td>0.09</td><td>0.32</td></tr><tr><th>rent_burden_30_rate</th><td>0.06</td><td>-0.11</td><td>0.65</td><td>1.00</td><td>0.08</td><td>0.08</td><td>0.14</td><td>0.15</td></tr><tr><th>rental_vacancy_rate</th><td>0.15</td><td>0.03</td><td>0.20</td><td>0.08</td><td>1.00</td><td>0.28</td><td>-0.06</td><td>0.35</td></tr><tr><th>renter_share</th><td>0.11</td><td>-0.32</td><td>0.16</td><td>0.08</td><td>0.28</td><td>1.00</td><td>-0.13</td><td>0.62</td></tr><tr><th>permits_per_1k_units_2024</th><td>0.06</td><td>0.13</td><td>0.09</td><td>0.14</td><td>-0.06</td><td>-0.13</td><td>1.00</td><td>0.03</td></tr><tr><th>population</th><td>0.43</td><td>0.07</td><td>0.32</td><td>0.15</td><td>0.35</td><td>0.62</td><td>0.03</td><td>1.00</td></tr>
+</tbody>
+</table>
+<p>The stored Pearson correlation matrix uses pairwise complete municipal observations. The
+columns are median gross rent, median household income, renter rent-to-income, rent burden,
+rental vacancy, renter share, 2024 permits per 1,000 units, and population.</p>
+<table>
+<thead><tr><th></th><th>median_gross_rent</th><th>median_hh_income</th><th>rent_to_income_renter</th><th>rent_burden_30_rate</th><th>rental_vacancy_rate</th><th>renter_share</th><th>permits_per_1k_units_2024</th><th>population</th></tr></thead>
+<tbody>
+<tr><th>median_gross_rent</th><td>1.00</td><td>0.51</td><td>0.30</td><td>0.07</td><td>-0.01</td><td>0.12</td><td>0.02</td><td>0.18</td></tr><tr><th>median_hh_income</th><td>0.51</td><td>1.00</td><td>0.00</td><td>-0.05</td><td>0.03</td><td>-0.36</td><td>0.15</td><td>-0.09</td></tr><tr><th>rent_to_income_renter</th><td>0.30</td><td>0.00</td><td>1.00</td><td>0.61</td><td>-0.01</td><td>0.08</td><td>0.10</td><td>0.09</td></tr><tr><th>rent_burden_30_rate</th><td>0.07</td><td>-0.05</td><td>0.61</td><td>1.00</td><td>-0.04</td><td>0.08</td><td>0.01</td><td>0.06</td></tr><tr><th>rental_vacancy_rate</th><td>-0.01</td><td>0.03</td><td>-0.01</td><td>-0.04</td><td>1.00</td><td>-0.04</td><td>0.17</td><td>-0.01</td></tr><tr><th>renter_share</th><td>0.12</td><td>-0.36</td><td>0.08</td><td>0.08</td><td>-0.04</td><td>1.00</td><td>-0.12</td><td>0.51</td></tr><tr><th>permits_per_1k_units_2024</th><td>0.02</td><td>0.15</td><td>0.10</td><td>0.01</td><td>0.17</td><td>-0.12</td><td>1.00</td><td>-0.01</td></tr><tr><th>population</th><td>0.18</td><td>-0.09</td><td>0.09</td><td>0.06</td><td>-0.01</td><td>0.51</td><td>-0.01</td><td>1.00</td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr><th>Highest rent-to-income</th><th>Ratio</th><th>Lowest rent-to-income</th><th>Ratio</th></tr></thead>
+<tbody>
+<tr><td>Becket</td><td>103.2%</td><td>Cummington</td><td>11.3%</td></tr><tr><td>Oxford</td><td>61.4%</td><td>Paxton</td><td>12.5%</td></tr><tr><td>Berlin</td><td>60.4%</td><td>Rochester</td><td>14.3%</td></tr><tr><td>Littleton</td><td>58.9%</td><td>New Ashford</td><td>14.4%</td></tr><tr><td>East Bridgewater</td><td>56.4%</td><td>Manchester-by-the-Sea</td><td>14.6%</td></tr><tr><td>Leverett</td><td>55.8%</td><td>Middleton</td><td>14.6%</td></tr><tr><td>North Reading</td><td>55.7%</td><td>Otis</td><td>14.7%</td></tr><tr><td>Weston</td><td>55.2%</td><td>Rowe</td><td>15.2%</td></tr>
+</tbody>
+</table>
+<p>BPS 2024 name-match pairs, used only after FIPS MCD matching failed:
+Amherst Town (2501501325 → 2501501370); Franklin Town (2502125100 → 2502125172); Agawam Town (2501300765 → 2501300840); West Springfield Town (2501377850 → 2501377890).</p>
+<p>Residual summary for the county-indicator model: mean
+-0.000000, SD
+0.224, min
+-1.017, max
+0.826.
+Jarque–Bera p-value <0.001.</p>
+<p>IQR and z-score outlier flags are stored in the quality report. They identify unusual municipal
+values; they are not deleted from the public extract. The baseline regression uses all towns with
+complete covariates, and a separate robustness specification drops ln(rent) values with |z| &gt; 3.</p>
+<p>ACS 2024 median-gross-rent MOE reliability is computed only when both the estimate and MOE are
+published. A coefficient of variation above 0.30 is flagged as caution and above 0.40 as unreliable.
+Those flags remain in the municipal extract so that small-town medians can be read with their
+sampling uncertainty. The quality report also records IQR fences at 1.5 times the interquartile
+range and z-score flags at absolute z greater than 3.</p>
+<p>The 2019 ACS source differs from the 2024 source because table-based summary files were not
+published for 2019. Both sources are Census Bureau products. The pipeline records the source used
+for each table in the quality report. No municipal value is taken from a secondary aggregator.</p>
+<table>
+<thead><tr><th>Highest 2024 permits per 1,000 units</th><th>Rate</th><th>Lowest published rent burden ≥30%</th><th>Rate</th></tr></thead>
+<tbody>
+<tr><td>Bolton</td><td>115.16</td><td>Washington</td><td>0.0%</td></tr><tr><td>Grafton</td><td>36.03</td><td>Berkley</td><td>0.0%</td></tr><tr><td>Groveland</td><td>35.62</td><td>Windsor</td><td>0.0%</td></tr><tr><td>Marshfield</td><td>26.67</td><td>Gosnold</td><td>0.0%</td></tr><tr><td>Raynham</td><td>26.01</td><td>Peru</td><td>0.0%</td></tr><tr><td>Chelmsford</td><td>25.32</td><td>Alford</td><td>0.0%</td></tr><tr><td>Avon</td><td>24.36</td><td>Monroe</td><td>0.0%</td></tr><tr><td>Plainfield</td><td>24.14</td><td>Tolland</td><td>0.0%</td></tr>
+</tbody>
+</table>
+
+<h2>H. Reproduction commands</h2>
+<pre>python -m pip install -e ".[dev]"
+python -m scripts.run_pipeline
+python -m pytest
+python -m ruff check scripts tests
+python -m paper.publications.build_publications
+cd web-react &amp;&amp; npm install &amp;&amp; npm test &amp;&amp; npm run build</pre>
+<p>AI-assisted tools were used during project development, including programming, debugging, statistical implementation, cross-checking numerical results, and document preparation.</p>
+<p><a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/">Live application</a> ·
+<a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/main_working_paper.pdf">Working paper</a> ·
+<a href="https://wilfred1x.github.io/massachusetts-housing-economics-lab/executive_research_brief.pdf">Executive brief</a> ·
+<a href="https://github.com/Wilfred1x/massachusetts-housing-economics-lab">Repository</a></p>
+
+</body>
+</html>

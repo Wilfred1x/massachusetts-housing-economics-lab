@@ -21,6 +21,7 @@ export default function AboutPage() {
         <h3 className="font-serif text-xl text-navy">Version history</h3>
         <ul className="mt-3 list-disc space-y-2 pl-5 leading-7">
           <li>v1.0.0 — Core data pipeline, econometric engine, mathematical simulator, validation suite, and 8-route web application.</li>
+          <li>v5.0.0 — Executive research brief, main working paper, technical appendix, and release metadata.</li>
         </ul>
       </section>
     </div>

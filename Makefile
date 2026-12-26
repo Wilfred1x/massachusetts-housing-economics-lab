@@ -21,4 +21,7 @@ web-test:
 web-build:
 	cd web-react && npm run build
 
-all: pipeline test lint web-test web-build
+publications:
+	python -m paper.publications.build_publications
+
+all: pipeline publications test lint web-test web-build

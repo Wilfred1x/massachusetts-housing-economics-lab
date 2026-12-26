@@ -1,0 +1,72 @@
+"""Load verified processed outputs. Publication text must not invent statistics."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[2]
+PROCESSED = ROOT / "data" / "processed"
+
+DISCLOSURE = (
+    "AI-assisted tools were used during project development, including programming, "
+    "debugging, statistical implementation, cross-checking numerical results, and "
+    "document preparation."
+)
+
+LIVE_APP = "https://wilfred1x.github.io/massachusetts-housing-economics-lab/"
+REPO = "https://github.com/Wilfred1x/massachusetts-housing-economics-lab"
+RELEASE = "https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v5.0.0"
+BRIEF_PDF = f"{LIVE_APP}executive_research_brief.pdf"
+PAPER_PDF = f"{LIVE_APP}main_working_paper.pdf"
+APPENDIX_PDF = f"{LIVE_APP}technical_appendix.pdf"
+
+
+def load_bundle() -> dict:
+    analysis = json.loads((PROCESSED / "analysis_results.json").read_text(encoding="utf-8"))
+    quality = json.loads((PROCESSED / "data_quality_report.json").read_text(encoding="utf-8"))
+    simulator = json.loads((PROCESSED / "simulator_validation.json").read_text(encoding="utf-8"))
+    latest = pd.read_csv(PROCESSED / "municipalities_acs2024.csv")
+    earlier = pd.read_csv(PROCESSED / "municipalities_acs2019.csv")
+    return {
+        "analysis": analysis,
+        "quality": quality,
+        "simulator": simulator,
+        "latest": latest,
+        "earlier": earlier,
+    }
+
+
+def money(value: float | int | None, digits: int = 0) -> str:
+    if value is None or (isinstance(value, float) and pd.isna(value)):
+        return "missing"
+    return f"${value:,.{digits}f}"
+
+
+def num(value: float | int | None, digits: int = 3) -> str:
+    if value is None or (isinstance(value, float) and pd.isna(value)):
+        return "missing"
+    return f"{value:,.{digits}f}"
+
+
+def pct(value: float | None, digits: int = 1) -> str:
+    if value is None or (isinstance(value, float) and pd.isna(value)):
+        return "missing"
+    return f"{value * 100:.{digits}f}%"
+
+
+def pval(value: float | None) -> str:
+    if value is None:
+        return "missing"
+    if value < 0.001:
+        return "<0.001"
+    return f"{value:.3f}"
+
+
+def coef_row(model: dict, term: str) -> dict:
+    for row in model["coefficients"]:
+        if row["term"] == term:
+            return row
+    raise KeyError(term)

@@ -1,11 +1,18 @@
 # Massachusetts Housing Economics Lab
 
-Live application: https://wilfred1x.github.io/massachusetts-housing-economics-lab/
+**One-click access**
+
+- Live web app: https://wilfred1x.github.io/massachusetts-housing-economics-lab/
+- Executive brief PDF: https://wilfred1x.github.io/massachusetts-housing-economics-lab/executive_research_brief.pdf
+- Main working paper PDF: https://wilfred1x.github.io/massachusetts-housing-economics-lab/main_working_paper.pdf
+- Technical appendix PDF: https://wilfred1x.github.io/massachusetts-housing-economics-lab/technical_appendix.pdf
+- v5.0.0 release: https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v5.0.0
 
 Empirical research platform examining Massachusetts housing affordability, supply, and rent dynamics across all 351 municipalities.
 
 **Author:** Wilfred Assolloh, Bunker Hill Community College  
-**Contact:** wilfredassolloh@gmail.com
+**Contact:** wilfredassolloh@gmail.com  
+**Version:** 5.0.0
 
 AI-assisted tools were used during project development, including programming, debugging, statistical implementation, cross-checking numerical results, and document preparation.
 
@@ -15,8 +22,9 @@ AI-assisted tools were used during project development, including programming, d
 - Descriptive statistics, HC3 OLS models, and a two-period municipality panel
 - Linear and constant-elasticity equilibrium solvers, implemented in Python and TypeScript
 - An 8-route React application with a 351-town Leaflet map and a clearly labeled hypothetical Policy Lab
+- A v5.0.0 publication suite: executive brief, main working paper, and technical appendix
 
-Observed Census values and hypothetical simulator outputs are kept separate throughout the site.
+Observed Census values and hypothetical simulator outputs are kept separate throughout the site and the papers.
 
 ## Data vintages
 
@@ -39,18 +47,20 @@ cd web-react && npm install
 
 ```bash
 python -m scripts.run_pipeline
+python -m paper.publications.build_publications
 python -m pytest
-python -m ruff check scripts tests
+python -m ruff check scripts tests paper
 cd web-react && npm test && npm run build
 ```
 
-The pipeline writes processed files to `data/processed/`, a quality report to `data/processed/data_quality_report.json`, and web bundles to `web-react/src/data/` and `web-react/public/data/`.
+The pipeline writes processed files to `data/processed/`, a quality report to `data/processed/data_quality_report.json`, and web bundles to `web-react/src/data/` and `web-react/public/data/`. The publication builder reads those processed files and writes PDF and DOCX outputs to `paper/output/` and `web-react/public/`.
 
 ## Repository layout
 
 - `scripts/` — fetch, process, econometrics, equilibrium, and export
 - `data/` — processed datasets, GeoJSON, quality report, and data dictionary
 - `notebooks/` — executed inspection, econometric, and equilibrium notebooks
+- `paper/` — publication sources and generated PDF/DOCX files
 - `web-react/` — Vite + React + TypeScript application
 - `tests/` — Python integrity, econometric smoke, and simulator tests
 

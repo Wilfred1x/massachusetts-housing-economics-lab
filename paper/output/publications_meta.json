@@ -1,0 +1,26 @@
+{
+  "generated": "2026-12-26",
+  "documents": {
+    "executive_research_brief": {
+      "pdf": "executive_research_brief.pdf",
+      "docx": "executive_research_brief.docx",
+      "pages": 2,
+      "pdf_sha256": "c6e73deda1c50eeeb9622b5e18ce4d42c145e22e811627a3ef4ec70fb6e6ecc0",
+      "docx_sha256": "4ed8c7277e0bbd73d9af611a9100a1c34b9d675c69c7bfbbcb307c3908255101"
+    },
+    "main_working_paper": {
+      "pdf": "main_working_paper.pdf",
+      "docx": "main_working_paper.docx",
+      "pages": 8,
+      "pdf_sha256": "b615a6c58142c8d92b1f8888e2c69bc3fb0d666a586b23ebe2bd5983de51f87f",
+      "docx_sha256": "64a1d710a7c8cf18247e207963db1b5b11993a25d6c281b89139be6a64191a29"
+    },
+    "technical_appendix": {
+      "pdf": "technical_appendix.pdf",
+      "docx": "technical_appendix.docx",
+      "pages": 8,
+      "pdf_sha256": "cdfd6c95d0e1e6aac55e861f3f6cb2129c1cc868cab47f3e9e98b20ceeaf7a47",
+      "docx_sha256": "92a0af85dc68557d896e25ccbc15303d1d7db9f41a2cd4ca968426e98fe08578"
+    }
+  }
+}
