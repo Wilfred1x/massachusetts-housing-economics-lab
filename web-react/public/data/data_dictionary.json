@@ -1,0 +1,136 @@
+{
+  "dataset_version": "6.0.0-dev",
+  "retrieval_date": "2026-12-26",
+  "variables": [
+    {
+      "name": "median_gross_rent",
+      "label": "Median gross rent",
+      "unit": "dollars per month",
+      "source_agency": "U.S. Census Bureau",
+      "table_or_code": "B25064_001E",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25064.dat",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "median_hh_income",
+      "label": "Median household income",
+      "unit": "dollars per year",
+      "source_agency": "U.S. Census Bureau",
+      "table_or_code": "B19013_001E",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b19013.dat",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "median_renter_hh_income",
+      "label": "Median renter household income",
+      "unit": "dollars per year",
+      "source_agency": "U.S. Census Bureau",
+      "table_or_code": "B25119_003E",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25119.dat",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "bachelors_or_higher_share",
+      "label": "Share of adults 25+ with bachelor's degree or higher",
+      "unit": "share",
+      "source_agency": "U.S. Census Bureau",
+      "table_or_code": "B15003_022E+B15003_023E+B15003_024E+B15003_025E / B15003_001E",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b15003.dat",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "unemployment_rate",
+      "label": "Civilian unemployment rate",
+      "unit": "share",
+      "source_agency": "U.S. Census Bureau",
+      "table_or_code": "B23025_005E / B23025_003E",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b23025.dat",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "median_year_structure_built",
+      "label": "Median year structure built",
+      "unit": "year",
+      "source_agency": "U.S. Census Bureau",
+      "table_or_code": "B25035_001E",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25035.dat",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "avg_household_size",
+      "label": "Average household size",
+      "unit": "persons per household",
+      "source_agency": "U.S. Census Bureau",
+      "table_or_code": "B25010_001E",
+      "source_url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25010.dat",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "land_sq_miles",
+      "label": "Land area",
+      "unit": "square miles",
+      "source_agency": "U.S. Census Bureau",
+      "table_or_code": "ALAND",
+      "source_url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_25_cousub_500k.zip",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "population_density",
+      "label": "Population density",
+      "unit": "persons per square mile",
+      "source_agency": "U.S. Census Bureau",
+      "table_or_code": "B01003_001E / (ALAND / 2589988.110336)",
+      "source_url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_25_cousub_500k.zip",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "distance_to_boston_miles",
+      "label": "Geodesic distance from municipal centroid to Boston City Hall",
+      "unit": "miles",
+      "source_agency": "Derived from TIGER centroids",
+      "table_or_code": "Haversine(centroid, 42.3601, -71.0589)",
+      "source_url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_25_cousub_500k.zip",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "bps_2020_2024_units_total",
+      "label": "Sum of BPS imputed residential permit units, 2020-2024",
+      "unit": "housing units",
+      "source_agency": "U.S. Census Bureau",
+      "table_or_code": "BPS annual place files ne2020a-ne2024a",
+      "source_url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "permits_per_1k_beginning_stock",
+      "label": "2020-2024 permits per 1,000 beginning-period housing units",
+      "unit": "permits per 1,000 units",
+      "source_agency": "Derived",
+      "table_or_code": "bps_2020_2024_units_total / ACS 2019 B25001_001E * 1000",
+      "source_url": "https://www2.census.gov/econ/bps/Place/Northeast%20Region/",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    },
+    {
+      "name": "median_gross_rent_cv",
+      "label": "Coefficient of variation for median gross rent",
+      "unit": "ratio",
+      "source_agency": "Derived from ACS MOE",
+      "table_or_code": " (B25064_001M / 1.645) / B25064_001E",
+      "source_url": "https://www.census.gov/programs-surveys/acs/technical-documentation.html",
+      "retrieval_date": "2026-12-26",
+      "dataset_version": "6.0.0-dev"
+    }
+  ]
+}

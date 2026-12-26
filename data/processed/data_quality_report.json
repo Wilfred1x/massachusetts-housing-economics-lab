@@ -280,6 +280,211 @@
           "bps_name": "Amesbury Town"
         }
       ]
+    },
+    "2020": {
+      "bps_rows": 351,
+      "fips_mcd_matches": 342,
+      "name_matches": 9,
+      "matched_municipalities": 351,
+      "unmatched_municipalities": [],
+      "unmatched_bps_offices": [],
+      "name_match_pairs": [
+        {
+          "geoid": "2501501370",
+          "geoid_mcd": "2501501325",
+          "bps_name": "Amherst Town"
+        },
+        {
+          "geoid": "2500940675",
+          "geoid_mcd": "2500940710",
+          "bps_name": "Methuen Town"
+        },
+        {
+          "geoid": "2501773405",
+          "geoid_mcd": "2501773440",
+          "bps_name": "Watertown Town"
+        },
+        {
+          "geoid": "2502125172",
+          "geoid_mcd": "2502125100",
+          "bps_name": "Franklin Town"
+        },
+        {
+          "geoid": "2501300840",
+          "geoid_mcd": "2501300765",
+          "bps_name": "Agawam Town"
+        },
+        {
+          "geoid": "2501127060",
+          "geoid_mcd": "2501127100",
+          "bps_name": "Greenfield"
+        },
+        {
+          "geoid": "2501519365",
+          "geoid_mcd": "2501519330",
+          "bps_name": "Easthampton Town"
+        },
+        {
+          "geoid": "2501377890",
+          "geoid_mcd": "2501377850",
+          "bps_name": "West Springfield Town"
+        },
+        {
+          "geoid": "2500901185",
+          "geoid_mcd": "2500901260",
+          "bps_name": "Amesbury Town"
+        }
+      ]
+    },
+    "2021": {
+      "bps_rows": 351,
+      "fips_mcd_matches": 343,
+      "name_matches": 8,
+      "matched_municipalities": 351,
+      "unmatched_municipalities": [],
+      "unmatched_bps_offices": [],
+      "name_match_pairs": [
+        {
+          "geoid": "2501501370",
+          "geoid_mcd": "2501501325",
+          "bps_name": "Amherst Town"
+        },
+        {
+          "geoid": "2500940675",
+          "geoid_mcd": "2500940710",
+          "bps_name": "Methuen Town"
+        },
+        {
+          "geoid": "2501773405",
+          "geoid_mcd": "2501773440",
+          "bps_name": "Watertown Town"
+        },
+        {
+          "geoid": "2502125172",
+          "geoid_mcd": "2502125100",
+          "bps_name": "Franklin Town"
+        },
+        {
+          "geoid": "2501300840",
+          "geoid_mcd": "2501300765",
+          "bps_name": "Agawam Town"
+        },
+        {
+          "geoid": "2501519365",
+          "geoid_mcd": "2501519330",
+          "bps_name": "Easthampton Town"
+        },
+        {
+          "geoid": "2501377890",
+          "geoid_mcd": "2501377850",
+          "bps_name": "West Springfield Town"
+        },
+        {
+          "geoid": "2500901185",
+          "geoid_mcd": "2500901260",
+          "bps_name": "Amesbury Town"
+        }
+      ]
+    },
+    "2022": {
+      "bps_rows": 351,
+      "fips_mcd_matches": 343,
+      "name_matches": 8,
+      "matched_municipalities": 351,
+      "unmatched_municipalities": [],
+      "unmatched_bps_offices": [],
+      "name_match_pairs": [
+        {
+          "geoid": "2501501370",
+          "geoid_mcd": "2501501325",
+          "bps_name": "Amherst Town"
+        },
+        {
+          "geoid": "2500940675",
+          "geoid_mcd": "2500940710",
+          "bps_name": "Methuen Town"
+        },
+        {
+          "geoid": "2501773405",
+          "geoid_mcd": "2501773440",
+          "bps_name": "Watertown Town"
+        },
+        {
+          "geoid": "2502125172",
+          "geoid_mcd": "2502125100",
+          "bps_name": "Franklin Town"
+        },
+        {
+          "geoid": "2501300840",
+          "geoid_mcd": "2501300765",
+          "bps_name": "Agawam Town"
+        },
+        {
+          "geoid": "2501519365",
+          "geoid_mcd": "2501519330",
+          "bps_name": "Easthampton Town"
+        },
+        {
+          "geoid": "2501377890",
+          "geoid_mcd": "2501377850",
+          "bps_name": "West Springfield Town"
+        },
+        {
+          "geoid": "2500901185",
+          "geoid_mcd": "2500901260",
+          "bps_name": "Amesbury Town"
+        }
+      ]
+    },
+    "2023": {
+      "bps_rows": 351,
+      "fips_mcd_matches": 343,
+      "name_matches": 8,
+      "matched_municipalities": 351,
+      "unmatched_municipalities": [],
+      "unmatched_bps_offices": [],
+      "name_match_pairs": [
+        {
+          "geoid": "2501501370",
+          "geoid_mcd": "2501501325",
+          "bps_name": "Amherst Town"
+        },
+        {
+          "geoid": "2500940675",
+          "geoid_mcd": "2500940710",
+          "bps_name": "Methuen Town"
+        },
+        {
+          "geoid": "2501773405",
+          "geoid_mcd": "2501773440",
+          "bps_name": "Watertown Town"
+        },
+        {
+          "geoid": "2502125172",
+          "geoid_mcd": "2502125100",
+          "bps_name": "Franklin Town"
+        },
+        {
+          "geoid": "2501300840",
+          "geoid_mcd": "2501300765",
+          "bps_name": "Agawam Town"
+        },
+        {
+          "geoid": "2501519365",
+          "geoid_mcd": "2501519330",
+          "bps_name": "Easthampton Town"
+        },
+        {
+          "geoid": "2501377890",
+          "geoid_mcd": "2501377850",
+          "bps_name": "West Springfield Town"
+        },
+        {
+          "geoid": "2500901185",
+          "geoid_mcd": "2500901260",
+          "bps_name": "Amesbury Town"
+        }
+      ]
     }
   },
   "acs_sources": {
@@ -292,7 +497,11 @@
       "B25003": "acs_table_based_sf_2024_B25003",
       "B25004": "acs_table_based_sf_2024_B25004",
       "B01003": "acs_table_based_sf_2024_B01003",
-      "B11001": "acs_table_based_sf_2024_B11001"
+      "B11001": "acs_table_based_sf_2024_B11001",
+      "B15003": "acs_table_based_sf_2024_B15003",
+      "B23025": "acs_table_based_sf_2024_B23025",
+      "B25035": "acs_table_based_sf_2024_B25035",
+      "B25010": "acs_table_based_sf_2024_B25010"
     },
     "earlier": {
       "B25064": "data_census_gov_2019_B25064",
@@ -303,7 +512,11 @@
       "B25003": "data_census_gov_2019_B25003",
       "B25004": "data_census_gov_2019_B25004",
       "B01003": "data_census_gov_2019_B01003",
-      "B11001": "data_census_gov_2019_B11001"
+      "B11001": "data_census_gov_2019_B11001",
+      "B15003": "data_census_gov_2019_B15003",
+      "B23025": "data_census_gov_2019_B23025",
+      "B25035": "data_census_gov_2019_B25035",
+      "B25010": "data_census_gov_2019_B25010"
     }
   },
   "notes": [
@@ -329,7 +542,7 @@
       "2025": 321.943
     }
   },
-  "generated_at_utc": "2026-12-26T10:32:27.487404+00:00",
+  "generated_at_utc": "2026-12-26T11:22:59.535512+00:00",
   "geoid_crosswalk_2019_to_2024": [
     {
       "earlier_geoid": "2500546575",
@@ -380,5 +593,229 @@
       "county_fips": "017",
       "method": "county_normalized_name"
     }
-  ]
+  ],
+  "missing_rent_audit": {
+    "n_missing_median_gross_rent": 18,
+    "acs_vintage": "2020-2024",
+    "table": "B25064",
+    "municipalities": [
+      {
+        "geoid": "2500701585",
+        "name": "Aquinnah",
+        "county_name": "Dukes County",
+        "population": 666.0,
+        "renter_occupied": 50.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2500505280",
+        "name": "Berkley",
+        "county_name": "Bristol County",
+        "population": 6829.0,
+        "renter_occupied": 75.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2500313345",
+        "name": "Cheshire",
+        "county_name": "Berkshire County",
+        "population": 3216.0,
+        "renter_occupied": 166.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2500726325",
+        "name": "Gosnold",
+        "county_name": "Dukes County",
+        "population": 31.0,
+        "renter_occupied": 10.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2501526535",
+        "name": "Granby",
+        "county_name": "Hampshire County",
+        "population": 6080.0,
+        "renter_occupied": 118.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2501129475",
+        "name": "Hawley",
+        "county_name": "Franklin County",
+        "population": 277.0,
+        "renter_occupied": 7.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2501129650",
+        "name": "Heath",
+        "county_name": "Franklin County",
+        "population": 765.0,
+        "renter_occupied": 42.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2501142040",
+        "name": "Monroe",
+        "county_name": "Franklin County",
+        "population": 122.0,
+        "renter_occupied": 14.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2501342530",
+        "name": "Montgomery",
+        "county_name": "Hampden County",
+        "population": 796.0,
+        "renter_occupied": 12.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2500343300",
+        "name": "Mount Washington",
+        "county_name": "Berkshire County",
+        "population": 193.0,
+        "renter_occupied": 10.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2500353050",
+        "name": "Peru",
+        "county_name": "Berkshire County",
+        "population": 630.0,
+        "renter_occupied": 5.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2500360225",
+        "name": "Savoy",
+        "county_name": "Berkshire County",
+        "population": 795.0,
+        "renter_occupied": 14.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2501562745",
+        "name": "Southampton",
+        "county_name": "Hampshire County",
+        "population": 6230.0,
+        "renter_occupied": 214.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2501370045",
+        "name": "Tolland",
+        "county_name": "Hampden County",
+        "population": 540.0,
+        "renter_occupied": 13.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2500170605",
+        "name": "Truro",
+        "county_name": "Barnstable County",
+        "population": 1708.0,
+        "renter_occupied": 159.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2500373335",
+        "name": "Washington",
+        "county_name": "Berkshire County",
+        "population": 526.0,
+        "renter_occupied": 19.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2500974595",
+        "name": "Wenham",
+        "county_name": "Essex County",
+        "population": 4929.0,
+        "renter_occupied": 183.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      },
+      {
+        "geoid": "2500380685",
+        "name": "Windsor",
+        "county_name": "Berkshire County",
+        "population": 1065.0,
+        "renter_occupied": 17.0,
+        "acs_estimate_jam": -666666666,
+        "acs_estimate_annotation": "-",
+        "acs_moe_jam": -222222222,
+        "acs_moe_annotation": "**",
+        "reason": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+      }
+    ],
+    "note": "Census ACS 2024 5-year table B25064 published jam value -666666666 for median gross rent. The accompanying estimate annotation is '-' and the MOE jam value is -222222222 with annotation '**'. Census documentation states that -666666666 means the estimate could not be computed or is not available, commonly because of insufficient sample observations. The lab records the official jam values and does not impute a rent."
+  }
 }

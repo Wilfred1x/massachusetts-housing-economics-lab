@@ -156,6 +156,7 @@ export default function AnalysisPage({ lab }: { lab: LabBundle }) {
       <RegressionTable title="Cross-section log OLS, HC3" model={baseline} />
       <RegressionTable title="County fixed effects, HC3" model={county} />
       <RegressionTable title="Two-period first-difference panel, HC3" model={panel} />
+      <DiagnosticsLab lab={lab} />
 
       <section className="rounded-2xl border-l-4 border-brick bg-white p-5">
         <h3 className="font-serif text-xl text-navy">Causal limitations</h3>
@@ -171,6 +172,110 @@ export default function AnalysisPage({ lab }: { lab: LabBundle }) {
         </p>
       </section>
     </div>
+  );
+}
+
+function DiagnosticsLab({ lab }: { lab: LabBundle }) {
+  const analysis = lab.analysis as {
+    core_suite?: {
+      baseline_diagnostics?: {
+        white?: { lm_pvalue?: number };
+        ramsey_reset?: { p_value?: number };
+        influential_municipalities?: { name: string; cooks_d: number; leverage: number }[];
+        residual_vs_fitted?: { fitted: number; residual: number }[];
+        qq?: { theoretical: number; sample: number }[];
+      };
+      quantile_regression?: Record<string, { coefficients: Coef[] }>;
+      wls_renter_weighted?: Model;
+    };
+    robustness?: {
+      leave_one_county_out?: { excluded_county_fips: string; ln_income_coef: number; ci95_low: number; ci95_high: number }[];
+      first_difference_investigation?: { takeaway?: string; high_precision_n?: number };
+      bootstrap_ln_income?: { ci95_low: number; ci95_high: number };
+    };
+  };
+  const audit = (lab.quality as { missing_rent_audit?: { municipalities?: { name: string; population: number; renter_occupied: number }[] } }).missing_rent_audit;
+  const diag = analysis.core_suite?.baseline_diagnostics;
+  return (
+    <section className="space-y-4">
+      <article className="rounded-2xl border border-mist bg-white p-4">
+        <h3 className="font-serif text-xl text-navy">Diagnostics and robustness lab</h3>
+        <p className="mt-2 text-sm">
+          White p={diag?.white?.lm_pvalue?.toFixed(4) ?? "n/a"}; Ramsey RESET p={diag?.ramsey_reset?.p_value?.toFixed(4) ?? "n/a"}.
+          Bootstrap 95% CI for ln(income): [{analysis.robustness?.bootstrap_ln_income?.ci95_low.toFixed(3)}, {analysis.robustness?.bootstrap_ln_income?.ci95_high.toFixed(3)}].
+        </p>
+        <p className="mt-2 text-sm">{analysis.robustness?.first_difference_investigation?.takeaway}</p>
+      </article>
+      {diag?.residual_vs_fitted ? (
+        <article className="rounded-2xl border border-mist bg-white p-4">
+          <h3 className="font-serif text-xl text-navy">Residuals versus fitted</h3>
+          <div className="h-64">
+            <ResponsiveContainer>
+              <ScatterChart>
+                <CartesianGrid />
+                <XAxis dataKey="fitted" type="number" name="Fitted" />
+                <YAxis dataKey="residual" type="number" name="Residual" />
+                <Tooltip />
+                <Scatter data={diag.residual_vs_fitted} fill="#1b3348" />
+              </ScatterChart>
+            </ResponsiveContainer>
+          </div>
+        </article>
+      ) : null}
+      {diag?.qq ? (
+        <article className="rounded-2xl border border-mist bg-white p-4">
+          <h3 className="font-serif text-xl text-navy">Normal Q-Q plot</h3>
+          <div className="h-64">
+            <ResponsiveContainer>
+              <ScatterChart>
+                <CartesianGrid />
+                <XAxis dataKey="theoretical" type="number" />
+                <YAxis dataKey="sample" type="number" />
+                <Tooltip />
+                <Scatter data={diag.qq} fill="#8f3d2c" />
+              </ScatterChart>
+            </ResponsiveContainer>
+          </div>
+        </article>
+      ) : null}
+      <article className="overflow-auto rounded-2xl border border-mist bg-white p-4">
+        <h3 className="font-serif text-xl text-navy">Influential municipalities</h3>
+        <table className="mt-2 min-w-full text-sm">
+          <thead><tr><th className="px-2 py-1 text-left">Town</th><th>Cook D</th><th>Leverage</th></tr></thead>
+          <tbody>
+            {(diag?.influential_municipalities ?? []).map((row) => (
+              <tr key={row.name}><td className="px-2 py-1">{row.name}</td><td>{row.cooks_d.toFixed(3)}</td><td>{row.leverage.toFixed(3)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </article>
+      <article className="overflow-auto rounded-2xl border border-mist bg-white p-4">
+        <h3 className="font-serif text-xl text-navy">Leave-one-county-out ln(income)</h3>
+        <table className="mt-2 min-w-full text-sm">
+          <thead><tr><th className="px-2 py-1 text-left">Excluded county</th><th>Coefficient</th><th>95% CI</th></tr></thead>
+          <tbody>
+            {(analysis.robustness?.leave_one_county_out ?? []).map((row) => (
+              <tr key={row.excluded_county_fips}>
+                <td className="px-2 py-1">{row.excluded_county_fips}</td>
+                <td>{row.ln_income_coef.toFixed(3)}</td>
+                <td>[{row.ci95_low.toFixed(3)}, {row.ci95_high.toFixed(3)}]</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </article>
+      <article className="overflow-auto rounded-2xl border border-mist bg-white p-4">
+        <h3 className="font-serif text-xl text-navy">Missing ACS median rent audit</h3>
+        <table className="mt-2 min-w-full text-sm">
+          <thead><tr><th className="px-2 py-1 text-left">Municipality</th><th>Population</th><th>Renter units</th></tr></thead>
+          <tbody>
+            {(audit?.municipalities ?? []).map((row) => (
+              <tr key={row.name}><td className="px-2 py-1">{row.name}</td><td>{row.population}</td><td>{row.renter_occupied}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </article>
+    </section>
   );
 }
 

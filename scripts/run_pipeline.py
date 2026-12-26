@@ -6,13 +6,16 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 from scripts.analysis import run_cross_section, run_descriptives, run_panel
+from scripts.audit import build_data_dictionary, missing_rent_audit
 from scripts.config import (
     ACS_EARLIER_YEAR,
     ACS_LATEST_YEAR,
     BPS_ACS_ALIGNED_YEAR,
+    BPS_ACS_WINDOW_YEARS,
     BPS_EARLIER_YEAR,
     BPS_LATEST_YEAR,
     CPI_BASE_YEAR,
@@ -33,6 +36,7 @@ from scripts.fetch_acs import fetch_acs_year, fetch_state_benchmarks
 from scripts.fetch_bps import fetch_bps_year, match_bps_to_municipalities
 from scripts.fetch_cpi import fetch_cpi_annual
 from scripts.fetch_geo import fetch_geojson
+from scripts.geo_metrics import attach_geo_metrics, municipal_geo_metrics
 from scripts.process import (
     add_growth,
     attach_bps,
@@ -48,7 +52,15 @@ from scripts.sensitivity import (
     known_answer_linear,
     scenario_band,
 )
+from scripts.spatial import run_spatial_analysis
+from scripts.uncertainty import (
+    analytical_numerical_gap,
+    comparative_statics,
+    monte_carlo,
+    rent_ceiling_welfare,
+)
 from scripts.utils import ensure_dirs, normalize_muni_name, records_from_frame
+from scripts.v6_analysis import run_core_suite, run_robustness
 
 
 def _write_json(path: Path, payload: object) -> None:
@@ -210,7 +222,31 @@ def main() -> None:
         earlier = attach_bps(earlier, matched, year)
         print(f"  BPS {year}: matched {report['matched_municipalities']} / {N_MUNICIPALITIES}")
 
+    print("Fetching BPS files for the 2020-2024 ACS window...")
+    window_units = None
+    for year in BPS_ACS_WINDOW_YEARS:
+        bps = fetch_bps_year(year)
+        matched, report = match_bps_to_municipalities(bps, geo_attrs)
+        bps_reports[str(year)] = report
+        col = f"bps_window_{year}_units"
+        piece = matched[["geoid", "units_total_imputed"]].rename(columns={"units_total_imputed": col})
+        latest = latest.merge(piece, on="geoid", how="left")
+        vals = pd.to_numeric(latest[col], errors="coerce")
+        window_units = vals if window_units is None else window_units.add(vals, fill_value=np.nan)
+        # If any year is missing, keep the sum missing rather than treating NA as zero.
+        if window_units is not None:
+            missing_year = vals.isna()
+            window_units = window_units.mask(missing_year | window_units.isna())
+    latest["bps_2020_2024_units_total"] = window_units
+
     latest = add_growth(latest, earlier)
+    latest = attach_geo_metrics(latest, municipal_geo_metrics(geo_path))
+    beginning = pd.to_numeric(latest["housing_units_earlier"], errors="coerce")
+    permits = pd.to_numeric(latest["bps_2020_2024_units_total"], errors="coerce")
+    latest["permits_per_1k_beginning_stock"] = [
+        None if pd.isna(p) or pd.isna(h) or h == 0 else float(p) / float(h) * 1000.0
+        for p, h in zip(permits, beginning, strict=False)
+    ]
 
     latest.to_csv(PROCESSED_DIR / "municipalities_acs2024.csv", index=False)
     earlier.to_csv(PROCESSED_DIR / "municipalities_acs2019.csv", index=False)
@@ -226,6 +262,26 @@ def main() -> None:
         bps_latest="permits_per_1k_units_2024",
         bps_earlier="permits_per_1k_units_2019",
     )
+    print("Running expanded econometric suite, robustness lab, and spatial models...")
+    core_suite = run_core_suite(latest)
+    robustness = run_robustness(latest, latest, earlier)
+    spatial = run_spatial_analysis(latest, geo_path)
+    lisa_map = {row["geoid"]: row for row in spatial["lisa"]}
+    latest["lisa_cluster"] = latest["geoid"].astype(str).str.zfill(10).map(
+        lambda g: None if g not in lisa_map else lisa_map[g]["cluster"]
+    )
+    latest["lisa_local_I"] = latest["geoid"].astype(str).str.zfill(10).map(
+        lambda g: None if g not in lisa_map else lisa_map[g]["local_I"]
+    )
+    # baseline residual for mapping: merge from diagnostics is sample-limited; compute simple residual later if needed
+    audit = missing_rent_audit(latest)
+    dictionary = build_data_dictionary()
+    _write_json(PROCESSED_DIR / "missing_rent_audit.json", audit)
+    _write_json(PROCESSED_DIR / "data_dictionary.json", dictionary)
+    _write_json(PROCESSED_DIR / "robustness_suite.json", robustness)
+    _write_json(PROCESSED_DIR / "spatial_results.json", spatial)
+    latest.to_csv(PROCESSED_DIR / "municipalities_acs2024.csv", index=False)
+    latest.to_json(PROCESSED_DIR / "municipalities_acs2024.json", orient="records", indent=2)
 
     baseline_rent = state_latest.get("B25064_001E") or float(
         pd.to_numeric(latest["median_gross_rent"], errors="coerce").median()
@@ -296,6 +352,17 @@ def main() -> None:
             model="isoelastic",
         ),
         "scenario_band": scenario_band(float(baseline_rent), float(baseline_qty), 10.0),
+        "analytical_numerical_check": analytical_numerical_gap(
+            float(baseline_rent), float(baseline_qty), DEFAULT_DEMAND_ELASTICITY, DEFAULT_SUPPLY_ELASTICITY
+        ),
+        "comparative_statics": comparative_statics(DEFAULT_DEMAND_ELASTICITY, DEFAULT_SUPPLY_ELASTICITY),
+        "rent_ceiling_binding": rent_ceiling_welfare(
+            float(baseline_rent), float(baseline_qty), DEFAULT_DEMAND_ELASTICITY, DEFAULT_SUPPLY_ELASTICITY, float(baseline_rent) * 0.9
+        ),
+        "rent_ceiling_nonbinding": rent_ceiling_welfare(
+            float(baseline_rent), float(baseline_qty), DEFAULT_DEMAND_ELASTICITY, DEFAULT_SUPPLY_ELASTICITY, float(baseline_rent) * 1.1
+        ),
+        "monte_carlo": monte_carlo(float(baseline_rent), float(baseline_qty)),
     }
 
     quality = build_quality_report(
@@ -312,6 +379,7 @@ def main() -> None:
             },
             "generated_at_utc": datetime.now(timezone.utc).isoformat(),
             "geoid_crosswalk_2019_to_2024": geoid_crosswalk,
+            "missing_rent_audit": audit,
         },
     )
     _write_json(PROCESSED_DIR / "data_quality_report.json", quality)
@@ -327,6 +395,20 @@ def main() -> None:
             "extreme_value_checks": simulator["extreme_value_checks"],
         },
         "causal_limitations": panel["limitations"],
+        "core_suite": core_suite,
+        "robustness": robustness,
+        "spatial": {
+            "n": spatial["n"],
+            "weights": spatial["weights"],
+            "moran_ln_rent": spatial["moran_ln_rent"],
+            "moran_ols_residuals": spatial["moran_ols_residuals"],
+            "sar": spatial["sar"],
+            "sem": spatial["sem"],
+            "ols_spatial_sample": spatial["ols_spatial_sample"],
+            "notes": spatial["notes"],
+            "lisa": spatial["lisa"],
+        },
+        "first_difference_investigation": robustness["first_difference_investigation"],
     }
     _write_json(PROCESSED_DIR / "analysis_results.json", analysis)
     _write_json(PROCESSED_DIR / "simulator_validation.json", simulator)
@@ -383,6 +465,10 @@ def main() -> None:
     _write_json(WEB_PUBLIC_DATA / "municipalities.json", {"municipalities": municipalities})
     _write_json(WEB_PUBLIC_DATA / "analysis.json", analysis)
     _write_json(WEB_PUBLIC_DATA / "data_quality_report.json", quality)
+    _write_json(WEB_PUBLIC_DATA / "missing_rent_audit.json", audit)
+    _write_json(WEB_PUBLIC_DATA / "data_dictionary.json", dictionary)
+    _write_json(WEB_PUBLIC_DATA / "robustness_suite.json", robustness)
+    _write_json(WEB_PUBLIC_DATA / "spatial_results.json", spatial)
     latest.to_csv(WEB_PUBLIC_DATA / "municipalities_acs2024.csv", index=False)
     earlier.to_csv(WEB_PUBLIC_DATA / "municipalities_acs2019.csv", index=False)
     print("Pipeline complete.")

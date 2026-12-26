@@ -1,0 +1,3099 @@
+{
+  "n": 333,
+  "weights": {
+    "n": 333,
+    "isolated_before_fallback": [
+      "2500155500",
+      "2501943790"
+    ],
+    "fallback_links": [
+      {
+        "geoid": "2500155500",
+        "neighbor_geoid": "2500174385",
+        "distance_miles": 13.282718462266661,
+        "method": "nearest_centroid_fallback"
+      },
+      {
+        "geoid": "2501943790",
+        "neighbor_geoid": "2500721150",
+        "distance_miles": 24.941123479056817,
+        "method": "nearest_centroid_fallback"
+      }
+    ],
+    "contiguity": "queen",
+    "row_standardized": true
+  },
+  "moran_ln_rent": {
+    "I": 0.5216666889235185,
+    "p_value_permutation": 0.001,
+    "permutations": 999,
+    "seed": 42,
+    "n": 333,
+    "expected_I_approx": -0.0030120481927710845
+  },
+  "moran_ols_residuals": {
+    "I": 0.16041240447173588,
+    "p_value_permutation": 0.001,
+    "permutations": 999,
+    "seed": 42,
+    "n": 333,
+    "expected_I_approx": -0.0030120481927710845
+  },
+  "lisa": [
+    {
+      "geoid": "2500103690",
+      "name": "Barnstable Town",
+      "local_I": 0.24593512942822512,
+      "p_value": 0.561,
+      "cluster": "Not Significant",
+      "z": 0.20508203883649756,
+      "spatial_lag_z": 0.11347264647402194
+    },
+    {
+      "geoid": "2500107175",
+      "name": "Bourne",
+      "local_I": -0.0712512950550476,
+      "p_value": 0.732,
+      "cluster": "Not Significant",
+      "z": -0.12432082641584508,
+      "spatial_lag_z": 0.05423093801289203
+    },
+    {
+      "geoid": "2500107980",
+      "name": "Brewster",
+      "local_I": 0.007490696476929604,
+      "p_value": 0.812,
+      "cluster": "Not Significant",
+      "z": 0.017425462327569363,
+      "spatial_lag_z": 0.040675802748719
+    },
+    {
+      "geoid": "2500112995",
+      "name": "Chatham",
+      "local_I": -0.05764931674145122,
+      "p_value": 0.617,
+      "cluster": "Not Significant",
+      "z": -0.050264652972346724,
+      "spatial_lag_z": 0.10852498092999863
+    },
+    {
+      "geoid": "2500116775",
+      "name": "Dennis",
+      "local_I": -0.12404896579797678,
+      "p_value": 0.504,
+      "cluster": "Not Significant",
+      "z": -0.09502255361384027,
+      "spatial_lag_z": 0.12352779602500873
+    },
+    {
+      "geoid": "2500119295",
+      "name": "Eastham",
+      "local_I": -0.022506332761431453,
+      "p_value": 0.936,
+      "cluster": "Not Significant",
+      "z": 0.11222060592490912,
+      "spatial_lag_z": -0.018977122836368654
+    },
+    {
+      "geoid": "2500123105",
+      "name": "Falmouth",
+      "local_I": -0.030747445141746835,
+      "p_value": 0.816,
+      "cluster": "Not Significant",
+      "z": -0.07342645132495917,
+      "spatial_lag_z": 0.0396236736679428
+    },
+    {
+      "geoid": "2500129020",
+      "name": "Harwich",
+      "local_I": -0.11274967287002312,
+      "p_value": 0.771,
+      "cluster": "Not Significant",
+      "z": 0.25593183374506445,
+      "spatial_lag_z": -0.041685904035921206
+    },
+    {
+      "geoid": "2500139100",
+      "name": "Mashpee",
+      "local_I": 0.11159094403172252,
+      "p_value": 0.664,
+      "cluster": "Not Significant",
+      "z": 0.12868421934296848,
+      "spatial_lag_z": 0.08205440519608113
+    },
+    {
+      "geoid": "2500151440",
+      "name": "Orleans",
+      "local_I": -0.03444606724536881,
+      "p_value": 0.591,
+      "cluster": "Not Significant",
+      "z": -0.0388818718850672,
+      "spatial_lag_z": 0.08382831225629905
+    },
+    {
+      "geoid": "2500155500",
+      "name": "Provincetown",
+      "local_I": -0.0020957062159611193,
+      "p_value": 1.0,
+      "cluster": "Not Significant",
+      "z": -0.21377436824422702,
+      "spatial_lag_z": 0.0009276262123298906
+    },
+    {
+      "geoid": "2500159735",
+      "name": "Sandwich",
+      "local_I": 0.041150555314962055,
+      "p_value": 0.847,
+      "cluster": "Not Significant",
+      "z": 0.114507628076705,
+      "spatial_lag_z": 0.034004745109665446
+    },
+    {
+      "geoid": "2500174385",
+      "name": "Wellfleet",
+      "local_I": 0.001100138540122227,
+      "p_value": 0.8,
+      "cluster": "Not Significant",
+      "z": 0.0009276262123298906,
+      "spatial_lag_z": 0.11222060592490912
+    },
+    {
+      "geoid": "2500182525",
+      "name": "Yarmouth",
+      "local_I": 0.05654341945618498,
+      "p_value": 0.788,
+      "cluster": "Not Significant",
+      "z": 0.0972260920023924,
+      "spatial_lag_z": 0.05502974261132865
+    },
+    {
+      "geoid": "2500300555",
+      "name": "Adams",
+      "local_I": 2.219933861408322,
+      "p_value": 0.004,
+      "cluster": "Low-Low",
+      "z": -0.48338129241102124,
+      "spatial_lag_z": -0.4345586903962364
+    },
+    {
+      "geoid": "2500300975",
+      "name": "Alford",
+      "local_I": -0.1393570514964959,
+      "p_value": 0.525,
+      "cluster": "Not Significant",
+      "z": 0.11393636270841245,
+      "spatial_lag_z": -0.11573503313985167
+    },
+    {
+      "geoid": "2500304545",
+      "name": "Becket",
+      "local_I": -0.4858716465448478,
+      "p_value": 0.227,
+      "cluster": "Not Significant",
+      "z": 0.2995857095950418,
+      "spatial_lag_z": -0.15346124070114797
+    },
+    {
+      "geoid": "2500314010",
+      "name": "Clarksburg",
+      "local_I": 1.4458690392964781,
+      "p_value": 0.013,
+      "cluster": "Low-Low",
+      "z": -0.3278963895706264,
+      "spatial_lag_z": -0.4172444472792268
+    },
+    {
+      "geoid": "2500316180",
+      "name": "Dalton",
+      "local_I": 1.659379969476638,
+      "p_value": 0.122,
+      "cluster": "Not Significant",
+      "z": -0.5826452803001674,
+      "spatial_lag_z": -0.2694882615938736
+    },
+    {
+      "geoid": "2500321360",
+      "name": "Egremont",
+      "local_I": -0.05349532478146789,
+      "p_value": 0.848,
+      "cluster": "Not Significant",
+      "z": -0.1463158480013913,
+      "spatial_lag_z": 0.03459574618326636
+    },
+    {
+      "geoid": "2500324120",
+      "name": "Florida",
+      "local_I": 2.5932698832684173,
+      "p_value": 0.001,
+      "cluster": "Low-Low",
+      "z": -0.5883957274286056,
+      "spatial_lag_z": -0.4170387865439638
+    },
+    {
+      "geoid": "2500326815",
+      "name": "Great Barrington",
+      "local_I": 0.0677890121946362,
+      "p_value": 0.713,
+      "cluster": "Not Significant",
+      "z": -0.17260350516459155,
+      "spatial_lag_z": -0.0371627579654849
+    },
+    {
+      "geoid": "2500328180",
+      "name": "Hancock",
+      "local_I": 0.404284621803184,
+      "p_value": 0.183,
+      "cluster": "Not Significant",
+      "z": -0.20823856921197592,
+      "spatial_lag_z": -0.18370640276079603
+    },
+    {
+      "geoid": "2500330315",
+      "name": "Hinsdale",
+      "local_I": 2.107231681768749,
+      "p_value": 0.056,
+      "cluster": "Not Significant",
+      "z": -0.34222071685877964,
+      "spatial_lag_z": -0.5826452803001674
+    },
+    {
+      "geoid": "2500334340",
+      "name": "Lanesborough",
+      "local_I": 0.6174805670391964,
+      "p_value": 0.006,
+      "cluster": "Low-Low",
+      "z": -0.1463158480013913,
+      "spatial_lag_z": -0.39932837229521456
+    },
+    {
+      "geoid": "2500334655",
+      "name": "Lee",
+      "local_I": 0.33003897964205037,
+      "p_value": 0.073,
+      "cluster": "Not Significant",
+      "z": -0.12722569410847573,
+      "spatial_lag_z": -0.2454644759448778
+    },
+    {
+      "geoid": "2500334970",
+      "name": "Lenox",
+      "local_I": 0.9720753165367357,
+      "p_value": 0.08,
+      "cluster": "Not Significant",
+      "z": -0.3585847183760764,
+      "spatial_lag_z": -0.2565112282625521
+    },
+    {
+      "geoid": "2500342460",
+      "name": "Monterey",
+      "local_I": -0.1010009746829826,
+      "p_value": 0.557,
+      "cluster": "Not Significant",
+      "z": 0.12077010228697738,
+      "spatial_lag_z": -0.079134228566039
+    },
+    {
+      "geoid": "2500344385",
+      "name": "New Ashford",
+      "local_I": 1.0587046604162693,
+      "p_value": 0.162,
+      "cluster": "Not Significant",
+      "z": -0.486501419747265,
+      "spatial_lag_z": -0.20591546036479103
+    },
+    {
+      "geoid": "2500345420",
+      "name": "New Marlborough",
+      "local_I": -0.16733463632579396,
+      "p_value": 0.859,
+      "cluster": "Not Significant",
+      "z": 0.5659214864514697,
+      "spatial_lag_z": -0.02797872394610912
+    },
+    {
+      "geoid": "2500346225",
+      "name": "North Adams",
+      "local_I": 2.4802620178656922,
+      "p_value": 0.021,
+      "cluster": "Low-Low",
+      "z": -0.6776114825742994,
+      "spatial_lag_z": -0.3463498853112572
+    },
+    {
+      "geoid": "2500351580",
+      "name": "Otis",
+      "local_I": 0.2146157262644424,
+      "p_value": 0.385,
+      "cluster": "Not Significant",
+      "z": -0.16956398914669446,
+      "spatial_lag_z": -0.11976396328539388
+    },
+    {
+      "geoid": "2500353960",
+      "name": "Pittsfield",
+      "local_I": 0.8627444105553137,
+      "p_value": 0.054,
+      "cluster": "Not Significant",
+      "z": -0.31992821992144993,
+      "spatial_lag_z": -0.25516896203774186
+    },
+    {
+      "geoid": "2500356795",
+      "name": "Richmond",
+      "local_I": -0.04820555731251364,
+      "p_value": 0.135,
+      "cluster": "Not Significant",
+      "z": 0.019939605700901808,
+      "spatial_lag_z": -0.2287593134407686
+    },
+    {
+      "geoid": "2500359665",
+      "name": "Sandisfield",
+      "local_I": -0.4053948726297907,
+      "p_value": 0.322,
+      "cluster": "Not Significant",
+      "z": -0.2225358739128005,
+      "spatial_lag_z": 0.1723758665305842
+    },
+    {
+      "geoid": "2500361065",
+      "name": "Sheffield",
+      "local_I": 0.1413554751739842,
+      "p_value": 0.62,
+      "cluster": "Not Significant",
+      "z": 0.1624543810059782,
+      "spatial_lag_z": 0.08233404442849561
+    },
+    {
+      "geoid": "2500367595",
+      "name": "Stockbridge",
+      "local_I": 1.086457116873963,
+      "p_value": 0.297,
+      "cluster": "Not Significant",
+      "z": -0.5988306047211847,
+      "spatial_lag_z": -0.17167491597567897
+    },
+    {
+      "geoid": "2500371095",
+      "name": "Tyringham",
+      "local_I": 0.04113659387265134,
+      "p_value": 0.937,
+      "cluster": "Not Significant",
+      "z": -0.39688926105757805,
+      "spatial_lag_z": -0.009807475307548504
+    },
+    {
+      "geoid": "2500377990",
+      "name": "West Stockbridge",
+      "local_I": 0.0476463024678858,
+      "p_value": 0.288,
+      "cluster": "Not Significant",
+      "z": -0.028285746253572164,
+      "spatial_lag_z": -0.1593895353691155
+    },
+    {
+      "geoid": "2500379985",
+      "name": "Williamstown",
+      "local_I": -0.06587980704868472,
+      "p_value": 0.001,
+      "cluster": "High-Low",
+      "z": 0.014273868165224357,
+      "spatial_lag_z": -0.4367258307030376
+    },
+    {
+      "geoid": "2500500520",
+      "name": "Acushnet",
+      "local_I": 0.319818812212134,
+      "p_value": 0.45,
+      "cluster": "Not Significant",
+      "z": -0.2886756764173448,
+      "spatial_lag_z": -0.10483156183721859
+    },
+    {
+      "geoid": "2500502690",
+      "name": "Attleboro",
+      "local_I": 0.00948355550897001,
+      "p_value": 0.72,
+      "cluster": "Not Significant",
+      "z": 0.018054591005130405,
+      "spatial_lag_z": 0.04970290561242426
+    },
+    {
+      "geoid": "2500516425",
+      "name": "Dartmouth",
+      "local_I": 0.09031894224336404,
+      "p_value": 0.391,
+      "cluster": "Not Significant",
+      "z": -0.06587406389942352,
+      "spatial_lag_z": -0.12973663469223728
+    },
+    {
+      "geoid": "2500516950",
+      "name": "Dighton",
+      "local_I": 0.24571736276576941,
+      "p_value": 0.135,
+      "cluster": "Not Significant",
+      "z": -0.10564212244130111,
+      "spatial_lag_z": -0.22008830707210314
+    },
+    {
+      "geoid": "2500520100",
+      "name": "Easton",
+      "local_I": 0.24926277998788446,
+      "p_value": 0.155,
+      "cluster": "Not Significant",
+      "z": 0.15535246642512934,
+      "spatial_lag_z": 0.1518229843491139
+    },
+    {
+      "geoid": "2500522130",
+      "name": "Fairhaven",
+      "local_I": 0.6868439028575689,
+      "p_value": 0.286,
+      "cluster": "Not Significant",
+      "z": -0.3341380504941025,
+      "spatial_lag_z": -0.19450481429003
+    },
+    {
+      "geoid": "2500523000",
+      "name": "Fall River",
+      "local_I": 0.13691273642871415,
+      "p_value": 0.783,
+      "cluster": "Not Significant",
+      "z": -0.3015790812532533,
+      "spatial_lag_z": -0.042957685994050365
+    },
+    {
+      "geoid": "2500525240",
+      "name": "Freetown",
+      "local_I": -0.25655255163306273,
+      "p_value": 0.3,
+      "cluster": "Not Significant",
+      "z": 0.1914263644493106,
+      "spatial_lag_z": -0.12681564339185147
+    },
+    {
+      "geoid": "2500538225",
+      "name": "Mansfield",
+      "local_I": 0.24621246119541457,
+      "p_value": 0.17,
+      "cluster": "Not Significant",
+      "z": 0.14377251899417054,
+      "spatial_lag_z": 0.1620437891069895
+    },
+    {
+      "geoid": "2500545000",
+      "name": "New Bedford",
+      "local_I": 0.7697577754026587,
+      "p_value": 0.183,
+      "cluster": "Not Significant",
+      "z": -0.3172862104586107,
+      "spatial_lag_z": -0.22956259693695694
+    },
+    {
+      "geoid": "2500546598",
+      "name": "North Attleborough Town",
+      "local_I": -0.05095977634578952,
+      "p_value": 0.349,
+      "cluster": "Not Significant",
+      "z": -0.03423224544129777,
+      "spatial_lag_z": 0.1408608706053618
+    },
+    {
+      "geoid": "2500549970",
+      "name": "Norton",
+      "local_I": -0.049247451959829325,
+      "p_value": 0.879,
+      "cluster": "Not Significant",
+      "z": 0.20194724003112619,
+      "spatial_lag_z": -0.023075126226259887
+    },
+    {
+      "geoid": "2500556060",
+      "name": "Raynham",
+      "local_I": 0.13859441737656664,
+      "p_value": 0.381,
+      "cluster": "Not Significant",
+      "z": 0.11336477080945517,
+      "spatial_lag_z": 0.11568202041809794
+    },
+    {
+      "geoid": "2500556375",
+      "name": "Rehoboth",
+      "local_I": 0.04147938221613991,
+      "p_value": 0.918,
+      "cluster": "Not Significant",
+      "z": -0.2675332398435364,
+      "spatial_lag_z": -0.01467076541809487
+    },
+    {
+      "geoid": "2500560645",
+      "name": "Seekonk",
+      "local_I": -0.35410984638126064,
+      "p_value": 0.383,
+      "cluster": "Not Significant",
+      "z": 0.2045602543216587,
+      "spatial_lag_z": -0.16380041218379865
+    },
+    {
+      "geoid": "2500562430",
+      "name": "Somerset",
+      "local_I": 0.24896812000496146,
+      "p_value": 0.447,
+      "cluster": "Not Significant",
+      "z": -0.2058754330196928,
+      "spatial_lag_z": -0.11442935673955845
+    },
+    {
+      "geoid": "2500568750",
+      "name": "Swansea",
+      "local_I": 0.23936411271325658,
+      "p_value": 0.536,
+      "cluster": "Not Significant",
+      "z": -0.24192258771299002,
+      "spatial_lag_z": -0.0936226352457179
+    },
+    {
+      "geoid": "2500569170",
+      "name": "Taunton",
+      "local_I": -0.09309879137282039,
+      "p_value": 0.639,
+      "cluster": "Not Significant",
+      "z": -0.16502196771219335,
+      "spatial_lag_z": 0.05338269853578746
+    },
+    {
+      "geoid": "2500577570",
+      "name": "Westport",
+      "local_I": 0.1776768928210366,
+      "p_value": 0.433,
+      "cluster": "Not Significant",
+      "z": -0.09150761150639575,
+      "spatial_lag_z": -0.1837265725763384
+    },
+    {
+      "geoid": "2500713800",
+      "name": "Chilmark",
+      "local_I": 2.4445601522667157,
+      "p_value": 0.161,
+      "cluster": "Not Significant",
+      "z": 0.5659214864514697,
+      "spatial_lag_z": 0.4087359029290578
+    },
+    {
+      "geoid": "2500721150",
+      "name": "Edgartown",
+      "local_I": -0.3741531386654571,
+      "p_value": 0.145,
+      "cluster": "Not Significant",
+      "z": 0.13988254465299832,
+      "spatial_lag_z": -0.2530953178314368
+    },
+    {
+      "geoid": "2500750390",
+      "name": "Oak Bluffs",
+      "local_I": 0.33179446639930643,
+      "p_value": 0.636,
+      "cluster": "Not Significant",
+      "z": -0.35127874980552587,
+      "spatial_lag_z": -0.08937488634526206
+    },
+    {
+      "geoid": "2500769940",
+      "name": "Tisbury",
+      "local_I": -0.5677804561683629,
+      "p_value": 0.696,
+      "cluster": "Not Significant",
+      "z": -0.8167431066178423,
+      "spatial_lag_z": 0.06577989925884341
+    },
+    {
+      "geoid": "2500778235",
+      "name": "West Tisbury",
+      "local_I": -0.4991501933099233,
+      "p_value": 0.441,
+      "cluster": "Not Significant",
+      "z": 0.4087359029290578,
+      "spatial_lag_z": -0.11555445632972505
+    },
+    {
+      "geoid": "2500901185",
+      "name": "Amesbury",
+      "local_I": 0.004945484874440216,
+      "p_value": 0.965,
+      "cluster": "Not Significant",
+      "z": 0.07489848998165893,
+      "spatial_lag_z": 0.0062478998320991685
+    },
+    {
+      "geoid": "2500901465",
+      "name": "Andover",
+      "local_I": 0.974475773103226,
+      "p_value": 0.014,
+      "cluster": "High-High",
+      "z": 0.3432323773173147,
+      "spatial_lag_z": 0.2686464093771779
+    },
+    {
+      "geoid": "2500905595",
+      "name": "Beverly",
+      "local_I": 0.26376042197197325,
+      "p_value": 0.252,
+      "cluster": "Not Significant",
+      "z": 0.12586493357368678,
+      "spatial_lag_z": 0.19829105357406243
+    },
+    {
+      "geoid": "2500907420",
+      "name": "Boxford",
+      "local_I": -0.49553750943537345,
+      "p_value": 0.563,
+      "cluster": "Not Significant",
+      "z": -0.699282184025928,
+      "spatial_lag_z": 0.06705363289186028
+    },
+    {
+      "geoid": "2500916250",
+      "name": "Danvers",
+      "local_I": 0.04145813701851043,
+      "p_value": 0.923,
+      "cluster": "Not Significant",
+      "z": 0.2847635400766322,
+      "spatial_lag_z": 0.013776016096787205
+    },
+    {
+      "geoid": "2500921850",
+      "name": "Essex",
+      "local_I": 0.12641359378688347,
+      "p_value": 0.71,
+      "cluster": "Not Significant",
+      "z": 0.22930378470526414,
+      "spatial_lag_z": 0.0521651904611502
+    },
+    {
+      "geoid": "2500925625",
+      "name": "Georgetown",
+      "local_I": -0.346885098975249,
+      "p_value": 0.54,
+      "cluster": "Not Significant",
+      "z": 0.35317820975504954,
+      "spatial_lag_z": -0.09293728601257345
+    },
+    {
+      "geoid": "2500926150",
+      "name": "Gloucester",
+      "local_I": -0.15284350271468017,
+      "p_value": 0.375,
+      "cluster": "Not Significant",
+      "z": -0.10138075235633259,
+      "spatial_lag_z": 0.14265589221523833
+    },
+    {
+      "geoid": "2500927620",
+      "name": "Groveland",
+      "local_I": -0.08650856485172523,
+      "p_value": 0.765,
+      "cluster": "Not Significant",
+      "z": 0.15590056180744494,
+      "spatial_lag_z": -0.05250608887782837
+    },
+    {
+      "geoid": "2500927900",
+      "name": "Hamilton",
+      "local_I": 0.02337359748555779,
+      "p_value": 0.919,
+      "cluster": "Not Significant",
+      "z": 0.13876833840959435,
+      "spatial_lag_z": 0.01593798504541888
+    },
+    {
+      "geoid": "2500929405",
+      "name": "Haverhill",
+      "local_I": -0.01751610879847214,
+      "p_value": 0.844,
+      "cluster": "Not Significant",
+      "z": 0.06594587870954527,
+      "spatial_lag_z": -0.025133224868366
+    },
+    {
+      "geoid": "2500932310",
+      "name": "Ipswich",
+      "local_I": -0.030205008552078184,
+      "p_value": 0.339,
+      "cluster": "Not Significant",
+      "z": 0.023073422117072973,
+      "spatial_lag_z": -0.12386973086365402
+    },
+    {
+      "geoid": "2500934550",
+      "name": "Lawrence",
+      "local_I": 0.17783927523950313,
+      "p_value": 0.13,
+      "cluster": "Not Significant",
+      "z": 0.06234227120624691,
+      "spatial_lag_z": 0.2699251192939398
+    },
+    {
+      "geoid": "2500937490",
+      "name": "Lynn",
+      "local_I": 0.33155562070880223,
+      "p_value": 0.009,
+      "cluster": "High-High",
+      "z": 0.0978069807785289,
+      "spatial_lag_z": 0.3207633822688454
+    },
+    {
+      "geoid": "2500937560",
+      "name": "Lynnfield",
+      "local_I": 1.1510443298230224,
+      "p_value": 0.072,
+      "cluster": "Not Significant",
+      "z": 0.5386437170389717,
+      "spatial_lag_z": 0.20220351165991587
+    },
+    {
+      "geoid": "2500937995",
+      "name": "Manchester-by-the-Sea",
+      "local_I": 0.1537061358279497,
+      "p_value": 0.527,
+      "cluster": "Not Significant",
+      "z": 0.14819975367426608,
+      "spatial_lag_z": 0.09813907608305317
+    },
+    {
+      "geoid": "2500938400",
+      "name": "Marblehead",
+      "local_I": 0.35457165734313884,
+      "p_value": 0.222,
+      "cluster": "Not Significant",
+      "z": 0.1219045323575898,
+      "spatial_lag_z": 0.2752215312914137
+    },
+    {
+      "geoid": "2500940430",
+      "name": "Merrimac",
+      "local_I": -0.10709400108247523,
+      "p_value": 0.707,
+      "cluster": "Not Significant",
+      "z": -0.14409444760623735,
+      "spatial_lag_z": 0.07032603624707463
+    },
+    {
+      "geoid": "2500940675",
+      "name": "Methuen",
+      "local_I": 0.2367951749105183,
+      "p_value": 0.144,
+      "cluster": "Not Significant",
+      "z": 0.11336477080945517,
+      "spatial_lag_z": 0.197648251476666
+    },
+    {
+      "geoid": "2500941095",
+      "name": "Middleton",
+      "local_I": -0.11515634386138558,
+      "p_value": 0.352,
+      "cluster": "Not Significant",
+      "z": -0.10421964709475784,
+      "spatial_lag_z": 0.1045530031624714
+    },
+    {
+      "geoid": "2500943580",
+      "name": "Nahant",
+      "local_I": 0.13359570566150994,
+      "p_value": 0.832,
+      "cluster": "Not Significant",
+      "z": 0.12924712394550397,
+      "spatial_lag_z": 0.0978069807785289
+    },
+    {
+      "geoid": "2500945175",
+      "name": "Newbury",
+      "local_I": 0.18014321253561622,
+      "p_value": 0.447,
+      "cluster": "Not Significant",
+      "z": 0.14543502976778377,
+      "spatial_lag_z": 0.11720526510016405
+    },
+    {
+      "geoid": "2500945245",
+      "name": "Newburyport",
+      "local_I": 0.018883816991831816,
+      "p_value": 0.542,
+      "cluster": "Not Significant",
+      "z": 0.019311662195181434,
+      "spatial_lag_z": 0.09252697612222383
+    },
+    {
+      "geoid": "2500946365",
+      "name": "North Andover",
+      "local_I": 0.08031531492693604,
+      "p_value": 0.846,
+      "cluster": "Not Significant",
+      "z": 0.35317820975504954,
+      "spatial_lag_z": 0.021518039882961817
+    },
+    {
+      "geoid": "2500952490",
+      "name": "Peabody",
+      "local_I": 0.4596404849812987,
+      "p_value": 0.148,
+      "cluster": "Not Significant",
+      "z": 0.22214994734864568,
+      "spatial_lag_z": 0.1957808915541328
+    },
+    {
+      "geoid": "2500957880",
+      "name": "Rockport",
+      "local_I": -0.18219029612842327,
+      "p_value": 0.825,
+      "cluster": "Not Significant",
+      "z": 0.17004660836435015,
+      "spatial_lag_z": -0.10138075235633259
+    },
+    {
+      "geoid": "2500958405",
+      "name": "Rowley",
+      "local_I": -0.012292289274194864,
+      "p_value": 0.775,
+      "cluster": "Not Significant",
+      "z": 0.0261974484004055,
+      "spatial_lag_z": -0.04439888059650543
+    },
+    {
+      "geoid": "2500959105",
+      "name": "Salem",
+      "local_I": 0.3912311443490994,
+      "p_value": 0.101,
+      "cluster": "Not Significant",
+      "z": 0.16190986697128906,
+      "spatial_lag_z": 0.22864322979361856
+    },
+    {
+      "geoid": "2500959245",
+      "name": "Salisbury",
+      "local_I": 0.03964644345100445,
+      "p_value": 0.849,
+      "cluster": "Not Significant",
+      "z": 0.07964064468943288,
+      "spatial_lag_z": 0.047105076088420184
+    },
+    {
+      "geoid": "2500960015",
+      "name": "Saugus",
+      "local_I": 1.097209180415175,
+      "p_value": 0.021,
+      "cluster": "High-High",
+      "z": 0.36124276959178037,
+      "spatial_lag_z": 0.28740115672699773
+    },
+    {
+      "geoid": "2500968645",
+      "name": "Swampscott",
+      "local_I": 0.5223256229138911,
+      "p_value": 0.484,
+      "cluster": "Not Significant",
+      "z": 0.3885331956115383,
+      "spatial_lag_z": 0.12720712670246925
+    },
+    {
+      "geoid": "2500970150",
+      "name": "Topsfield",
+      "local_I": 0.2540846472209037,
+      "p_value": 0.593,
+      "cluster": "Not Significant",
+      "z": -0.33682502031492767,
+      "spatial_lag_z": -0.0713793061034773
+    },
+    {
+      "geoid": "2500977150",
+      "name": "West Newbury",
+      "local_I": 0.039208530298046135,
+      "p_value": 0.644,
+      "cluster": "Not Significant",
+      "z": 0.07013374005001971,
+      "spatial_lag_z": 0.05289952914256282
+    },
+    {
+      "geoid": "2501102095",
+      "name": "Ashfield",
+      "local_I": 1.193733280221806,
+      "p_value": 0.021,
+      "cluster": "Low-Low",
+      "z": -0.35036924542268544,
+      "spatial_lag_z": -0.3223885183158457
+    },
+    {
+      "geoid": "2501105560",
+      "name": "Bernardston",
+      "local_I": 0.2609545183455648,
+      "p_value": 0.498,
+      "cluster": "Not Significant",
+      "z": -0.19647833959351058,
+      "spatial_lag_z": -0.12567485242264156
+    },
+    {
+      "geoid": "2501109595",
+      "name": "Buckland",
+      "local_I": 0.899333656215298,
+      "p_value": 0.116,
+      "cluster": "Not Significant",
+      "z": -0.3404189145695167,
+      "spatial_lag_z": -0.24998008202399458
+    },
+    {
+      "geoid": "2501112505",
+      "name": "Charlemont",
+      "local_I": 1.6264874341970321,
+      "p_value": 0.011,
+      "cluster": "Low-Low",
+      "z": -0.42293993825752096,
+      "spatial_lag_z": -0.36389011409832844
+    },
+    {
+      "geoid": "2501114885",
+      "name": "Colrain",
+      "local_I": 0.7202337556684313,
+      "p_value": 0.255,
+      "cluster": "Not Significant",
+      "z": -0.34855271449628766,
+      "spatial_lag_z": -0.19552542783730154
+    },
+    {
+      "geoid": "2501115200",
+      "name": "Conway",
+      "local_I": -0.5078440009858315,
+      "p_value": 0.002,
+      "cluster": "High-Low",
+      "z": 0.1421072396751093,
+      "spatial_lag_z": -0.33815231522008876
+    },
+    {
+      "geoid": "2501116670",
+      "name": "Deerfield",
+      "local_I": 0.34087891548759897,
+      "p_value": 0.116,
+      "cluster": "Not Significant",
+      "z": -0.15749747773357825,
+      "spatial_lag_z": -0.20479756029312696
+    },
+    {
+      "geoid": "2501121780",
+      "name": "Erving",
+      "local_I": 0.9885815679398783,
+      "p_value": 0.006,
+      "cluster": "Low-Low",
+      "z": -0.29467655169048257,
+      "spatial_lag_z": -0.31744257402284
+    },
+    {
+      "geoid": "2501125730",
+      "name": "Gill",
+      "local_I": 0.7998125971985403,
+      "p_value": 0.04,
+      "cluster": "Low-Low",
+      "z": -0.26920828211123116,
+      "spatial_lag_z": -0.2811240919778619
+    },
+    {
+      "geoid": "2501127060",
+      "name": "Greenfield",
+      "local_I": 0.9570771290167205,
+      "p_value": 0.086,
+      "cluster": "Not Significant",
+      "z": -0.34402577150050995,
+      "spatial_lag_z": -0.2632414067618265
+    },
+    {
+      "geoid": "2501135180",
+      "name": "Leverett",
+      "local_I": 0.10003526960675645,
+      "p_value": 0.594,
+      "cluster": "Not Significant",
+      "z": -0.11709536145480293,
+      "spatial_lag_z": -0.08083728106343191
+    },
+    {
+      "geoid": "2501135285",
+      "name": "Leyden",
+      "local_I": -0.5906369816652849,
+      "p_value": 0.244,
+      "cluster": "Not Significant",
+      "z": 0.20508203883649756,
+      "spatial_lag_z": -0.2725155270448991
+    },
+    {
+      "geoid": "2501142285",
+      "name": "Montague",
+      "local_I": 0.5231745530806245,
+      "p_value": 0.098,
+      "cluster": "Not Significant",
+      "z": -0.2575414831116154,
+      "spatial_lag_z": -0.19221959680501563
+    },
+    {
+      "geoid": "2501145490",
+      "name": "New Salem",
+      "local_I": 0.6808237855567661,
+      "p_value": 0.032,
+      "cluster": "Low-Low",
+      "z": -0.26837041025659936,
+      "spatial_lag_z": -0.24004813284702942
+    },
+    {
+      "geoid": "2501147835",
+      "name": "Northfield",
+      "local_I": 0.7385886406013548,
+      "p_value": 0.145,
+      "cluster": "Not Significant",
+      "z": -0.3128983139931911,
+      "spatial_lag_z": -0.22335601022010554
+    },
+    {
+      "geoid": "2501151265",
+      "name": "Orange",
+      "local_I": 1.4539870342769414,
+      "p_value": 0.117,
+      "cluster": "Not Significant",
+      "z": -0.7005716748557997,
+      "spatial_lag_z": -0.19638404536310936
+    },
+    {
+      "geoid": "2501158335",
+      "name": "Rowe",
+      "local_I": 0.9264630074782119,
+      "p_value": 0.019,
+      "cluster": "Low-Low",
+      "z": -0.17336482990635105,
+      "spatial_lag_z": -0.5056678328430633
+    },
+    {
+      "geoid": "2501161135",
+      "name": "Shelburne",
+      "local_I": 0.9555527662841945,
+      "p_value": 0.055,
+      "cluster": "Not Significant",
+      "z": -0.3687183840908812,
+      "spatial_lag_z": -0.24522126281371737
+    },
+    {
+      "geoid": "2501161905",
+      "name": "Shutesbury",
+      "local_I": -0.16610621699238157,
+      "p_value": 0.243,
+      "cluster": "Not Significant",
+      "z": 0.0972260920023924,
+      "spatial_lag_z": -0.1616595256379105
+    },
+    {
+      "geoid": "2501168400",
+      "name": "Sunderland",
+      "local_I": -0.16017368090722825,
+      "p_value": 0.119,
+      "cluster": "Not Significant",
+      "z": 0.0683410894355001,
+      "spatial_lag_z": -0.22177240221619457
+    },
+    {
+      "geoid": "2501173265",
+      "name": "Warwick",
+      "local_I": 0.44051505216915376,
+      "p_value": 0.034,
+      "cluster": "Low-Low",
+      "z": -0.13306086748519785,
+      "spatial_lag_z": -0.31326266946349857
+    },
+    {
+      "geoid": "2501174525",
+      "name": "Wendell",
+      "local_I": 0.6280258607037049,
+      "p_value": 0.041,
+      "cluster": "Low-Low",
+      "z": -0.23137482258000475,
+      "spatial_lag_z": -0.25683823156115126
+    },
+    {
+      "geoid": "2501179110",
+      "name": "Whately",
+      "local_I": 0.29643066179732197,
+      "p_value": 0.653,
+      "cluster": "Not Significant",
+      "z": -0.4689480521663647,
+      "spatial_lag_z": -0.059813143789904835
+    },
+    {
+      "geoid": "2501300840",
+      "name": "Agawam Town",
+      "local_I": 0.4795812961489879,
+      "p_value": 0.14,
+      "cluster": "Not Significant",
+      "z": -0.21774735718100313,
+      "spatial_lag_z": -0.20840473729276393
+    },
+    {
+      "geoid": "2501306085",
+      "name": "Blandford",
+      "local_I": 0.7016203851172603,
+      "p_value": 0.203,
+      "cluster": "Not Significant",
+      "z": -0.39975049333861,
+      "spatial_lag_z": -0.16607774241406684
+    },
+    {
+      "geoid": "2501308470",
+      "name": "Brimfield",
+      "local_I": 2.098916245885457,
+      "p_value": 0.004,
+      "cluster": "Low-Low",
+      "z": -0.566717753604066,
+      "spatial_lag_z": -0.3504503784742761
+    },
+    {
+      "geoid": "2501313485",
+      "name": "Chester",
+      "local_I": 0.4699433831738123,
+      "p_value": 0.326,
+      "cluster": "Not Significant",
+      "z": -0.34673947737210664,
+      "spatial_lag_z": -0.12824501454510814
+    },
+    {
+      "geoid": "2501313660",
+      "name": "Chicopee",
+      "local_I": 1.023201377796533,
+      "p_value": 0.038,
+      "cluster": "Low-Low",
+      "z": -0.2998489770154702,
+      "spatial_lag_z": -0.322891629776316
+    },
+    {
+      "geoid": "2501319645",
+      "name": "East Longmeadow",
+      "local_I": 0.305469509120873,
+      "p_value": 0.331,
+      "cluster": "Not Significant",
+      "z": -0.15525112710720368,
+      "spatial_lag_z": -0.1861792804638919
+    },
+    {
+      "geoid": "2501326675",
+      "name": "Granville",
+      "local_I": 0.664118122236112,
+      "p_value": 0.027,
+      "cluster": "Low-Low",
+      "z": -0.1894880198665998,
+      "spatial_lag_z": -0.33163611288695805
+    },
+    {
+      "geoid": "2501328075",
+      "name": "Hampden",
+      "local_I": 1.159822483029322,
+      "p_value": 0.051,
+      "cluster": "Not Significant",
+      "z": -0.3216934454460185,
+      "spatial_lag_z": -0.3411517106982451
+    },
+    {
+      "geoid": "2501330665",
+      "name": "Holland",
+      "local_I": -0.4746842113954522,
+      "p_value": 0.024,
+      "cluster": "High-Low",
+      "z": 0.11393636270841245,
+      "spatial_lag_z": -0.3942218376958012
+    },
+    {
+      "geoid": "2501330840",
+      "name": "Holyoke",
+      "local_I": 1.0534223447425177,
+      "p_value": 0.067,
+      "cluster": "Not Significant",
+      "z": -0.4248968860444817,
+      "spatial_lag_z": -0.234594172782476
+    },
+    {
+      "geoid": "2501336300",
+      "name": "Longmeadow",
+      "local_I": -0.17907828678411739,
+      "p_value": 0.19,
+      "cluster": "Not Significant",
+      "z": 0.07430413632374666,
+      "spatial_lag_z": -0.22804900551920354
+    },
+    {
+      "geoid": "2501337175",
+      "name": "Ludlow",
+      "local_I": 0.7532130762130017,
+      "p_value": 0.037,
+      "cluster": "Low-Low",
+      "z": -0.24437256852197464,
+      "spatial_lag_z": -0.2916511140859491
+    },
+    {
+      "geoid": "2501342145",
+      "name": "Monson",
+      "local_I": 2.335731180436741,
+      "p_value": 0.005,
+      "cluster": "Low-Low",
+      "z": -0.5837927273566441,
+      "spatial_lag_z": -0.37858414354009257
+    },
+    {
+      "geoid": "2501352144",
+      "name": "Palmer Town",
+      "local_I": 1.5977831682755266,
+      "p_value": 0.001,
+      "cluster": "Low-Low",
+      "z": -0.3733587636473841,
+      "spatial_lag_z": -0.4049391196673583
+    },
+    {
+      "geoid": "2501358650",
+      "name": "Russell",
+      "local_I": 1.2368771881669793,
+      "p_value": 0.07,
+      "cluster": "Not Significant",
+      "z": -0.43276319996046375,
+      "spatial_lag_z": -0.27044222401968354
+    },
+    {
+      "geoid": "2501365825",
+      "name": "Southwick",
+      "local_I": 0.4157503910148205,
+      "p_value": 0.154,
+      "cluster": "Not Significant",
+      "z": -0.15899785310881231,
+      "spatial_lag_z": -0.24742276072918298
+    },
+    {
+      "geoid": "2501367000",
+      "name": "Springfield",
+      "local_I": 0.6757312520912881,
+      "p_value": 0.075,
+      "cluster": "Not Significant",
+      "z": -0.31114853226940387,
+      "spatial_lag_z": -0.20549652905745663
+    },
+    {
+      "geoid": "2501372390",
+      "name": "Wales",
+      "local_I": 1.2661470695235888,
+      "p_value": 0.048,
+      "cluster": "Low-Low",
+      "z": -0.34673947737210664,
+      "spatial_lag_z": -0.3455247060840992
+    },
+    {
+      "geoid": "2501376030",
+      "name": "Westfield",
+      "local_I": 1.0238773241242,
+      "p_value": 0.022,
+      "cluster": "Low-Low",
+      "z": -0.3350329051399461,
+      "spatial_lag_z": -0.2891736414051274
+    },
+    {
+      "geoid": "2501377890",
+      "name": "West Springfield Town",
+      "local_I": 1.0448031609133261,
+      "p_value": 0.015,
+      "cluster": "Low-Low",
+      "z": -0.31114853226940387,
+      "spatial_lag_z": -0.31773493153006105
+    },
+    {
+      "geoid": "2501379740",
+      "name": "Wilbraham",
+      "local_I": 1.1027182636558606,
+      "p_value": 0.007,
+      "cluster": "Low-Low",
+      "z": -0.2844112776308876,
+      "spatial_lag_z": -0.36687320744828505
+    },
+    {
+      "geoid": "2501501370",
+      "name": "Amherst Town",
+      "local_I": -0.08927654068449181,
+      "p_value": 0.346,
+      "cluster": "Not Significant",
+      "z": 0.06774282438624635,
+      "spatial_lag_z": -0.12470167771040705
+    },
+    {
+      "geoid": "2501504825",
+      "name": "Belchertown",
+      "local_I": 0.494341992094961,
+      "p_value": 0.04,
+      "cluster": "Low-Low",
+      "z": -0.1894880198665998,
+      "spatial_lag_z": -0.24685617092207962
+    },
+    {
+      "geoid": "2501513590",
+      "name": "Chesterfield",
+      "local_I": 1.5052781204814814,
+      "p_value": 0.007,
+      "cluster": "Low-Low",
+      "z": -0.37057195274020494,
+      "spatial_lag_z": -0.38436377081573864
+    },
+    {
+      "geoid": "2501516040",
+      "name": "Cummington",
+      "local_I": 3.420273442776053,
+      "p_value": 0.002,
+      "cluster": "Low-Low",
+      "z": -0.6380513178744662,
+      "spatial_lag_z": -0.5072282815745028
+    },
+    {
+      "geoid": "2501519365",
+      "name": "Easthampton",
+      "local_I": 0.4101273982753583,
+      "p_value": 0.28,
+      "cluster": "Not Significant",
+      "z": -0.1894880198665998,
+      "spatial_lag_z": -0.20480250666029082
+    },
+    {
+      "geoid": "2501526290",
+      "name": "Goshen",
+      "local_I": 1.625176593781284,
+      "p_value": 0.048,
+      "cluster": "Low-Low",
+      "z": -0.5860915789437549,
+      "spatial_lag_z": -0.26238156599521756
+    },
+    {
+      "geoid": "2501527690",
+      "name": "Hadley",
+      "local_I": 0.1996556165679998,
+      "p_value": 0.099,
+      "cluster": "Not Significant",
+      "z": -0.10777963661461154,
+      "spatial_lag_z": -0.175284316406789
+    },
+    {
+      "geoid": "2501529265",
+      "name": "Hatfield",
+      "local_I": 0.4161191340208096,
+      "p_value": 0.226,
+      "cluster": "Not Significant",
+      "z": -0.20902752388800838,
+      "spatial_lag_z": -0.18837030992914894
+    },
+    {
+      "geoid": "2501531785",
+      "name": "Huntington",
+      "local_I": 0.7304328694881674,
+      "p_value": 0.001,
+      "cluster": "Low-Low",
+      "z": -0.15749747773357825,
+      "spatial_lag_z": -0.43883872786648415
+    },
+    {
+      "geoid": "2501540990",
+      "name": "Middlefield",
+      "local_I": -1.7384461667966606,
+      "p_value": 0.09,
+      "cluster": "Not Significant",
+      "z": 0.5194014708165771,
+      "spatial_lag_z": -0.316706016614012
+    },
+    {
+      "geoid": "2501546330",
+      "name": "Northampton",
+      "local_I": 0.1350147642972875,
+      "p_value": 0.255,
+      "cluster": "Not Significant",
+      "z": -0.08173099732177924,
+      "spatial_lag_z": -0.1563121391411217
+    },
+    {
+      "geoid": "2501552560",
+      "name": "Pelham",
+      "local_I": 0.20057663872773598,
+      "p_value": 0.631,
+      "cluster": "Not Significant",
+      "z": -0.25919985828439174,
+      "spatial_lag_z": -0.0732223784336401
+    },
+    {
+      "geoid": "2501554030",
+      "name": "Plainfield",
+      "local_I": 0.9896811338821464,
+      "p_value": 0.024,
+      "cluster": "Low-Low",
+      "z": -0.1894880198665998,
+      "spatial_lag_z": -0.49421028164857583
+    },
+    {
+      "geoid": "2501564145",
+      "name": "South Hadley",
+      "local_I": 0.26904304095853776,
+      "p_value": 0.397,
+      "cluster": "Not Significant",
+      "z": -0.1642669657888245,
+      "spatial_lag_z": -0.1549778994242823
+    },
+    {
+      "geoid": "2501572880",
+      "name": "Ware",
+      "local_I": 1.1563506579331073,
+      "p_value": 0.015,
+      "cluster": "Low-Low",
+      "z": -0.4035782492083744,
+      "spatial_lag_z": -0.27111905506836853
+    },
+    {
+      "geoid": "2501576380",
+      "name": "Westhampton",
+      "local_I": 0.33564496567090213,
+      "p_value": 0.272,
+      "cluster": "Not Significant",
+      "z": -0.1802429617225485,
+      "spatial_lag_z": -0.17620574535235067
+    },
+    {
+      "geoid": "2501579915",
+      "name": "Williamsburg",
+      "local_I": 0.25170116749056276,
+      "p_value": 0.034,
+      "cluster": "Low-Low",
+      "z": -0.09502255361384027,
+      "spatial_lag_z": -0.250643689586793
+    },
+    {
+      "geoid": "2501582175",
+      "name": "Worthington",
+      "local_I": 1.8960603929133422,
+      "p_value": 0.154,
+      "cluster": "Not Significant",
+      "z": -0.9029642820649713,
+      "spatial_lag_z": -0.1986917509807558
+    },
+    {
+      "geoid": "2501700380",
+      "name": "Acton",
+      "local_I": 0.4555910728774162,
+      "p_value": 0.101,
+      "cluster": "Not Significant",
+      "z": 0.24044314039597126,
+      "spatial_lag_z": 0.17929205969013173
+    },
+    {
+      "geoid": "2501701605",
+      "name": "Arlington",
+      "local_I": 1.5231195035473204,
+      "p_value": 0.001,
+      "cluster": "High-High",
+      "z": 0.2876495449657668,
+      "spatial_lag_z": 0.5010355370631713
+    },
+    {
+      "geoid": "2501701955",
+      "name": "Ashby",
+      "local_I": -0.05154739020301727,
+      "p_value": 0.908,
+      "cluster": "Not Significant",
+      "z": -0.2633578684330553,
+      "spatial_lag_z": 0.0185207524136215
+    },
+    {
+      "geoid": "2501702130",
+      "name": "Ashland",
+      "local_I": 1.7316305981274869,
+      "p_value": 0.009,
+      "cluster": "High-High",
+      "z": 0.4512245928469554,
+      "spatial_lag_z": 0.363128831225737
+    },
+    {
+      "geoid": "2501703005",
+      "name": "Ayer",
+      "local_I": 0.008704349794986133,
+      "p_value": 0.964,
+      "cluster": "Not Significant",
+      "z": -0.09854989413180881,
+      "spatial_lag_z": -0.008357539071650155
+    },
+    {
+      "geoid": "2501704615",
+      "name": "Bedford",
+      "local_I": 2.3781896515437406,
+      "p_value": 0.001,
+      "cluster": "High-High",
+      "z": 0.5182579601144983,
+      "spatial_lag_z": 0.43420892502866304
+    },
+    {
+      "geoid": "2501705070",
+      "name": "Belmont",
+      "local_I": 2.36800933324742,
+      "p_value": 0.002,
+      "cluster": "High-High",
+      "z": 0.48135340317904696,
+      "spatial_lag_z": 0.4654977707003943
+    },
+    {
+      "geoid": "2501705805",
+      "name": "Billerica",
+      "local_I": 1.166011517561011,
+      "p_value": 0.01,
+      "cluster": "High-High",
+      "z": 0.37937282621287416,
+      "spatial_lag_z": 0.29082709326400025
+    },
+    {
+      "geoid": "2501707350",
+      "name": "Boxborough",
+      "local_I": 0.2303984546533122,
+      "p_value": 0.441,
+      "cluster": "Not Significant",
+      "z": 0.18930884115940305,
+      "spatial_lag_z": 0.11516139237821732
+    },
+    {
+      "geoid": "2501709840",
+      "name": "Burlington",
+      "local_I": 2.686197483359912,
+      "p_value": 0.003,
+      "cluster": "High-High",
+      "z": 0.5542168905019418,
+      "spatial_lag_z": 0.4586236251457246
+    },
+    {
+      "geoid": "2501711000",
+      "name": "Cambridge",
+      "local_I": 2.4931261270991287,
+      "p_value": 0.002,
+      "cluster": "High-High",
+      "z": 0.5792863232728012,
+      "spatial_lag_z": 0.40723886391166514
+    },
+    {
+      "geoid": "2501711525",
+      "name": "Carlisle",
+      "local_I": -0.7274987844147947,
+      "p_value": 0.003,
+      "cluster": "Low-High",
+      "z": -0.17336482990635105,
+      "spatial_lag_z": 0.39707223142381487
+    },
+    {
+      "geoid": "2501713135",
+      "name": "Chelmsford",
+      "local_I": 0.5470180201282487,
+      "p_value": 0.148,
+      "cluster": "Not Significant",
+      "z": 0.27799696036775856,
+      "spatial_lag_z": 0.18619149037556523
+    },
+    {
+      "geoid": "2501715060",
+      "name": "Concord",
+      "local_I": 1.02410919681165,
+      "p_value": 0.107,
+      "cluster": "Not Significant",
+      "z": 0.521684576831146,
+      "spatial_lag_z": 0.18575328855807932
+    },
+    {
+      "geoid": "2501717475",
+      "name": "Dracut",
+      "local_I": 0.39006741498798836,
+      "p_value": 0.102,
+      "cluster": "Not Significant",
+      "z": 0.1635425203951737,
+      "spatial_lag_z": 0.22568735567682482
+    },
+    {
+      "geoid": "2501717825",
+      "name": "Dunstable",
+      "local_I": 0.008876435096247528,
+      "p_value": 0.979,
+      "cluster": "Not Significant",
+      "z": -0.1642669657888245,
+      "spatial_lag_z": -0.00511312710669376
+    },
+    {
+      "geoid": "2501721990",
+      "name": "Everett",
+      "local_I": 1.1073558015709213,
+      "p_value": 0.006,
+      "cluster": "High-High",
+      "z": 0.2847635400766322,
+      "spatial_lag_z": 0.36796036784047015
+    },
+    {
+      "geoid": "2501724960",
+      "name": "Framingham",
+      "local_I": 0.6701237510692989,
+      "p_value": 0.031,
+      "cluster": "High-High",
+      "z": 0.2638331094191999,
+      "spatial_lag_z": 0.240338838081378
+    },
+    {
+      "geoid": "2501727480",
+      "name": "Groton",
+      "local_I": -0.03412730483374262,
+      "p_value": 0.686,
+      "cluster": "Not Significant",
+      "z": -0.06861379164054338,
+      "spatial_lag_z": 0.047063997753245546
+    },
+    {
+      "geoid": "2501730700",
+      "name": "Holliston",
+      "local_I": 0.45277195048853797,
+      "p_value": 0.029,
+      "cluster": "High-High",
+      "z": 0.15370637551846134,
+      "spatial_lag_z": 0.278731386244616
+    },
+    {
+      "geoid": "2501731085",
+      "name": "Hopkinton",
+      "local_I": 0.9948599019376901,
+      "p_value": 0.173,
+      "cluster": "Not Significant",
+      "z": 0.5254782080879856,
+      "spatial_lag_z": 0.1791453166154729
+    },
+    {
+      "geoid": "2501731540",
+      "name": "Hudson",
+      "local_I": -0.15236936735859963,
+      "p_value": 0.33,
+      "cluster": "Not Significant",
+      "z": -0.10493063183853657,
+      "spatial_lag_z": 0.13740217856747705
+    },
+    {
+      "geoid": "2501735215",
+      "name": "Lexington",
+      "local_I": 2.9718226301626784,
+      "p_value": 0.001,
+      "cluster": "High-High",
+      "z": 0.6159230378071987,
+      "spatial_lag_z": 0.456556656605842
+    },
+    {
+      "geoid": "2501735425",
+      "name": "Lincoln",
+      "local_I": 2.332122107109046,
+      "p_value": 0.003,
+      "cluster": "High-High",
+      "z": 0.7074210487251689,
+      "spatial_lag_z": 0.3119403466167503
+    },
+    {
+      "geoid": "2501735950",
+      "name": "Littleton",
+      "local_I": 0.24294434682268115,
+      "p_value": 0.486,
+      "cluster": "Not Significant",
+      "z": 0.25543592498211254,
+      "spatial_lag_z": 0.08999597011947354
+    },
+    {
+      "geoid": "2501737000",
+      "name": "Lowell",
+      "local_I": 0.12231149447427733,
+      "p_value": 0.036,
+      "cluster": "High-High",
+      "z": 0.039828390554690785,
+      "spatial_lag_z": 0.29058470933569397
+    },
+    {
+      "geoid": "2501737875",
+      "name": "Malden",
+      "local_I": 1.1545226895046394,
+      "p_value": 0.018,
+      "cluster": "High-High",
+      "z": 0.34459446606365773,
+      "spatial_lag_z": 0.31702420051545915
+    },
+    {
+      "geoid": "2501738715",
+      "name": "Marlborough",
+      "local_I": 0.3803994449594293,
+      "p_value": 0.103,
+      "cluster": "Not Significant",
+      "z": 0.1807936220649422,
+      "spatial_lag_z": 0.1990925509897264
+    },
+    {
+      "geoid": "2501739625",
+      "name": "Maynard",
+      "local_I": 0.30660205852986505,
+      "p_value": 0.186,
+      "cluster": "Not Significant",
+      "z": 0.1421072396751093,
+      "spatial_lag_z": 0.2041536293465276
+    },
+    {
+      "geoid": "2501739835",
+      "name": "Medford",
+      "local_I": 1.7016294291542757,
+      "p_value": 0.009,
+      "cluster": "High-High",
+      "z": 0.4742048421572749,
+      "spatial_lag_z": 0.33954492678938514
+    },
+    {
+      "geoid": "2501740115",
+      "name": "Melrose",
+      "local_I": 0.7276642865105001,
+      "p_value": 0.031,
+      "cluster": "High-High",
+      "z": 0.23235411752288737,
+      "spatial_lag_z": 0.2963322576561854
+    },
+    {
+      "geoid": "2501743895",
+      "name": "Natick",
+      "local_I": 1.1764547336209468,
+      "p_value": 0.004,
+      "cluster": "High-High",
+      "z": 0.31231872765255186,
+      "spatial_lag_z": 0.35643097376897304
+    },
+    {
+      "geoid": "2501745560",
+      "name": "Newton",
+      "local_I": 1.950238604082866,
+      "p_value": 0.001,
+      "cluster": "High-High",
+      "z": 0.4172105299200295,
+      "spatial_lag_z": 0.4423140452332418
+    },
+    {
+      "geoid": "2501748955",
+      "name": "North Reading",
+      "local_I": 1.1713729329521383,
+      "p_value": 0.016,
+      "cluster": "High-High",
+      "z": 0.36924281225885647,
+      "spatial_lag_z": 0.300179739796733
+    },
+    {
+      "geoid": "2501752805",
+      "name": "Pepperell",
+      "local_I": 0.19383359443714782,
+      "p_value": 0.598,
+      "cluster": "Not Significant",
+      "z": -0.18716873007550916,
+      "spatial_lag_z": -0.09799276182154593
+    },
+    {
+      "geoid": "2501756130",
+      "name": "Reading",
+      "local_I": 0.9322680948160882,
+      "p_value": 0.005,
+      "cluster": "High-High",
+      "z": 0.24295759985504883,
+      "spatial_lag_z": 0.36308522390678943
+    },
+    {
+      "geoid": "2501761380",
+      "name": "Sherborn",
+      "local_I": 1.3121725072258306,
+      "p_value": 0.01,
+      "cluster": "High-High",
+      "z": 0.4036164378228664,
+      "spatial_lag_z": 0.30762408241514183
+    },
+    {
+      "geoid": "2501761590",
+      "name": "Shirley",
+      "local_I": -0.02261681291656383,
+      "p_value": 0.759,
+      "cluster": "Not Significant",
+      "z": -0.052961889941347984,
+      "spatial_lag_z": 0.04040789001878379
+    },
+    {
+      "geoid": "2501762535",
+      "name": "Somerville",
+      "local_I": 1.961850798634788,
+      "p_value": 0.005,
+      "cluster": "High-High",
+      "z": 0.47738829092616886,
+      "spatial_lag_z": 0.3888592688284218
+    },
+    {
+      "geoid": "2501767665",
+      "name": "Stoneham",
+      "local_I": 0.8998381041088636,
+      "p_value": 0.006,
+      "cluster": "High-High",
+      "z": 0.26481639366754806,
+      "spatial_lag_z": 0.32152722702885644
+    },
+    {
+      "geoid": "2501768050",
+      "name": "Stow",
+      "local_I": 0.04699413390986987,
+      "p_value": 0.771,
+      "cluster": "Not Significant",
+      "z": 0.13205690382160729,
+      "spatial_lag_z": 0.03367292024491089
+    },
+    {
+      "geoid": "2501768260",
+      "name": "Sudbury",
+      "local_I": -0.18457638404217494,
+      "p_value": 0.025,
+      "cluster": "Low-High",
+      "z": -0.07757010366261419,
+      "spatial_lag_z": 0.22515417485104233
+    },
+    {
+      "geoid": "2501769415",
+      "name": "Tewksbury",
+      "local_I": 1.1200077771224848,
+      "p_value": 0.05,
+      "cluster": "Not Significant",
+      "z": 0.3915680993066921,
+      "spatial_lag_z": 0.27065245927776493
+    },
+    {
+      "geoid": "2501770360",
+      "name": "Townsend",
+      "local_I": 0.04361258914823726,
+      "p_value": 0.624,
+      "cluster": "Not Significant",
+      "z": -0.06109752803526991,
+      "spatial_lag_z": -0.06754395286123513
+    },
+    {
+      "geoid": "2501771025",
+      "name": "Tyngsborough",
+      "local_I": 0.29356180461567977,
+      "p_value": 0.368,
+      "cluster": "Not Significant",
+      "z": 0.24044314039597126,
+      "spatial_lag_z": 0.11552750641814935
+    },
+    {
+      "geoid": "2501772215",
+      "name": "Wakefield",
+      "local_I": 0.7842540421222282,
+      "p_value": 0.021,
+      "cluster": "High-High",
+      "z": 0.2262441188813087,
+      "spatial_lag_z": 0.3280029195352473
+    },
+    {
+      "geoid": "2501772600",
+      "name": "Waltham",
+      "local_I": 1.9605653621988668,
+      "p_value": 0.001,
+      "cluster": "High-High",
+      "z": 0.37321896063849547,
+      "spatial_lag_z": 0.49706807274548465
+    },
+    {
+      "geoid": "2501773405",
+      "name": "Watertown",
+      "local_I": 2.1616399740440624,
+      "p_value": 0.001,
+      "cluster": "High-High",
+      "z": 0.471410986817709,
+      "spatial_lag_z": 0.43389226213600146
+    },
+    {
+      "geoid": "2501773790",
+      "name": "Wayland",
+      "local_I": -0.2025566415160417,
+      "p_value": 0.012,
+      "cluster": "Low-High",
+      "z": -0.0570214354352272,
+      "spatial_lag_z": 0.33612946483153455
+    },
+    {
+      "geoid": "2501776135",
+      "name": "Westford",
+      "local_I": 0.6049297055858976,
+      "p_value": 0.315,
+      "cluster": "Not Significant",
+      "z": 0.44467792462064093,
+      "spatial_lag_z": 0.1287234240991532
+    },
+    {
+      "geoid": "2501777255",
+      "name": "Weston",
+      "local_I": 1.2054337088598417,
+      "p_value": 0.002,
+      "cluster": "High-High",
+      "z": 0.289089430023755,
+      "spatial_lag_z": 0.3945566444376146
+    },
+    {
+      "geoid": "2501780230",
+      "name": "Wilmington",
+      "local_I": 1.6984461100294779,
+      "p_value": 0.003,
+      "cluster": "High-High",
+      "z": 0.4272861819087712,
+      "spatial_lag_z": 0.376124103591144
+    },
+    {
+      "geoid": "2501780510",
+      "name": "Winchester",
+      "local_I": 1.5940591468941692,
+      "p_value": 0.004,
+      "cluster": "High-High",
+      "z": 0.37805732503653733,
+      "spatial_lag_z": 0.3989743876566138
+    },
+    {
+      "geoid": "2501781035",
+      "name": "Woburn",
+      "local_I": 1.5408413343741607,
+      "p_value": 0.001,
+      "cluster": "High-High",
+      "z": 0.35227811968528044,
+      "spatial_lag_z": 0.41387623812950763
+    },
+    {
+      "geoid": "2501943790",
+      "name": "Nantucket",
+      "local_I": 0.5154415329582445,
+      "p_value": 0.739,
+      "cluster": "Not Significant",
+      "z": 0.3486696358419028,
+      "spatial_lag_z": 0.13988254465299832
+    },
+    {
+      "geoid": "2502102935",
+      "name": "Avon",
+      "local_I": -0.0017162167534793176,
+      "p_value": 0.683,
+      "cluster": "Not Significant",
+      "z": -0.002276477778453412,
+      "spatial_lag_z": 0.071335706063213
+    },
+    {
+      "geoid": "2502104930",
+      "name": "Bellingham",
+      "local_I": 0.03795722404606437,
+      "p_value": 0.87,
+      "cluster": "Not Significant",
+      "z": 0.16190986697128906,
+      "spatial_lag_z": 0.02218295354356581
+    },
+    {
+      "geoid": "2502107740",
+      "name": "Braintree Town",
+      "local_I": 0.31810941855593433,
+      "p_value": 0.432,
+      "cluster": "Not Significant",
+      "z": 0.2593963261982095,
+      "spatial_lag_z": 0.11604086279460013
+    },
+    {
+      "geoid": "2502109175",
+      "name": "Brookline",
+      "local_I": 2.31806370420537,
+      "p_value": 0.068,
+      "cluster": "Not Significant",
+      "z": 0.5963625119527052,
+      "spatial_lag_z": 0.3678013117948318
+    },
+    {
+      "geoid": "2502111315",
+      "name": "Canton",
+      "local_I": 1.3930489704682627,
+      "p_value": 0.004,
+      "cluster": "High-High",
+      "z": 0.3937302623111876,
+      "spatial_lag_z": 0.33478487553000413
+    },
+    {
+      "geoid": "2502114640",
+      "name": "Cohasset",
+      "local_I": 1.5472244939482682,
+      "p_value": 0.15,
+      "cluster": "Not Significant",
+      "z": 0.5677380173778674,
+      "spatial_lag_z": 0.2578716490784556
+    },
+    {
+      "geoid": "2502116495",
+      "name": "Dedham",
+      "local_I": 1.1603672926700714,
+      "p_value": 0.006,
+      "cluster": "High-High",
+      "z": 0.26825029451546367,
+      "spatial_lag_z": 0.4093110918547207
+    },
+    {
+      "geoid": "2502117405",
+      "name": "Dover",
+      "local_I": 2.702959925198829,
+      "p_value": 0.002,
+      "cluster": "High-High",
+      "z": 0.6248762656585747,
+      "spatial_lag_z": 0.40930195562535665
+    },
+    {
+      "geoid": "2502124820",
+      "name": "Foxborough",
+      "local_I": 0.26574942711314187,
+      "p_value": 0.201,
+      "cluster": "Not Significant",
+      "z": 0.16571525346067606,
+      "spatial_lag_z": 0.15174280011876132
+    },
+    {
+      "geoid": "2502125172",
+      "name": "Franklin Town",
+      "local_I": 0.07786138988260316,
+      "p_value": 0.795,
+      "cluster": "Not Significant",
+      "z": 0.19564800660313875,
+      "spatial_lag_z": 0.03765693484009258
+    },
+    {
+      "geoid": "2502130455",
+      "name": "Holbrook",
+      "local_I": -0.5772011512887375,
+      "p_value": 0.226,
+      "cluster": "Not Significant",
+      "z": -0.3558387212272205,
+      "spatial_lag_z": 0.15348722212810123
+    },
+    {
+      "geoid": "2502139765",
+      "name": "Medfield",
+      "local_I": 0.9588449534707385,
+      "p_value": 0.009,
+      "cluster": "High-High",
+      "z": 0.26481639366754806,
+      "spatial_lag_z": 0.3426113626799266
+    },
+    {
+      "geoid": "2502139975",
+      "name": "Medway",
+      "local_I": 0.015885881261803236,
+      "p_value": 0.173,
+      "cluster": "Not Significant",
+      "z": 0.00857584705058656,
+      "spatial_lag_z": 0.1752800658093137
+    },
+    {
+      "geoid": "2502141515",
+      "name": "Millis",
+      "local_I": 0.18987157112721498,
+      "p_value": 0.116,
+      "cluster": "Not Significant",
+      "z": 0.08259311214270149,
+      "spatial_lag_z": 0.21752759363263063
+    },
+    {
+      "geoid": "2502141690",
+      "name": "Milton",
+      "local_I": -0.1871768135004051,
+      "p_value": 0.082,
+      "cluster": "Not Significant",
+      "z": -0.05769963145986523,
+      "spatial_lag_z": 0.3069567957051307
+    },
+    {
+      "geoid": "2502144105",
+      "name": "Needham",
+      "local_I": 2.055262182278187,
+      "p_value": 0.003,
+      "cluster": "High-High",
+      "z": 0.4335322984057246,
+      "spatial_lag_z": 0.4485842437776743
+    },
+    {
+      "geoid": "2502146050",
+      "name": "Norfolk",
+      "local_I": 0.3047310937912936,
+      "p_value": 0.336,
+      "cluster": "Not Significant",
+      "z": 0.25692291410369084,
+      "spatial_lag_z": 0.11223082969017918
+    },
+    {
+      "geoid": "2502150250",
+      "name": "Norwood",
+      "local_I": 1.3020630992399405,
+      "p_value": 0.013,
+      "cluster": "High-High",
+      "z": 0.3038480887690431,
+      "spatial_lag_z": 0.40548403958050394
+    },
+    {
+      "geoid": "2502154100",
+      "name": "Plainville",
+      "local_I": -0.0009507024640876028,
+      "p_value": 0.999,
+      "cluster": "Not Significant",
+      "z": 0.23590111896147015,
+      "spatial_lag_z": -0.0003813404379118257
+    },
+    {
+      "geoid": "2502155745",
+      "name": "Quincy",
+      "local_I": 0.6669632758028887,
+      "p_value": 0.123,
+      "cluster": "Not Significant",
+      "z": 0.3047928219522049,
+      "spatial_lag_z": 0.20705962777227888
+    },
+    {
+      "geoid": "2502156000",
+      "name": "Randolph Town",
+      "local_I": 0.3659545043510956,
+      "p_value": 0.28,
+      "cluster": "Not Significant",
+      "z": 0.29768547149355307,
+      "spatial_lag_z": 0.11632356398848132
+    },
+    {
+      "geoid": "2502160785",
+      "name": "Sharon",
+      "local_I": 1.0520588085749027,
+      "p_value": 0.035,
+      "cluster": "High-High",
+      "z": 0.3915680993066921,
+      "spatial_lag_z": 0.2542324345079018
+    },
+    {
+      "geoid": "2502167945",
+      "name": "Stoughton",
+      "local_I": 0.7110434278329056,
+      "p_value": 0.083,
+      "cluster": "Not Significant",
+      "z": 0.27216036792330645,
+      "spatial_lag_z": 0.24721196435162174
+    },
+    {
+      "geoid": "2502172495",
+      "name": "Walpole",
+      "local_I": 1.30199137920133,
+      "p_value": 0.005,
+      "cluster": "High-High",
+      "z": 0.3450480836717995,
+      "spatial_lag_z": 0.3570481039997945
+    },
+    {
+      "geoid": "2502174175",
+      "name": "Wellesley",
+      "local_I": 2.6963615673138057,
+      "p_value": 0.003,
+      "cluster": "High-High",
+      "z": 0.6141920351246695,
+      "spatial_lag_z": 0.41540545033212717
+    },
+    {
+      "geoid": "2502178690",
+      "name": "Westwood",
+      "local_I": 2.0113353173214277,
+      "p_value": 0.006,
+      "cluster": "High-High",
+      "z": 0.49158971303233656,
+      "spatial_lag_z": 0.38715059898521376
+    },
+    {
+      "geoid": "2502178972",
+      "name": "Weymouth Town",
+      "local_I": 0.304360753699735,
+      "p_value": 0.274,
+      "cluster": "Not Significant",
+      "z": 0.21752387895986303,
+      "spatial_lag_z": 0.1323975516624484
+    },
+    {
+      "geoid": "2502182315",
+      "name": "Wrentham",
+      "local_I": -0.5944332451855908,
+      "p_value": 0.134,
+      "cluster": "Not Significant",
+      "z": -0.27678088876519613,
+      "spatial_lag_z": 0.203219432020053
+    },
+    {
+      "geoid": "2502300170",
+      "name": "Abington",
+      "local_I": 0.014168191300006976,
+      "p_value": 0.913,
+      "cluster": "Not Significant",
+      "z": 0.09896774701449118,
+      "spatial_lag_z": 0.01354624639132709
+    },
+    {
+      "geoid": "2502308130",
+      "name": "Bridgewater Town",
+      "local_I": 0.48908612125803186,
+      "p_value": 0.244,
+      "cluster": "Not Significant",
+      "z": 0.2924411209756661,
+      "spatial_lag_z": 0.1582505184228337
+    },
+    {
+      "geoid": "2502309000",
+      "name": "Brockton",
+      "local_I": 0.041033526300230466,
+      "p_value": 0.562,
+      "cluster": "Not Significant",
+      "z": 0.04962638688094412,
+      "spatial_lag_z": 0.07823920447248348
+    },
+    {
+      "geoid": "2502311665",
+      "name": "Carver",
+      "local_I": -0.35448880978633845,
+      "p_value": 0.112,
+      "cluster": "Not Significant",
+      "z": 0.15699585216885925,
+      "spatial_lag_z": -0.21365477043796163
+    },
+    {
+      "geoid": "2502317895",
+      "name": "Duxbury",
+      "local_I": 0.02457297578490289,
+      "p_value": 0.438,
+      "cluster": "Not Significant",
+      "z": 0.01868332412863971,
+      "spatial_lag_z": 0.12445199038248278
+    },
+    {
+      "geoid": "2502318455",
+      "name": "East Bridgewater",
+      "local_I": 0.4078097546017689,
+      "p_value": 0.198,
+      "cluster": "Not Significant",
+      "z": 0.23792234248940414,
+      "spatial_lag_z": 0.16218871198693163
+    },
+    {
+      "geoid": "2502327795",
+      "name": "Halifax",
+      "local_I": 0.04936359846759858,
+      "p_value": 0.805,
+      "cluster": "Not Significant",
+      "z": 0.1443269964134215,
+      "spatial_lag_z": 0.03236364880125997
+    },
+    {
+      "geoid": "2502328285",
+      "name": "Hanover",
+      "local_I": 0.4362612308287485,
+      "p_value": 0.124,
+      "cluster": "Not Significant",
+      "z": 0.16679985226548055,
+      "spatial_lag_z": 0.24748518200054392
+    },
+    {
+      "geoid": "2502328495",
+      "name": "Hanson",
+      "local_I": 0.36744657696465105,
+      "p_value": 0.11,
+      "cluster": "Not Significant",
+      "z": 0.15370637551846134,
+      "spatial_lag_z": 0.22620414903725125
+    },
+    {
+      "geoid": "2502330210",
+      "name": "Hingham",
+      "local_I": 1.1920527777099106,
+      "p_value": 0.042,
+      "cluster": "High-High",
+      "z": 0.45651238226764335,
+      "spatial_lag_z": 0.24708203222415087
+    },
+    {
+      "geoid": "2502331645",
+      "name": "Hull",
+      "local_I": 1.5542312783602403,
+      "p_value": 0.02,
+      "cluster": "High-High",
+      "z": 0.287169122184487,
+      "spatial_lag_z": 0.5121251998227554
+    },
+    {
+      "geoid": "2502333220",
+      "name": "Kingston",
+      "local_I": 0.11927417132096645,
+      "p_value": 0.809,
+      "cluster": "Not Significant",
+      "z": -0.2981218608693954,
+      "spatial_lag_z": -0.03785740374435333
+    },
+    {
+      "geoid": "2502333920",
+      "name": "Lakeville",
+      "local_I": 0.01402033968906672,
+      "p_value": 0.964,
+      "cluster": "Not Significant",
+      "z": 0.18771775092716148,
+      "spatial_lag_z": 0.007067265972759751
+    },
+    {
+      "geoid": "2502338540",
+      "name": "Marion",
+      "local_I": 0.10160024530900116,
+      "p_value": 0.872,
+      "cluster": "Not Significant",
+      "z": -0.2835605757505748,
+      "spatial_lag_z": -0.033903704127350665
+    },
+    {
+      "geoid": "2502338855",
+      "name": "Marshfield",
+      "local_I": 0.2853635470599474,
+      "p_value": 0.177,
+      "cluster": "Not Significant",
+      "z": 0.12642942695587944,
+      "spatial_lag_z": 0.21357409140655714
+    },
+    {
+      "geoid": "2502339450",
+      "name": "Mattapoisett",
+      "local_I": -0.05889113036249477,
+      "p_value": 0.098,
+      "cluster": "Not Significant",
+      "z": 0.022447444005865513,
+      "spatial_lag_z": -0.2482454148376445
+    },
+    {
+      "geoid": "2502340850",
+      "name": "Middleborough",
+      "local_I": -0.044547221180304866,
+      "p_value": 0.623,
+      "cluster": "Not Significant",
+      "z": 0.08847202384247765,
+      "spatial_lag_z": -0.04764451369647332
+    },
+    {
+      "geoid": "2502350145",
+      "name": "Norwell",
+      "local_I": 0.7797178550428073,
+      "p_value": 0.09,
+      "cluster": "Not Significant",
+      "z": 0.34957297827008915,
+      "spatial_lag_z": 0.21105607974764418
+    },
+    {
+      "geoid": "2502352630",
+      "name": "Pembroke",
+      "local_I": -0.2247852909473777,
+      "p_value": 0.675,
+      "cluster": "Not Significant",
+      "z": 0.4561066204442632,
+      "spatial_lag_z": -0.04663368722251704
+    },
+    {
+      "geoid": "2502354310",
+      "name": "Plymouth",
+      "local_I": -0.12823684680349948,
+      "p_value": 0.672,
+      "cluster": "Not Significant",
+      "z": 0.21339377499918388,
+      "spatial_lag_z": -0.05686294213742062
+    },
+    {
+      "geoid": "2502354415",
+      "name": "Plympton",
+      "local_I": -1.1977166925579703,
+      "p_value": 0.412,
+      "cluster": "Not Significant",
+      "z": -1.0344665904627126,
+      "spatial_lag_z": 0.10955592639992526
+    },
+    {
+      "geoid": "2502357600",
+      "name": "Rochester",
+      "local_I": 0.01565450152703295,
+      "p_value": 0.902,
+      "cluster": "Not Significant",
+      "z": -0.0866073566885559,
+      "spatial_lag_z": -0.017103409806066568
+    },
+    {
+      "geoid": "2502357775",
+      "name": "Rockland",
+      "local_I": 0.07616578707004133,
+      "p_value": 0.071,
+      "cluster": "Not Significant",
+      "z": 0.03055475376936201,
+      "spatial_lag_z": 0.23587362872520898
+    },
+    {
+      "geoid": "2502360330",
+      "name": "Scituate",
+      "local_I": 0.11864867255430181,
+      "p_value": 0.014,
+      "cluster": "High-High",
+      "z": 0.029933442783236508,
+      "spatial_lag_z": 0.37506320121786985
+    },
+    {
+      "geoid": "2502372985",
+      "name": "Wareham",
+      "local_I": 0.0023564318942319953,
+      "p_value": 0.967,
+      "cluster": "Not Significant",
+      "z": -0.037551199699361604,
+      "spatial_lag_z": -0.0059378513074091616
+    },
+    {
+      "geoid": "2502375260",
+      "name": "West Bridgewater",
+      "local_I": 0.37162851020079635,
+      "p_value": 0.221,
+      "cluster": "Not Significant",
+      "z": 0.20716645855940996,
+      "spatial_lag_z": 0.16974141751611976
+    },
+    {
+      "geoid": "2502379530",
+      "name": "Whitman",
+      "local_I": 0.15184602573927386,
+      "p_value": 0.417,
+      "cluster": "Not Significant",
+      "z": 0.12586493357368678,
+      "spatial_lag_z": 0.11415552113453256
+    },
+    {
+      "geoid": "2502507000",
+      "name": "Boston",
+      "local_I": 1.191628267493838,
+      "p_value": 0.001,
+      "cluster": "High-High",
+      "z": 0.31839209366963406,
+      "spatial_lag_z": 0.35414145268180824
+    },
+    {
+      "geoid": "2502513205",
+      "name": "Chelsea",
+      "local_I": 0.7044740989966503,
+      "p_value": 0.102,
+      "cluster": "Not Significant",
+      "z": 0.22522214638561522,
+      "spatial_lag_z": 0.2959730579409661
+    },
+    {
+      "geoid": "2502556585",
+      "name": "Revere",
+      "local_I": 0.7990411135172582,
+      "p_value": 0.03,
+      "cluster": "High-High",
+      "z": 0.2847635400766322,
+      "spatial_lag_z": 0.26551128520063
+    },
+    {
+      "geoid": "2502581005",
+      "name": "Winthrop Town",
+      "local_I": 0.8891050634553325,
+      "p_value": 0.17,
+      "cluster": "Not Significant",
+      "z": 0.2789664223923065,
+      "spatial_lag_z": 0.3015778168731331
+    },
+    {
+      "geoid": "2502701885",
+      "name": "Ashburnham",
+      "local_I": -0.2788212031929507,
+      "p_value": 0.201,
+      "cluster": "Not Significant",
+      "z": 0.14598858638308165,
+      "spatial_lag_z": -0.1807195497904056
+    },
+    {
+      "geoid": "2502702480",
+      "name": "Athol",
+      "local_I": 0.6262668513463019,
+      "p_value": 0.154,
+      "cluster": "Not Significant",
+      "z": -0.30591748285185094,
+      "spatial_lag_z": -0.1937105927334004
+    },
+    {
+      "geoid": "2502702760",
+      "name": "Auburn",
+      "local_I": 0.05642965911045864,
+      "p_value": 0.572,
+      "cluster": "Not Significant",
+      "z": -0.06245992606616557,
+      "spatial_lag_z": -0.08548781228535263
+    },
+    {
+      "geoid": "2502703740",
+      "name": "Barre",
+      "local_I": 0.8999433875454442,
+      "p_value": 0.109,
+      "cluster": "Not Significant",
+      "z": -0.41612062298546526,
+      "spatial_lag_z": -0.2046417271666452
+    },
+    {
+      "geoid": "2502705490",
+      "name": "Berlin",
+      "local_I": 0.3481552828675074,
+      "p_value": 0.534,
+      "cluster": "Not Significant",
+      "z": 0.4380881149415847,
+      "spatial_lag_z": 0.075198600928573
+    },
+    {
+      "geoid": "2502706015",
+      "name": "Blackstone",
+      "local_I": -0.25369685272508835,
+      "p_value": 0.608,
+      "cluster": "Not Significant",
+      "z": -0.2725668075183654,
+      "spatial_lag_z": 0.08807250611016215
+    },
+    {
+      "geoid": "2502706365",
+      "name": "Bolton",
+      "local_I": 0.01426761523520055,
+      "p_value": 0.423,
+      "cluster": "Not Significant",
+      "z": 0.013642355671865225,
+      "spatial_lag_z": 0.09896013140768141
+    },
+    {
+      "geoid": "2502707525",
+      "name": "Boylston",
+      "local_I": 0.32972946897034555,
+      "p_value": 0.341,
+      "cluster": "Not Significant",
+      "z": 0.26334110448922576,
+      "spatial_lag_z": 0.11847790135218793
+    },
+    {
+      "geoid": "2502709105",
+      "name": "Brookfield",
+      "local_I": 1.8326195231219677,
+      "p_value": 0.002,
+      "cluster": "Low-Low",
+      "z": -0.43177652005801814,
+      "spatial_lag_z": -0.401616483671124
+    },
+    {
+      "geoid": "2502712715",
+      "name": "Charlton",
+      "local_I": 0.32488299518685937,
+      "p_value": 0.03,
+      "cluster": "Low-Low",
+      "z": -0.12287155079985457,
+      "spatial_lag_z": -0.2501922674207304
+    },
+    {
+      "geoid": "2502714395",
+      "name": "Clinton",
+      "local_I": -0.27406373947674284,
+      "p_value": 0.09,
+      "cluster": "Not Significant",
+      "z": -0.10777963661461154,
+      "spatial_lag_z": 0.2406096860776655
+    },
+    {
+      "geoid": "2502717300",
+      "name": "Douglas",
+      "local_I": 0.08066795207934765,
+      "p_value": 0.205,
+      "cluster": "Not Significant",
+      "z": -0.03821631445617246,
+      "spatial_lag_z": -0.19973329753757874
+    },
+    {
+      "geoid": "2502717685",
+      "name": "Dudley",
+      "local_I": 0.5688155184867495,
+      "p_value": 0.163,
+      "cluster": "Not Significant",
+      "z": -0.24929061122162022,
+      "spatial_lag_z": -0.21590552510794692
+    },
+    {
+      "geoid": "2502718560",
+      "name": "East Brookfield",
+      "local_I": 1.0653764322153294,
+      "p_value": 0.029,
+      "cluster": "Low-Low",
+      "z": -0.3128983139931911,
+      "spatial_lag_z": -0.32217964940322186
+    },
+    {
+      "geoid": "2502723875",
+      "name": "Fitchburg",
+      "local_I": -0.07261253053560422,
+      "p_value": 0.855,
+      "cluster": "Not Significant",
+      "z": -0.245190564477606,
+      "spatial_lag_z": 0.028022447291611213
+    },
+    {
+      "geoid": "2502725485",
+      "name": "Gardner",
+      "local_I": 0.47609846738310935,
+      "p_value": 0.358,
+      "cluster": "Not Significant",
+      "z": -0.34222071685877964,
+      "spatial_lag_z": -0.13164025929321319
+    },
+    {
+      "geoid": "2502726430",
+      "name": "Grafton",
+      "local_I": 0.02470163386227251,
+      "p_value": 0.584,
+      "cluster": "Not Significant",
+      "z": -0.037551199699361604,
+      "spatial_lag_z": -0.06224437433700634
+    },
+    {
+      "geoid": "2502728740",
+      "name": "Hardwick",
+      "local_I": 0.7235334343947856,
+      "p_value": 0.195,
+      "cluster": "Not Significant",
+      "z": -0.3431228369019177,
+      "spatial_lag_z": -0.19952954995181682
+    },
+    {
+      "geoid": "2502728950",
+      "name": "Harvard",
+      "local_I": -0.21279907638902007,
+      "p_value": 0.297,
+      "cluster": "Not Significant",
+      "z": -0.1672903996868218,
+      "spatial_lag_z": 0.12036409705495682
+    },
+    {
+      "geoid": "2502730560",
+      "name": "Holden",
+      "local_I": -0.13366321816718008,
+      "p_value": 0.094,
+      "cluster": "Not Significant",
+      "z": 0.05388300626027043,
+      "spatial_lag_z": -0.2347244540262592
+    },
+    {
+      "geoid": "2502730945",
+      "name": "Hopedale",
+      "local_I": 0.009952050420318928,
+      "p_value": 0.963,
+      "cluster": "Not Significant",
+      "z": 0.13541825152431208,
+      "spatial_lag_z": 0.006953982731912056
+    },
+    {
+      "geoid": "2502731435",
+      "name": "Hubbardston",
+      "local_I": 1.3323341618226356,
+      "p_value": 0.033,
+      "cluster": "Low-Low",
+      "z": -0.49381980055494523,
+      "spatial_lag_z": -0.2552953509590018
+    },
+    {
+      "geoid": "2502734165",
+      "name": "Lancaster",
+      "local_I": -0.084251605799723,
+      "p_value": 0.877,
+      "cluster": "Not Significant",
+      "z": 0.4036164378228664,
+      "spatial_lag_z": -0.019751841151539582
+    },
+    {
+      "geoid": "2502734795",
+      "name": "Leicester",
+      "local_I": 0.08674909518685837,
+      "p_value": 0.198,
+      "cluster": "Not Significant",
+      "z": -0.048918757748992014,
+      "spatial_lag_z": -0.16779838479389766
+    },
+    {
+      "geoid": "2502735075",
+      "name": "Leominster",
+      "local_I": -0.02223250496563871,
+      "p_value": 0.903,
+      "cluster": "Not Significant",
+      "z": -0.14261625073692663,
+      "spatial_lag_z": 0.014750869650441846
+    },
+    {
+      "geoid": "2502737420",
+      "name": "Lunenburg",
+      "local_I": -0.1492840280963015,
+      "p_value": 0.638,
+      "cluster": "Not Significant",
+      "z": 0.23438251578428027,
+      "spatial_lag_z": -0.0602679439668899
+    },
+    {
+      "geoid": "2502740255",
+      "name": "Mendon",
+      "local_I": -0.197648232771718,
+      "p_value": 0.3,
+      "cluster": "Not Significant",
+      "z": 0.16408614639388386,
+      "spatial_lag_z": -0.11397753553128633
+    },
+    {
+      "geoid": "2502741165",
+      "name": "Milford",
+      "local_I": 0.17197860852275518,
+      "p_value": 0.561,
+      "cluster": "Not Significant",
+      "z": 0.20090011951660092,
+      "spatial_lag_z": 0.08100139119975151
+    },
+    {
+      "geoid": "2502741340",
+      "name": "Millbury",
+      "local_I": -0.057380655590724784,
+      "p_value": 0.325,
+      "cluster": "Not Significant",
+      "z": 0.038596863305444096,
+      "spatial_lag_z": -0.14067331971339245
+    },
+    {
+      "geoid": "2502741585",
+      "name": "Millville",
+      "local_I": 0.024523483816889773,
+      "p_value": 0.829,
+      "cluster": "Not Significant",
+      "z": -0.061778495034686465,
+      "spatial_lag_z": -0.03756151357343138
+    },
+    {
+      "geoid": "2502745105",
+      "name": "New Braintree",
+      "local_I": 0.18964711310429988,
+      "p_value": 0.004,
+      "cluster": "Low-Low",
+      "z": -0.05093828048182125,
+      "spatial_lag_z": -0.3522899045473312
+    },
+    {
+      "geoid": "2502746820",
+      "name": "Northborough",
+      "local_I": 0.6470556542802247,
+      "p_value": 0.036,
+      "cluster": "High-High",
+      "z": 0.20612479179855292,
+      "spatial_lag_z": 0.2970363837499139
+    },
+    {
+      "geoid": "2502746925",
+      "name": "Northbridge",
+      "local_I": 0.3529980879054795,
+      "p_value": 0.347,
+      "cluster": "Not Significant",
+      "z": -0.2575414831116154,
+      "spatial_lag_z": -0.12969505059179767
+    },
+    {
+      "geoid": "2502747135",
+      "name": "North Brookfield",
+      "local_I": 1.3798704140612004,
+      "p_value": 0.029,
+      "cluster": "Low-Low",
+      "z": -0.46486224464378356,
+      "spatial_lag_z": -0.2808744728809752
+    },
+    {
+      "geoid": "2502750670",
+      "name": "Oakham",
+      "local_I": 0.900557976530772,
+      "p_value": 0.015,
+      "cluster": "Low-Low",
+      "z": -0.28526270382110486,
+      "spatial_lag_z": -0.29872042967512974
+    },
+    {
+      "geoid": "2502751825",
+      "name": "Oxford",
+      "local_I": 0.3716679104382709,
+      "p_value": 0.228,
+      "cluster": "Not Significant",
+      "z": -0.2827105969488706,
+      "spatial_lag_z": -0.12439737632412406
+    },
+    {
+      "geoid": "2502752420",
+      "name": "Paxton",
+      "local_I": 0.22483639956579543,
+      "p_value": 0.168,
+      "cluster": "Not Significant",
+      "z": -0.11925752445929838,
+      "spatial_lag_z": -0.17839351975653805
+    },
+    {
+      "geoid": "2502753120",
+      "name": "Petersham",
+      "local_I": -0.2381365479126215,
+      "p_value": 0.017,
+      "cluster": "High-Low",
+      "z": 0.0725189528683936,
+      "spatial_lag_z": -0.31072254938544724
+    },
+    {
+      "geoid": "2502753225",
+      "name": "Phillipston",
+      "local_I": 0.3015788509347023,
+      "p_value": 0.068,
+      "cluster": "Not Significant",
+      "z": -0.12722569410847573,
+      "spatial_lag_z": -0.2242974289916673
+    },
+    {
+      "geoid": "2502755395",
+      "name": "Princeton",
+      "local_I": 0.6865038088724974,
+      "p_value": 0.352,
+      "cluster": "Not Significant",
+      "z": -0.554378842150351,
+      "spatial_lag_z": -0.11717488780805749
+    },
+    {
+      "geoid": "2502758580",
+      "name": "Royalston",
+      "local_I": -0.16913452201886245,
+      "p_value": 0.015,
+      "cluster": "High-Low",
+      "z": 0.05509586268547917,
+      "spatial_lag_z": -0.2904768425093671
+    },
+    {
+      "geoid": "2502758825",
+      "name": "Rutland",
+      "local_I": 0.8860752388218526,
+      "p_value": 0.126,
+      "cluster": "Not Significant",
+      "z": -0.37057195274020494,
+      "spatial_lag_z": -0.22625401604262096
+    },
+    {
+      "geoid": "2502761800",
+      "name": "Shrewsbury",
+      "local_I": 0.2506463402692379,
+      "p_value": 0.532,
+      "cluster": "Not Significant",
+      "z": 0.3038480887690431,
+      "spatial_lag_z": 0.07805542651332864
+    },
+    {
+      "geoid": "2502763165",
+      "name": "Southborough",
+      "local_I": 1.7055071410743536,
+      "p_value": 0.013,
+      "cluster": "High-High",
+      "z": 0.46901002528017166,
+      "spatial_lag_z": 0.3440881041807714
+    },
+    {
+      "geoid": "2502763345",
+      "name": "Southbridge Town",
+      "local_I": 0.49197421150223697,
+      "p_value": 0.244,
+      "cluster": "Not Significant",
+      "z": -0.21774735718100313,
+      "spatial_lag_z": -0.2137901480442353
+    },
+    {
+      "geoid": "2502766105",
+      "name": "Spencer",
+      "local_I": 0.71283638552766,
+      "p_value": 0.148,
+      "cluster": "Not Significant",
+      "z": -0.37057195274020494,
+      "spatial_lag_z": -0.1820185103258091
+    },
+    {
+      "geoid": "2502767385",
+      "name": "Sterling",
+      "local_I": -0.0379169804077943,
+      "p_value": 0.737,
+      "cluster": "Not Significant",
+      "z": 0.08436041746278544,
+      "spatial_lag_z": -0.042529792739107675
+    },
+    {
+      "geoid": "2502768155",
+      "name": "Sturbridge",
+      "local_I": 0.7293172314632052,
+      "p_value": 0.028,
+      "cluster": "Low-Low",
+      "z": -0.26920828211123116,
+      "spatial_lag_z": -0.2563458554879534
+    },
+    {
+      "geoid": "2502768610",
+      "name": "Sutton",
+      "local_I": 0.27837239110305156,
+      "p_value": 0.425,
+      "cluster": "Not Significant",
+      "z": -0.2717261181035724,
+      "spatial_lag_z": -0.09693776841773141
+    },
+    {
+      "geoid": "2502769275",
+      "name": "Templeton",
+      "local_I": 0.6133278901909573,
+      "p_value": 0.111,
+      "cluster": "Not Significant",
+      "z": -0.2575414831116154,
+      "spatial_lag_z": -0.2253428402959969
+    },
+    {
+      "geoid": "2502771480",
+      "name": "Upton",
+      "local_I": -0.7760139935908319,
+      "p_value": 0.206,
+      "cluster": "Not Significant",
+      "z": -0.4990802019541256,
+      "spatial_lag_z": 0.14712871874236846
+    },
+    {
+      "geoid": "2502771620",
+      "name": "Uxbridge",
+      "local_I": 0.0041333251332486024,
+      "p_value": 0.514,
+      "cluster": "Not Significant",
+      "z": -0.004203879595812587,
+      "spatial_lag_z": -0.09303525286243257
+    },
+    {
+      "geoid": "2502773090",
+      "name": "Warren",
+      "local_I": 2.387605406810299,
+      "p_value": 0.005,
+      "cluster": "Low-Low",
+      "z": -0.5622132414829615,
+      "spatial_lag_z": -0.40184607054187077
+    },
+    {
+      "geoid": "2502773895",
+      "name": "Webster",
+      "local_I": 0.48268238540004016,
+      "p_value": 0.278,
+      "cluster": "Not Significant",
+      "z": -0.2402925955020594,
+      "spatial_lag_z": -0.19007250754222108
+    },
+    {
+      "geoid": "2502775015",
+      "name": "Westborough",
+      "local_I": 0.5098962595788491,
+      "p_value": 0.201,
+      "cluster": "Not Significant",
+      "z": 0.2991109884847738,
+      "spatial_lag_z": 0.16130495204704434
+    },
+    {
+      "geoid": "2502775155",
+      "name": "West Boylston",
+      "local_I": -0.29664107317582517,
+      "p_value": 0.367,
+      "cluster": "Not Significant",
+      "z": -0.21377436824422702,
+      "spatial_lag_z": 0.13130277184646655
+    },
+    {
+      "geoid": "2502775400",
+      "name": "West Brookfield",
+      "local_I": 0.9455252990198784,
+      "p_value": 0.01,
+      "cluster": "Low-Low",
+      "z": -0.23379906619151125,
+      "spatial_lag_z": -0.3826737071749918
+    },
+    {
+      "geoid": "2502777010",
+      "name": "Westminster",
+      "local_I": -0.47642700201608795,
+      "p_value": 0.033,
+      "cluster": "High-Low",
+      "z": 0.16571525346067606,
+      "spatial_lag_z": -0.27203959806592115
+    },
+    {
+      "geoid": "2502780405",
+      "name": "Winchendon",
+      "local_I": 0.23019843183146402,
+      "p_value": 0.507,
+      "cluster": "Not Significant",
+      "z": -0.21854385264326304,
+      "spatial_lag_z": -0.09966943772545855
+    },
+    {
+      "geoid": "2502782000",
+      "name": "Worcester",
+      "local_I": 0.010303996900517915,
+      "p_value": 0.866,
+      "cluster": "Not Significant",
+      "z": -0.048918757748992014,
+      "spatial_lag_z": -0.01993097487765105
+    }
+  ],
+  "ols_spatial_sample": {
+    "coefficients": [
+      1.2765590798545003,
+      0.45172817752991495,
+      -0.18625943575076206,
+      0.08924650874731137
+    ],
+    "coefficient_names": [
+      "const",
+      "ln_income",
+      "vacancy",
+      "ln_population"
+    ],
+    "sigma2": 0.05757667965415353
+  },
+  "sar": {
+    "rho": 0.39847685511999315,
+    "coefficients": [
+      0.47611150425015947,
+      0.29963635540330874,
+      -0.21124102081007254,
+      0.050463840865028815
+    ],
+    "log_likelihood": 21.26140498507985,
+    "aic": -30.5228099701597,
+    "sigma2": 0.04966605359671875,
+    "success": true,
+    "coefficient_names": [
+      "const",
+      "ln_income",
+      "vacancy",
+      "ln_population"
+    ]
+  },
+  "sem": {
+    "lambda": 0.373744583586138,
+    "coefficients": [
+      2.4500304458104174,
+      0.3651213281429161,
+      -0.2526858758859558,
+      0.0720431588607432
+    ],
+    "log_likelihood": 13.09776479532124,
+    "aic": -14.19552959064248,
+    "sigma2": 0.05241111509594508,
+    "success": true,
+    "coefficient_names": [
+      "const",
+      "ln_income",
+      "vacancy",
+      "ln_population"
+    ]
+  },
+  "notes": [
+    "Queen contiguity is computed from TIGER polygons. Towns with no shared boundary receive a documented nearest-centroid neighbor.",
+    "HC3 standard errors do not remove spatial autocorrelation in residuals; Moran's I on residuals is reported for that reason.",
+    "SAR and SEM are estimated by exact log-determinant maximum likelihood."
+  ]
+}

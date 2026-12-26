@@ -176,6 +176,86 @@ export function affordabilityRentCeiling(monthlyIncome: number, targetBurden = 0
   return monthlyIncome * targetBurden;
 }
 
+export function numericalIsoelastic(price0: number, quantity0: number, demandElast: number, supplyElast: number) {
+  const A = quantity0 / price0 ** demandElast;
+  const B = quantity0 / price0 ** supplyElast;
+  let lo = price0 * 0.05;
+  let hi = price0 * 20;
+  for (let i = 0; i < 200; i += 1) {
+    const mid = 0.5 * (lo + hi);
+    const excess = A * mid ** demandElast - B * mid ** supplyElast;
+    if (excess > 0) lo = mid;
+    else hi = mid;
+  }
+  const pStar = 0.5 * (lo + hi);
+  return { pStar, qStar: A * pStar ** demandElast };
+}
+
+export function rentCeilingWelfare(
+  price0: number,
+  quantity0: number,
+  demandElast: number,
+  supplyElast: number,
+  ceiling: number,
+) {
+  const b = Math.abs(demandElast) * quantity0 / price0;
+  const d = Math.abs(supplyElast) * quantity0 / price0;
+  const params = calibrateLinear(price0, quantity0, b, d);
+  const eq = linearEquilibrium(params.a, params.b, params.c, params.d);
+  if (ceiling >= eq.pStar) {
+    return { binding: false, shortage: 0, deadweightLoss: 0, equilibriumPrice: eq.pStar };
+  }
+  const qd = params.a - params.b * ceiling;
+  const qs = params.c + params.d * ceiling;
+  const pDemand = (params.a - qs) / params.b;
+  const pSupply = (qs - params.c) / params.d;
+  const dwl = eq.qStar > qs ? 0.5 * (eq.qStar - qs) * (pDemand - pSupply) : 0;
+  return {
+    binding: true,
+    shortage: qd - qs,
+    deadweightLoss: dwl,
+    equilibriumPrice: eq.pStar,
+    quantityDemanded: qd,
+    quantitySupplied: qs,
+  };
+}
+
+function mulberry32(seed: number) {
+  let t = seed >>> 0;
+  return () => {
+    t += 0x6d2b79f5;
+    let r = Math.imul(t ^ (t >>> 15), 1 | t);
+    r ^= r + Math.imul(r ^ (r >>> 7), 61 | r);
+    return ((r ^ (r >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+export function monteCarloPrices(
+  price0: number,
+  quantity0: number,
+  draws = 2000,
+  seed = 42,
+  supplyShiftPct = 10,
+) {
+  const rng = mulberry32(seed);
+  const prices: number[] = [];
+  for (let i = 0; i < draws; i += 1) {
+    const epsS = 0.86 + rng() * (1.52 - 0.86);
+    const epsD = -0.9 + rng() * 0.4;
+    prices.push(simulateScenario("isoelastic", price0, quantity0, epsD, epsS, supplyShiftPct, 0).newPrice);
+  }
+  const sorted = [...prices].sort((a, b) => a - b);
+  const q = (p: number) => sorted[Math.min(sorted.length - 1, Math.floor((p / 100) * (sorted.length - 1)))];
+  return {
+    prices,
+    p5: q(5),
+    p25: q(25),
+    p50: q(50),
+    p75: q(75),
+    p95: q(95),
+  };
+}
+
 export function demandCurvePoints(
   model: ModelName,
   baselinePrice: number,

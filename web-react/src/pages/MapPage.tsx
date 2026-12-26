@@ -13,6 +13,11 @@ const INDICATORS = [
   ["permits_per_1k_units_2024", "2024 permits per 1,000 units"],
   ["rental_vacancy_rate", "Rental vacancy"],
   ["population", "Population"],
+  ["median_gross_rent_cv", "ACS rent CV"],
+  ["real_rent_growth", "Real rent growth"],
+  ["population_density", "Population density"],
+  ["distance_to_boston_miles", "Distance to Boston"],
+  ["lisa_cluster", "Local Moran's I cluster"],
 ] as const;
 
 type Indicator = (typeof INDICATORS)[number][0];
@@ -62,7 +67,7 @@ export default function MapPage({ lab }: { lab: LabBundle }) {
   const values = lab.municipalities
     .map((row) => row[indicator])
     .filter((v): v is number => typeof v === "number");
-  const breaks = quantileBreaks(values);
+  const breaks = quantileBreaks(values.length ? values : [0, 1]);
 
   const selectedTown = byId.get(selected);
   const compareTown = byId.get(compare);
@@ -120,6 +125,7 @@ export default function MapPage({ lab }: { lab: LabBundle }) {
         </label>
       </div>
 
+      <SpatialCards lab={lab} />
       <div className="grid gap-4 lg:grid-cols-[2fr_1fr]">
         <div>
         <div className="h-[520px] overflow-hidden rounded-2xl border border-mist bg-white">
@@ -137,11 +143,21 @@ export default function MapPage({ lab }: { lab: LabBundle }) {
                   const geoid = String(feature?.properties?.geoid ?? "");
                   const row = byId.get(geoid);
                   const value = row ? row[indicator] : null;
+                  const lisaColors: Record<string, string> = {
+                    "High-High": "#8f3d2c",
+                    "Low-Low": "#2f5d50",
+                    "High-Low": "#d07a3a",
+                    "Low-High": "#7aa37a",
+                    "Not Significant": "#cfc6b8",
+                  };
                   const options: PathOptions = {
                     color: "#1b3348",
                     weight: 0.6,
                     fillOpacity: 0.82,
-                    fillColor: colorScale(typeof value === "number" ? value : null, breaks),
+                    fillColor:
+                      indicator === "lisa_cluster"
+                        ? lisaColors[String(value ?? "")] ?? "#cfc6b8"
+                        : colorScale(typeof value === "number" ? value : null, breaks),
                   };
                   return options;
                 }}
@@ -260,6 +276,40 @@ export default function MapPage({ lab }: { lab: LabBundle }) {
         </div>
       </section>
     </div>
+  );
+}
+
+function SpatialCards({ lab }: { lab: LabBundle }) {
+  const spatial = lab.analysis.spatial as {
+    moran_ln_rent?: { I: number; p_value_permutation: number };
+    moran_ols_residuals?: { I: number; p_value_permutation: number };
+    sar?: { rho: number; aic: number };
+    sem?: { lambda: number; aic: number };
+  } | undefined;
+  if (!spatial) return null;
+  return (
+    <section className="grid gap-3 md:grid-cols-4">
+      <article className="rounded-xl border border-mist bg-white p-4">
+        <p className="text-xs uppercase text-navy/70">Global Moran I, ln(rent)</p>
+        <p className="font-serif text-2xl text-navy">{spatial.moran_ln_rent?.I.toFixed(3)}</p>
+        <p className="text-sm">Permutation p={spatial.moran_ln_rent?.p_value_permutation}</p>
+      </article>
+      <article className="rounded-xl border border-mist bg-white p-4">
+        <p className="text-xs uppercase text-navy/70">Moran I, OLS residuals</p>
+        <p className="font-serif text-2xl text-navy">{spatial.moran_ols_residuals?.I.toFixed(3)}</p>
+        <p className="text-sm">HC3 SEs do not remove this spatial pattern.</p>
+      </article>
+      <article className="rounded-xl border border-mist bg-white p-4">
+        <p className="text-xs uppercase text-navy/70">SAR rho</p>
+        <p className="font-serif text-2xl text-navy">{spatial.sar?.rho.toFixed(3)}</p>
+        <p className="text-sm">AIC {spatial.sar?.aic.toFixed(1)}</p>
+      </article>
+      <article className="rounded-xl border border-mist bg-white p-4">
+        <p className="text-xs uppercase text-navy/70">SEM lambda</p>
+        <p className="font-serif text-2xl text-navy">{spatial.sem?.lambda.toFixed(3)}</p>
+        <p className="text-sm">AIC {spatial.sem?.aic.toFixed(1)}</p>
+      </article>
+    </section>
   );
 }
 

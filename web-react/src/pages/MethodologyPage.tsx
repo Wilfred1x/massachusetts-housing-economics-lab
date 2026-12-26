@@ -24,7 +24,13 @@ export default function MethodologyPage({ lab }: { lab: LabBundle }) {
         </ul>
       </section>
       <section className="rounded-2xl border border-mist bg-white p-5 leading-7">
-        <h3 className="font-serif text-xl text-navy">ACS margins of error</h3>
+        <h3 className="font-serif text-xl text-navy">Measurement error</h3>
+        <p className="mt-3">
+          Classical measurement error in a regressor attenuates OLS coefficients toward zero. Classical measurement
+          error in the dependent variable inflates standard errors without biasing coefficients. ACS uncertainty does
+          not necessarily attenuate every coefficient.
+        </p>
+        <h3 className="mt-4 font-serif text-xl text-navy">ACS margins of error</h3>
         <p className="mt-3">
           Census publishes 90% margins of error. The lab converts MOE to a coefficient of variation with
           CV = (MOE / 1.645) / estimate. CV above 0.30 is flagged as caution; CV above 0.40 is flagged as

@@ -30,14 +30,14 @@ export default function OverviewPage({ lab }: { lab: LabBundle }) {
             note={`MOE ${money(h.state_median_hh_income_moe)} · ACS table B19013`}
           />
           <StatCard
-            label="Municipal median rent"
+            label="Unweighted municipal median rent"
             value={money(h.municipal_unweighted_median_rent)}
-            note="Unweighted median across towns with a published ACS rent"
+            note="Not the statewide ACS median. Household-weighted municipal median is also distinct from $1,762."
           />
           <StatCard
-            label="Municipal median rent-to-income"
+            label="Median-rent / median-renter-income"
             value={pct(h.municipal_unweighted_median_rent_to_income)}
-            note="Annualized median gross rent divided by median renter household income"
+            note="A ratio of medians, not the B25070 household rent-burden distribution"
           />
         </div>
         <p className="mt-3 text-sm text-ink/70">
@@ -71,8 +71,9 @@ export default function OverviewPage({ lab }: { lab: LabBundle }) {
         <h3 className="font-serif text-2xl text-navy">Observed versus simulated</h3>
         <p className="mt-3 leading-7">
           Maps, tables, correlations, and regressions use only fetched public data. Missing ACS values stay missing.
-          Policy Lab diagrams, elasticity sliders, and target-rent calculators are mathematical scenarios calibrated
-          to the statewide ACS median rent. They do not estimate causal effects of local zoning or permits.
+          The statewide median gross rent is $1,762 (MOE $9). That figure is not the household-weighted municipal median.
+          Policy Lab diagrams are hypothetical simulations, not empirical forecasts. Metropolitan elasticity benchmarks
+          from Saiz (2010) are not municipal rental-market estimates.
         </p>
       </section>
     </div>

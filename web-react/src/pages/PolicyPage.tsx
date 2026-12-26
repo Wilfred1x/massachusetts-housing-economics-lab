@@ -12,6 +12,9 @@ import {
 import {
   affordabilityRentCeiling,
   demandCurvePoints,
+  monteCarloPrices,
+  numericalIsoelastic,
+  rentCeilingWelfare,
   requiredSupplyShiftForRentCut,
   simulateScenario,
   supplyCurvePoints,
@@ -111,7 +114,9 @@ export default function PolicyPage({ lab }: { lab: LabBundle }) {
         <p className="mt-2 text-sm text-ink/70">
           Default supply elasticity 0.86 is the Saiz (2010, QJE) estimate for the Boston metro area. Default demand
           elasticity −0.67 is the preferred uncompensated estimate in Albouy, Ehrlich, and Liu (2016). These are
-          academic benchmarks, not coefficients estimated from this municipal panel.
+          academic benchmarks, not coefficients estimated from this municipal panel. Applying metropolitan elasticities
+          to Massachusetts municipal rental markets is a modeling assumption, not an empirical municipal estimate.
+          Hypothetical policy simulations are not forecasts.
         </p>
       </section>
 
@@ -210,6 +215,7 @@ export default function PolicyPage({ lab }: { lab: LabBundle }) {
         </article>
       </section>
 
+      <PolicyExtras price={price} quantity={quantity} demandElast={demandElast} supplyElast={supplyElast} />
       <section className="overflow-auto rounded-2xl border border-mist bg-white p-4">
         <h3 className="font-serif text-xl text-navy">Elasticity sensitivity: % rent change after a 10% supply expansion</h3>
         <table className="mt-3 min-w-full text-sm">
@@ -241,6 +247,47 @@ export default function PolicyPage({ lab }: { lab: LabBundle }) {
         </table>
       </section>
     </div>
+  );
+}
+
+function PolicyExtras({
+  price,
+  quantity,
+  demandElast,
+  supplyElast,
+}: {
+  price: number;
+  quantity: number;
+  demandElast: number;
+  supplyElast: number;
+}) {
+  const numerical = numericalIsoelastic(price, quantity, demandElast, supplyElast);
+  const analytical = simulateScenario("isoelastic", price, quantity, demandElast, supplyElast, 0, 0);
+  const gap = Math.abs(numerical.pStar - analytical.baselinePrice);
+  const ceiling = rentCeilingWelfare(price, quantity, demandElast, supplyElast, price * 0.9);
+  const mc = monteCarloPrices(price, quantity);
+  return (
+    <section className="grid gap-4 md:grid-cols-2">
+      <article className="rounded-2xl border border-mist bg-white p-4">
+        <h3 className="font-serif text-xl text-navy">Analytical vs numerical solver</h3>
+        <p className="mt-2 text-sm">Absolute price gap: {gap.toExponential(2)}. Cross-check {gap < 1e-6 ? "passed" : "review"}.</p>
+        <p className="mt-2 text-sm">
+          Binding 10% rent ceiling shortage: {ceiling.shortage.toFixed(0)} units. Deadweight loss: {ceiling.deadweightLoss.toFixed(0)}.
+        </p>
+        <p className="mt-2 text-sm">
+          Policy modules enter the model as supply shifts, demand shifts, cost or tax shifters, subsidies, or ceilings.
+          Each module is a hypothetical comparative static.
+        </p>
+      </article>
+      <article className="rounded-2xl border border-mist bg-white p-4">
+        <h3 className="font-serif text-xl text-navy">Monte Carlo uncertainty lab</h3>
+        <p className="mt-2 text-sm">
+          Seed 42, 2,000 draws. Rent percentiles after a 10% supply expansion: p5 {mc.p5.toFixed(0)}, p25 {mc.p25.toFixed(0)},
+          p50 {mc.p50.toFixed(0)}, p75 {mc.p75.toFixed(0)}, p95 {mc.p95.toFixed(0)}.
+        </p>
+        <p className="mt-2 text-sm">These bands describe simulated elasticity uncertainty, not regression confidence intervals.</p>
+      </article>
+    </section>
   );
 }
 

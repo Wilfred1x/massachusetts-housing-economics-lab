@@ -112,6 +112,22 @@ def moe_cv(estimate: float | None, moe: float | None) -> float | None:
     return abs(se / estimate)
 
 
+def census_reliability_class(estimate: float | None, moe: float | None) -> str | None:
+    """Census Bureau CV classes: High <15%, Moderate 15-30%, Low >=30%."""
+    estimate = to_number(estimate)
+    moe = to_number(moe)
+    if estimate is None:
+        return "Missing"
+    cv = moe_cv(estimate, moe)
+    if cv is None:
+        return None
+    if cv < 0.15:
+        return "High"
+    if cv < 0.30:
+        return "Moderate"
+    return "Low"
+
+
 def reliability_flag(estimate: float | None, moe: float | None) -> str | None:
     estimate = to_number(estimate)
     moe = to_number(moe)

@@ -7,7 +7,7 @@ from typing import Any
 import pandas as pd
 
 from scripts.config import COUNTY_NAMES, CPI_BASE_YEAR
-from scripts.utils import moe_cv, reliability_flag, safe_div
+from scripts.utils import census_reliability_class, moe_cv, reliability_flag, safe_div
 
 
 def _col(df: pd.DataFrame, name: str) -> pd.Series:
@@ -44,6 +44,22 @@ def build_acs_indicators(acs: pd.DataFrame) -> pd.DataFrame:
     out["vacant_for_rent_moe"] = _col(acs, "B25004_002M")
     out["rented_not_occupied"] = _col(acs, "B25004_003E")
     out["rented_not_occupied_moe"] = _col(acs, "B25004_003M")
+    out["edu_universe_25plus"] = _col(acs, "B15003_001E")
+    out["edu_universe_25plus_moe"] = _col(acs, "B15003_001M")
+    bachelor = _col(acs, "B15003_022E")
+    master = _col(acs, "B15003_023E")
+    professional = _col(acs, "B15003_024E")
+    doctorate = _col(acs, "B15003_025E")
+    edu_missing = bachelor.isna() | master.isna() | professional.isna() | doctorate.isna()
+    out["bachelors_or_higher_count"] = (bachelor + master + professional + doctorate).mask(edu_missing)
+    out["median_year_structure_built"] = _col(acs, "B25035_001E")
+    out["median_year_structure_built_moe"] = _col(acs, "B25035_001M")
+    out["avg_household_size"] = _col(acs, "B25010_001E")
+    out["avg_household_size_moe"] = _col(acs, "B25010_001M")
+    out["civilian_labor_force"] = _col(acs, "B23025_003E")
+    out["civilian_labor_force_moe"] = _col(acs, "B23025_003M")
+    out["unemployed"] = _col(acs, "B23025_005E")
+    out["unemployed_moe"] = _col(acs, "B23025_005M")
 
     out["rent_burden_universe"] = _col(acs, "B25070_001E")
     out["rent_burden_universe_moe"] = _col(acs, "B25070_001M")
@@ -105,6 +121,32 @@ def build_acs_indicators(acs: pd.DataFrame) -> pd.DataFrame:
         row["median_hh_income_reliability"] = reliability_flag(
             row["median_hh_income"], row["median_hh_income_moe"]
         )
+        row["bachelors_or_higher_share"] = safe_div(
+            row["bachelors_or_higher_count"], row["edu_universe_25plus"]
+        )
+        row["unemployment_rate"] = safe_div(row["unemployed"], row["civilian_labor_force"])
+        row["housing_age_2024"] = (
+            None
+            if row["median_year_structure_built"] is None
+            else 2024 - float(row["median_year_structure_built"])
+        )
+        for estimate_col, moe_col, prefix in [
+            ("median_gross_rent", "median_gross_rent_moe", "median_gross_rent"),
+            ("median_hh_income", "median_hh_income_moe", "median_hh_income"),
+            ("median_renter_hh_income", "median_renter_hh_income_moe", "median_renter_hh_income"),
+            ("population", "population_moe", "population"),
+            ("bachelors_or_higher_count", "edu_universe_25plus_moe", "education"),
+            ("unemployed", "unemployed_moe", "unemployed"),
+            ("median_year_structure_built", "median_year_structure_built_moe", "median_year_structure_built"),
+            ("avg_household_size", "avg_household_size_moe", "avg_household_size"),
+        ]:
+            row[f"{prefix}_se"] = (
+                None
+                if row.get(moe_col) is None
+                else float(row[moe_col]) / 1.645
+            )
+            row[f"{prefix}_cv"] = moe_cv(row.get(estimate_col), row.get(moe_col))
+            row[f"{prefix}_cv_class"] = census_reliability_class(row.get(estimate_col), row.get(moe_col))
         records.append(row)
     return pd.DataFrame.from_records(records)
 

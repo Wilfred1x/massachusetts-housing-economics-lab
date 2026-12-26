@@ -29,6 +29,10 @@ ACS_TABLES = [
     "B25004",  # Vacancy status
     "B01003",  # Total population
     "B11001",  # Households
+    "B15003",  # Educational attainment
+    "B23025",  # Employment status
+    "B25035",  # Median year structure built
+    "B25010",  # Average household size
 ]
 
 # Census ACS jam / annotation values treated as missing.
@@ -50,6 +54,11 @@ ACS_JAM_VALUES = {
 BPS_LATEST_YEAR = 2025
 BPS_ACS_ALIGNED_YEAR = 2024
 BPS_EARLIER_YEAR = 2019
+BPS_ACS_WINDOW_YEARS = (2020, 2021, 2022, 2023, 2024)
+BOSTON_CITY_HALL = (42.3601, -71.0589)
+SQ_METERS_PER_SQ_MILE = 2589988.110336
+RETRIEVAL_DATE = "2026-12-26"
+DATASET_VERSION = "6.0.0-dev"
 BPS_BASE_URL = "https://www2.census.gov/econ/bps/Place/Northeast%20Region/"
 
 TIGER_YEAR = 2024

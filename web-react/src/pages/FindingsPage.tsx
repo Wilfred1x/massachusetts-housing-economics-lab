@@ -55,7 +55,9 @@ export default function FindingsPage({ lab }: { lab: LabBundle }) {
             The two-period first-difference model uses {analysis.panel.n_municipalities} municipalities. The
             coefficient on the change in ln(income) is {panelIncome ? num(panelIncome.coef, 3) : "n/a"} (p=
             {panelIncome ? pval(panelIncome.p_value) : "n/a"}). This within-town association is imprecise and is
-            not a causal income effect.
+            not a causal income effect. Classical measurement error in income can attenuate a levels coefficient
+            toward zero; error in rent inflates standard errors. ACS uncertainty does not necessarily attenuate
+            every coefficient.
           </li>
         </ul>
       </section>
