@@ -1,0 +1,384 @@
+{
+  "n_municipalities_expected": 351,
+  "n_municipalities_latest": 351,
+  "n_municipalities_earlier": 351,
+  "n_geojson_features": 351,
+  "duplicate_geoids_latest": 0,
+  "duplicate_geoids_earlier": 0,
+  "missing_latest": {
+    "median_gross_rent": 18,
+    "median_hh_income": 2,
+    "median_renter_hh_income": 48,
+    "population": 0,
+    "households": 0,
+    "housing_units": 0,
+    "occupied_units": 0,
+    "owner_occupied": 0,
+    "renter_occupied": 0,
+    "rental_vacancy_rate": 0,
+    "homeownership_rate": 0,
+    "renter_share": 0,
+    "rent_burden_30_rate": 0,
+    "severe_rent_burden_50_rate": 0,
+    "rent_to_income_renter": 55,
+    "median_gross_rent_real": 18
+  },
+  "missing_earlier": {
+    "median_gross_rent": 15,
+    "median_hh_income": 1,
+    "median_renter_hh_income": 31,
+    "population": 0,
+    "households": 0,
+    "housing_units": 0,
+    "occupied_units": 0,
+    "owner_occupied": 0,
+    "renter_occupied": 0,
+    "rental_vacancy_rate": 1,
+    "homeownership_rate": 0,
+    "renter_share": 0,
+    "rent_burden_30_rate": 4,
+    "severe_rent_burden_50_rate": 4,
+    "rent_to_income_renter": 36,
+    "median_gross_rent_real": 15
+  },
+  "outlier_iqr_geoids": {
+    "median_gross_rent": [
+      "2501735425"
+    ],
+    "median_hh_income": [
+      "2501711525",
+      "2501731085",
+      "2501735215",
+      "2501761380",
+      "2501768260",
+      "2501773790",
+      "2501777255",
+      "2501780510",
+      "2502117405",
+      "2502139765",
+      "2502144105",
+      "2502174175",
+      "2502178690",
+      "2502728950"
+    ],
+    "rent_to_income_renter": [
+      "2500304545",
+      "2501735950",
+      "2502318455",
+      "2502705490",
+      "2502751825"
+    ],
+    "rental_vacancy_rate": [
+      "2500505280",
+      "2500726325",
+      "2500769940",
+      "2500927620",
+      "2501129475",
+      "2501308470",
+      "2501319645",
+      "2501342530",
+      "2501358650",
+      "2501516040",
+      "2501526290",
+      "2501526535",
+      "2501554030",
+      "2501562745",
+      "2501572880",
+      "2501582175",
+      "2502114640",
+      "2502117405",
+      "2502125172",
+      "2502160785",
+      "2502706365",
+      "2502747135"
+    ],
+    "rent_burden_30_rate": [
+      "2500119295",
+      "2500170605",
+      "2500300975",
+      "2500304545",
+      "2500321360",
+      "2500324120",
+      "2500344385",
+      "2500353050",
+      "2500356795",
+      "2500360225",
+      "2500373335",
+      "2500380685",
+      "2500505280",
+      "2500516950",
+      "2500726325",
+      "2501142040",
+      "2501145490",
+      "2501158335",
+      "2501370045",
+      "2501513590",
+      "2501526535",
+      "2501540990",
+      "2502701885",
+      "2502706365",
+      "2502753225",
+      "2502758580"
+    ]
+  },
+  "outlier_zscore_geoids": {
+    "median_gross_rent": [
+      "2501735425"
+    ],
+    "median_hh_income": [
+      "2501711525",
+      "2501761380",
+      "2501777255",
+      "2502117405",
+      "2502174175"
+    ],
+    "rent_to_income_renter": [
+      "2500304545"
+    ],
+    "rental_vacancy_rate": [
+      "2500726325",
+      "2501342530",
+      "2501526535",
+      "2501554030",
+      "2501582175",
+      "2502117405",
+      "2502706365"
+    ],
+    "rent_burden_30_rate": []
+  },
+  "moe_reliability_counts": {
+    "median_gross_rent": {
+      "reliable": 307,
+      "missing": 18,
+      "caution_cv_gt_0_30": 14,
+      "unreliable_cv_gt_0_40": 12
+    },
+    "median_hh_income": {
+      "reliable": 342,
+      "nan": 5,
+      "caution_cv_gt_0_30": 2,
+      "missing": 2
+    }
+  },
+  "bps_match": {
+    "2025": {
+      "bps_rows": 351,
+      "fips_mcd_matches": 347,
+      "name_matches": 4,
+      "matched_municipalities": 351,
+      "unmatched_municipalities": [],
+      "unmatched_bps_offices": [],
+      "name_match_pairs": [
+        {
+          "geoid": "2501501370",
+          "geoid_mcd": "2501501325",
+          "bps_name": "Amherst Town"
+        },
+        {
+          "geoid": "2502125172",
+          "geoid_mcd": "2502125100",
+          "bps_name": "Franklin Town"
+        },
+        {
+          "geoid": "2501300840",
+          "geoid_mcd": "2501300765",
+          "bps_name": "Agawam Town"
+        },
+        {
+          "geoid": "2501377890",
+          "geoid_mcd": "2501377850",
+          "bps_name": "West Springfield Town"
+        }
+      ]
+    },
+    "2024": {
+      "bps_rows": 351,
+      "fips_mcd_matches": 347,
+      "name_matches": 4,
+      "matched_municipalities": 351,
+      "unmatched_municipalities": [],
+      "unmatched_bps_offices": [],
+      "name_match_pairs": [
+        {
+          "geoid": "2501501370",
+          "geoid_mcd": "2501501325",
+          "bps_name": "Amherst Town"
+        },
+        {
+          "geoid": "2502125172",
+          "geoid_mcd": "2502125100",
+          "bps_name": "Franklin Town"
+        },
+        {
+          "geoid": "2501300840",
+          "geoid_mcd": "2501300765",
+          "bps_name": "Agawam Town"
+        },
+        {
+          "geoid": "2501377890",
+          "geoid_mcd": "2501377850",
+          "bps_name": "West Springfield Town"
+        }
+      ]
+    },
+    "2019": {
+      "bps_rows": 351,
+      "fips_mcd_matches": 341,
+      "name_matches": 10,
+      "matched_municipalities": 351,
+      "unmatched_municipalities": [],
+      "unmatched_bps_offices": [],
+      "name_match_pairs": [
+        {
+          "geoid": "2501501370",
+          "geoid_mcd": "2501501325",
+          "bps_name": "Amherst town"
+        },
+        {
+          "geoid": "2500940675",
+          "geoid_mcd": "2500940710",
+          "bps_name": "Methuen Town"
+        },
+        {
+          "geoid": "2501773405",
+          "geoid_mcd": "2501773440",
+          "bps_name": "Watertown Town"
+        },
+        {
+          "geoid": "2502125172",
+          "geoid_mcd": "2502125100",
+          "bps_name": "Franklin Town"
+        },
+        {
+          "geoid": "2501300840",
+          "geoid_mcd": "2501300765",
+          "bps_name": "Agawam Town"
+        },
+        {
+          "geoid": "2501127060",
+          "geoid_mcd": "2501127100",
+          "bps_name": "Greenfield Town"
+        },
+        {
+          "geoid": "2501519365",
+          "geoid_mcd": "2501519330",
+          "bps_name": "Easthampton Town"
+        },
+        {
+          "geoid": "2500546598",
+          "geoid_mcd": "2500546575",
+          "bps_name": "North Attleborough town"
+        },
+        {
+          "geoid": "2501377890",
+          "geoid_mcd": "2501377850",
+          "bps_name": "West Springfield Town"
+        },
+        {
+          "geoid": "2500901185",
+          "geoid_mcd": "2500901260",
+          "bps_name": "Amesbury Town"
+        }
+      ]
+    }
+  },
+  "acs_sources": {
+    "latest": {
+      "B25064": "acs_table_based_sf_2024_B25064",
+      "B19013": "acs_table_based_sf_2024_B19013",
+      "B25119": "acs_table_based_sf_2024_B25119",
+      "B25070": "acs_table_based_sf_2024_B25070",
+      "B25001": "acs_table_based_sf_2024_B25001",
+      "B25003": "acs_table_based_sf_2024_B25003",
+      "B25004": "acs_table_based_sf_2024_B25004",
+      "B01003": "acs_table_based_sf_2024_B01003",
+      "B11001": "acs_table_based_sf_2024_B11001"
+    },
+    "earlier": {
+      "B25064": "data_census_gov_2019_B25064",
+      "B19013": "data_census_gov_2019_B19013",
+      "B25119": "data_census_gov_2019_B25119",
+      "B25070": "data_census_gov_2019_B25070",
+      "B25001": "data_census_gov_2019_B25001",
+      "B25003": "data_census_gov_2019_B25003",
+      "B25004": "data_census_gov_2019_B25004",
+      "B01003": "data_census_gov_2019_B01003",
+      "B11001": "data_census_gov_2019_B11001"
+    }
+  },
+  "notes": [
+    "Missing ACS estimates remain null; jam values such as -666666666 are treated as missing.",
+    "IQR outliers use 1.5*IQR fences; z-score outliers use |z| > 3.",
+    "ACS MOE reliability uses CV = (MOE/1.645)/estimate; CV > 0.30 caution, CV > 0.40 unreliable.",
+    "BPS name matches are used only when FIPS MCD codes disagree with TIGER GEOIDs."
+  ],
+  "cpi": {
+    "series_id": "CUUR0000SA0",
+    "base_year": 2024,
+    "annual_averages": {
+      "2015": 237.017,
+      "2016": 240.007,
+      "2017": 245.12,
+      "2018": 251.107,
+      "2019": 255.657,
+      "2020": 258.811,
+      "2021": 270.97,
+      "2022": 292.655,
+      "2023": 304.702,
+      "2024": 313.689,
+      "2025": 321.943
+    }
+  },
+  "generated_at_utc": "2026-12-26T10:32:27.487404+00:00",
+  "geoid_crosswalk_2019_to_2024": [
+    {
+      "earlier_geoid": "2500546575",
+      "latest_geoid": "2500546598",
+      "name": "North Attleborough Town",
+      "county_fips": "005",
+      "method": "county_normalized_name"
+    },
+    {
+      "earlier_geoid": "2500901260",
+      "latest_geoid": "2500901185",
+      "name": "Amesbury",
+      "county_fips": "009",
+      "method": "county_normalized_name"
+    },
+    {
+      "earlier_geoid": "2500940710",
+      "latest_geoid": "2500940675",
+      "name": "Methuen",
+      "county_fips": "009",
+      "method": "county_normalized_name"
+    },
+    {
+      "earlier_geoid": "2501127100",
+      "latest_geoid": "2501127060",
+      "name": "Greenfield",
+      "county_fips": "011",
+      "method": "county_normalized_name"
+    },
+    {
+      "earlier_geoid": "2501501325",
+      "latest_geoid": "2501501370",
+      "name": "Amherst Town",
+      "county_fips": "015",
+      "method": "county_normalized_name"
+    },
+    {
+      "earlier_geoid": "2501519370",
+      "latest_geoid": "2501519365",
+      "name": "Easthampton",
+      "county_fips": "015",
+      "method": "county_normalized_name"
+    },
+    {
+      "earlier_geoid": "2501773440",
+      "latest_geoid": "2501773405",
+      "name": "Watertown",
+      "county_fips": "017",
+      "method": "county_normalized_name"
+    }
+  ]
+}

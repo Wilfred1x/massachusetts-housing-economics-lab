@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: Massachusetts Housing Economics Lab
+message: If you use this repository, please cite it as below.
+type: software
+authors:
+  - family-names: Assolloh
+    given-names: Wilfred
+    email: wilfredassolloh@gmail.com
+    affiliation: Bunker Hill Community College
+version: 1.0.0
+date-released: 2026-12-26
+url: https://wilfred1x.github.io/massachusetts-housing-economics-lab/
+repository-code: https://github.com/Wilfred1x/massachusetts-housing-economics-lab
+license: MIT
+abstract: Empirical research platform examining Massachusetts housing affordability, supply, and rent dynamics across all 351 municipalities.

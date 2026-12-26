@@ -1,0 +1,228 @@
+{
+  "disclosure": "All Policy Lab outputs are hypothetical comparative-static simulations. They are not forecasts of Massachusetts rents and are not estimated from the municipal Census panel.",
+  "baseline_price_source": "ACS 2024 5-year Massachusetts statewide median gross rent, table B25064.",
+  "baseline_quantity_source": "ACS 2024 5-year Massachusetts statewide renter-occupied housing units, table B25003.",
+  "baseline_price": 1762.0,
+  "baseline_quantity": 1043884.0,
+  "default_supply_elasticity": 0.86,
+  "default_demand_elasticity": -0.67,
+  "known_answers": {
+    "linear": {
+      "p_star": 30.0,
+      "q_star": 40.0,
+      "expected_p": 30.0,
+      "expected_q": 40.0,
+      "pass": true
+    },
+    "isoelastic": {
+      "p_star": 10.0,
+      "q_star": 10.0,
+      "expected_p": 10.0,
+      "expected_q": 10.0,
+      "pass": true
+    }
+  },
+  "extreme_value_checks": {
+    "checks": [
+      {
+        "name": "inelastic_supply_price_drop",
+        "pct_price_change": -12.398778994876182,
+        "pass": true
+      },
+      {
+        "name": "elastic_supply_smaller_price_drop",
+        "inelastic_pct": -12.398778994876182,
+        "elastic_pct": -2.5635754186575905,
+        "pass": true
+      },
+      {
+        "name": "linear_calibration_recovers_baseline",
+        "pass": true
+      },
+      {
+        "name": "isoelastic_calibration_recovers_baseline",
+        "pass": true
+      }
+    ],
+    "all_passed": true
+  },
+  "example_supply_expansion_10pct": {
+    "linear": {
+      "model": "linear",
+      "baseline_price": 1762.0000000000002,
+      "baseline_quantity": 1043884.0,
+      "new_price": 1646.8366013071898,
+      "new_quantity": 1089596.5673202614,
+      "pct_price_change": -6.5359477124183,
+      "pct_quantity_change": 4.3790849673202565,
+      "rent_savings_per_unit": 115.16339869281046,
+      "notes": "Hypothetical comparative-static scenario; not an observed municipal outcome."
+    },
+    "isoelastic": {
+      "model": "isoelastic",
+      "baseline_price": 1762.0000000000002,
+      "baseline_quantity": 1043883.9999999999,
+      "new_price": 1655.5864431009372,
+      "new_quantity": 1088374.7296158676,
+      "pct_price_change": -6.03936191254614,
+      "pct_quantity_change": 4.262037699195287,
+      "rent_savings_per_unit": 106.413556899063,
+      "notes": "Hypothetical comparative-static scenario; not an observed municipal outcome."
+    }
+  },
+  "target_rent_cut_5pct": {
+    "feasible": true,
+    "required_supply_shift_pct": 8.16403596904599,
+    "target_price": 1673.8999999999999,
+    "achieved_price": 1673.9,
+    "achieved_quantity": 1080382.2129587352,
+    "notes": "Hypothetical required supply expansion; not an observed permit forecast."
+  },
+  "affordability_example": {
+    "monthly_income": 5082.25,
+    "target_burden": 0.3,
+    "max_affordable_monthly_rent": 1524.675
+  },
+  "heatmap": {
+    "model": "isoelastic",
+    "supply_shift_pct": 10.0,
+    "demand_elasticities": [
+      -1.2,
+      -0.9,
+      -0.67,
+      -0.5,
+      -0.3
+    ],
+    "supply_elasticities": [
+      0.4,
+      0.86,
+      1.2,
+      1.52,
+      2.5
+    ],
+    "pct_price_change": [
+      [
+        -5.782934875396747,
+        -7.069243408027689,
+        -8.522297725811462,
+        -10.048558466932676,
+        -12.72947418860159
+      ],
+      [
+        -4.52130740417441,
+        -5.271332382460782,
+        -6.03936191254614,
+        -6.768171451125114,
+        -7.887906971672503
+      ],
+      [
+        -3.893436617405725,
+        -4.437127076937914,
+        -4.969093012786225,
+        -5.452214407491567,
+        -6.156353140330272
+      ],
+      [
+        -3.443369700017547,
+        -3.8618889687825675,
+        -4.258719758449344,
+        -4.6087429897924945,
+        -5.102064080027026
+      ],
+      [
+        -2.5430562472422187,
+        -2.76431437352415,
+        -2.9618807552650925,
+        -3.1270693848535673,
+        -3.3466529135335015
+      ]
+    ],
+    "notes": "Hypothetical sensitivity of equilibrium rent to supply expansion."
+  },
+  "scenario_band": {
+    "best_for_renters": {
+      "linear": {
+        "model": "linear",
+        "baseline_price": 1762.0,
+        "baseline_quantity": 1043883.9999999998,
+        "new_price": 1714.3783783783783,
+        "new_quantity": 1077739.697297297,
+        "pct_price_change": -2.7027027027027057,
+        "pct_quantity_change": 3.243243243243233,
+        "rent_savings_per_unit": 47.62162162162167,
+        "notes": "Hypothetical comparative-static scenario; not an observed municipal outcome."
+      },
+      "isoelastic": {
+        "model": "isoelastic",
+        "baseline_price": 1761.9999999999977,
+        "baseline_quantity": 1043884.0000000016,
+        "new_price": 1717.1913489235899,
+        "new_quantity": 1076655.8282148887,
+        "pct_price_change": -2.5430562472422187,
+        "pct_quantity_change": 3.1394128289050327,
+        "rent_savings_per_unit": 44.80865107640784,
+        "notes": "Hypothetical comparative-static scenario; not an observed municipal outcome."
+      },
+      "elasticities": {
+        "demand_elast": -1.2,
+        "supply_elast": 2.5
+      }
+    },
+    "baseline": {
+      "linear": {
+        "model": "linear",
+        "baseline_price": 1762.0000000000002,
+        "baseline_quantity": 1043884.0,
+        "new_price": 1646.8366013071898,
+        "new_quantity": 1089596.5673202614,
+        "pct_price_change": -6.5359477124183,
+        "pct_quantity_change": 4.3790849673202565,
+        "rent_savings_per_unit": 115.16339869281046,
+        "notes": "Hypothetical comparative-static scenario; not an observed municipal outcome."
+      },
+      "isoelastic": {
+        "model": "isoelastic",
+        "baseline_price": 1762.0000000000002,
+        "baseline_quantity": 1043883.9999999999,
+        "new_price": 1655.5864431009372,
+        "new_quantity": 1088374.7296158676,
+        "pct_price_change": -6.03936191254614,
+        "pct_quantity_change": 4.262037699195287,
+        "rent_savings_per_unit": 106.413556899063,
+        "notes": "Hypothetical comparative-static scenario; not an observed municipal outcome."
+      },
+      "elasticities": {
+        "demand_elast": -0.67,
+        "supply_elast": 0.86
+      }
+    },
+    "worst_for_renters": {
+      "linear": {
+        "model": "linear",
+        "baseline_price": 1762.0,
+        "baseline_quantity": 1043884.0,
+        "new_price": 1510.2857142857142,
+        "new_quantity": 1088621.8857142855,
+        "pct_price_change": -14.28571428571429,
+        "pct_quantity_change": 4.285714285714269,
+        "rent_savings_per_unit": 251.71428571428578,
+        "notes": "Hypothetical comparative-static scenario; not an observed municipal outcome."
+      },
+      "isoelastic": {
+        "model": "isoelastic",
+        "baseline_price": 1762.0000000000005,
+        "baseline_quantity": 1043884.0000000001,
+        "new_price": 1537.7066647968404,
+        "new_quantity": 1087406.5965825857,
+        "pct_price_change": -12.72947418860159,
+        "pct_quantity_change": 4.169294345213222,
+        "rent_savings_per_unit": 224.29333520316004,
+        "notes": "Hypothetical comparative-static scenario; not an observed municipal outcome."
+      },
+      "elasticities": {
+        "demand_elast": -0.3,
+        "supply_elast": 0.4
+      }
+    }
+  }
+}
