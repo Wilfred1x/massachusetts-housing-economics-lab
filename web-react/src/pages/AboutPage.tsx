@@ -24,6 +24,7 @@ export default function AboutPage() {
           <li>v5.0.0 — Executive research brief, main working paper, technical appendix, and release metadata.</li>
           <li>v6.0.0 — Expanded municipal covariates, robustness and spatial models, Policy Lab uncertainty tools, and regenerated publications.</li>
           <li>v7.0.0 — MBTA Communities permit study, Conley spatial inference, ACS measurement-error analysis, and reframed publications.</li>
+          <li>v7.0.1 — Corrected pre-trend statistic labels, aligned Conley inference across specifications, and clarified SIMEX income measures.</li>
         </ul>
       </section>
     </div>

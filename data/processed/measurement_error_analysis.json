@@ -1,5 +1,11 @@
 {
   "reliability_ratios": {
+    "ln_median_household_income_B19013_2024": {
+      "n": 344,
+      "var_observed": 0.09971436627858994,
+      "mean_noise_variance": 0.009439603457790812,
+      "reliability_ratio": 0.9053335661642005
+    },
     "ln_median_renter_income_2024": {
       "n": 303,
       "var_observed": 0.13552365403481204,
@@ -59,8 +65,33 @@
       0.23564924368510187
     ],
     "extrapolated_zeta_minus_1": 0.8127383630273213,
-    "naive_coef": 0.5231370222250356
+    "naive_coef": 0.5231370222250356,
+    "income_measure": "median renter household income, ACS table B25119",
+    "regression": "bivariate log-log: ln(median gross rent) on ln(median renter household income)"
   },
+  "simex_cross_section_household_income_B19013": {
+    "seed": 42,
+    "draws_per_zeta": 200,
+    "zeta": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "mean_coef": [
+      0.4729790627039553,
+      0.453832918613478,
+      0.4366244639448801,
+      0.415686199244813,
+      0.4058235957919589
+    ],
+    "extrapolated_zeta_minus_1": 0.5208095805806566,
+    "naive_coef": 0.4729790627039553,
+    "income_measure": "median household income, ACS table B19013",
+    "regression": "bivariate log-log: ln(median gross rent) on ln(median household income)"
+  },
+  "income_measure_note": "Bivariate SIMEX uses either median renter household income (B25119) or overall median household income (B19013). The primary multivariate log-log regressions use overall median household income (B19013) and are not the same specification as bivariate SIMEX.",
   "simex_first_difference": {
     "seed": 42,
     "draws_per_zeta": 200,

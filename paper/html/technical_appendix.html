@@ -42,7 +42,7 @@ table { page-break-inside: auto; }
 </head>
 <body>
 
-<p class="kicker">Massachusetts Housing Economics Lab · Technical Appendix · v7.0.0</p>
+<p class="kicker">Massachusetts Housing Economics Lab · Technical Appendix · v7.0.1</p>
 <h1>Technical appendix</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
 wilfredassolloh@gmail.com · 26 December 2026</p>
@@ -123,12 +123,17 @@ Archive copy used for retrieval: https://web.archive.org/web/20250907020413/http
 <h2>I. Conley kernel</h2>
 <p>The Bartlett weight is 1 − d/c when distance d is below cutoff c, and 0 otherwise. The own-observation weight is 1.
 Distances are Haversine kilometers between municipal centroids. Positive-definiteness:
-15 km True,
-30 km True,
-50 km True.</p>
+Model A 15/30/50 km:
+True/
+True/
+True.
+Model B 15/30/50 km:
+True/
+True/
+True.</p>
 <h2>J. Reliability and SIMEX</h2>
 <table><thead><tr><th>Series</th><th>Reliability ratio</th><th>N</th></tr></thead><tbody>
-<tr><td>ln_median_renter_income_2024</td><td>0.444</td><td>303</td></tr><tr><td>ln_median_gross_rent_2024</td><td>0.711</td><td>333</td></tr><tr><td>delta_ln_median_renter_income</td><td>-0.044</td><td>286</td></tr><tr><td>ln_median_renter_income_cv_lt_10</td><td>0.969</td><td>52</td></tr><tr><td>delta_ln_median_renter_income_cv_lt_10</td><td>0.438</td><td>52</td></tr>
+<tr><td>ln_median_household_income_B19013_2024</td><td>0.905</td><td>344</td></tr><tr><td>ln_median_renter_income_2024</td><td>0.444</td><td>303</td></tr><tr><td>ln_median_gross_rent_2024</td><td>0.711</td><td>333</td></tr><tr><td>delta_ln_median_renter_income</td><td>-0.044</td><td>286</td></tr><tr><td>ln_median_renter_income_cv_lt_10</td><td>0.969</td><td>52</td></tr><tr><td>delta_ln_median_renter_income_cv_lt_10</td><td>0.438</td><td>52</td></tr>
 </tbody></table>
 <table><thead><tr><th>ζ</th><th>Cross-section SIMEX mean coefficient</th></tr></thead><tbody>
 <tr><td>0.0</td><td>0.523</td></tr><tr><td>0.5</td><td>0.404</td></tr><tr><td>1.0</td><td>0.329</td></tr><tr><td>1.5</td><td>0.277</td></tr><tr><td>2.0</td><td>0.236</td></tr>

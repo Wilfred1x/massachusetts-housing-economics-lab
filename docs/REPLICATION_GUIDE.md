@@ -50,7 +50,7 @@ cd web-react && npm test && npm run build
 python -m paper.publications.build_publications
 ```
 
-This writes PDF and DOCX files to `paper/output/`, copies them to `web-react/public/`, and copies the v7.0.0 PDFs to `web-react/public/downloads/`.
+This writes PDF and DOCX files to `paper/output/`, copies them to `web-react/public/`, and copies the v7.0.1 PDFs to `web-react/public/downloads/`.
 
 ## 5. Key output files
 

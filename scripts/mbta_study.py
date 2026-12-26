@@ -76,8 +76,9 @@ def _twfe(panel: pd.DataFrame, outcome: str, treat_col: str, post_col: str) -> d
         "outcome": outcome,
         "coefficient": row,
         "motivation": (
-            "Two-way fixed effects compare within-municipality permit changes for Section 3A "
-            "communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+            "Early enactment-based comparison: two-way fixed effects compare within-municipality "
+            "permit changes after January 2021. Statutory enactment does not coincide with the "
+            "staggered 2023-2025 zoning compliance deadlines."
         ),
     }
 
@@ -133,7 +134,15 @@ def _event_study(panel: pd.DataFrame, outcome: str, treat_col: str) -> dict[str,
     names = list(fit.params.index)
     for i, lead in enumerate(leads):
         r[i, names.index(lead)] = 1.0
-    wald = fit.wald_test(r, scalar=True)
+    wald = fit.wald_test(r, scalar=True, use_f=False)
+    wald_chi2 = float(wald.statistic)
+    q = len(leads)
+    n_clusters = int(work["geoid"].nunique())
+    f_stat = wald_chi2 / q
+    from scipy import stats as scipy_stats
+
+    wald_p = float(scipy_stats.chi2.sf(wald_chi2, q))
+    f_p = float(scipy_stats.f.sf(f_stat, q, n_clusters - 1))
     rows = []
     for year in years:
         if year == BASE_YEAR:
@@ -156,9 +165,17 @@ def _event_study(panel: pd.DataFrame, outcome: str, treat_col: str) -> dict[str,
         "base_year": BASE_YEAR,
         "nobs": int(fit.nobs),
         "coefficients": rows,
-        "pretrend_f": json_ready(float(wald.statistic)),
-        "pretrend_p": json_ready(float(wald.pvalue)),
-        "pretrend_df": len(leads),
+        "pretrend_wald_chi2": json_ready(wald_chi2),
+        "pretrend_wald_df": q,
+        "pretrend_wald_p": json_ready(wald_p),
+        "pretrend_f_stat": json_ready(f_stat),
+        "pretrend_f_df1": q,
+        "pretrend_f_df2": n_clusters - 1,
+        "pretrend_f_p": json_ready(f_p),
+        "pretrend_note": (
+            "The joint pre-trend test is a Wald chi-square statistic with q restrictions. "
+            "The finite-sample F statistic equals chi-square divided by q, with df2 = n_clusters - 1."
+        ),
         "motivation": (
             "The event study tests whether Section 3A communities and other municipalities "
             "had parallel permit paths before the January 2021 enactment, and how gaps evolved afterward."

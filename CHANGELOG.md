@@ -1,5 +1,13 @@
 # Changelog
 
+## 7.0.1 — 2026-12-26
+
+- Relabeled the event-study pre-trend test as a Wald chi-square statistic and reported the corresponding finite-sample F statistic.
+- Reported Conley spatial standard errors separately for the baseline and expanded log-log specifications.
+- Distinguished bivariate SIMEX income measures from the multivariate OLS income measure.
+- Clarified that the post-2021 Section 3A estimate is an early enactment-based comparison.
+
+
 ## 7.0.0 — 2026-12-26
 
 - Reframed the project around municipal rents, multifamily permits, spatial inference, ACS measurement error, and the MBTA Communities Act.

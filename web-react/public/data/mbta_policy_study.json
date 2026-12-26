@@ -81,7 +81,7 @@
         "conley_30km_ci95_low": -0.33416070250886876,
         "conley_30km_ci95_high": 0.20574284273474908
       },
-      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+      "motivation": "Early enactment-based comparison: two-way fixed effects compare within-municipality permit changes after January 2021. Statutory enactment does not coincide with the staggered 2023-2025 zoning compliance deadlines."
     },
     "rapid_transit_vs_not_3a__asinh_multifamily": {
       "nobs": 1860,
@@ -98,7 +98,7 @@
         "conley_30km_ci95_low": 0.06105240212234375,
         "conley_30km_ci95_high": 1.3562733691383237
       },
-      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+      "motivation": "Early enactment-based comparison: two-way fixed effects compare within-municipality permit changes after January 2021. Statutory enactment does not coincide with the staggered 2023-2025 zoning compliance deadlines."
     },
     "rapid_transit_vs_adjacent_small__asinh_multifamily": {
       "nobs": 470,
@@ -115,7 +115,7 @@
         "conley_30km_ci95_low": -0.20008556867033633,
         "conley_30km_ci95_high": 1.385202378519745
       },
-      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+      "motivation": "Early enactment-based comparison: two-way fixed effects compare within-municipality permit changes after January 2021. Statutory enactment does not coincide with the staggered 2023-2025 zoning compliance deadlines."
     },
     "section_3a_within_35_miles__asinh_multifamily": {
       "nobs": 1610,
@@ -132,7 +132,7 @@
         "conley_30km_ci95_low": -0.6559826706150336,
         "conley_30km_ci95_high": 0.34877584336452555
       },
-      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+      "motivation": "Early enactment-based comparison: two-way fixed effects compare within-municipality permit changes after January 2021. Statutory enactment does not coincide with the staggered 2023-2025 zoning compliance deadlines."
     },
     "section_3a_vs_not__multifamily_per_1k_stock": {
       "nobs": 3510,
@@ -149,7 +149,7 @@
         "conley_30km_ci95_low": -1.5225854264545933,
         "conley_30km_ci95_high": 0.8818399083973371
       },
-      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+      "motivation": "Early enactment-based comparison: two-way fixed effects compare within-municipality permit changes after January 2021. Statutory enactment does not coincide with the staggered 2023-2025 zoning compliance deadlines."
     },
     "rapid_transit_vs_not_3a__multifamily_per_1k_stock": {
       "nobs": 1860,
@@ -166,7 +166,7 @@
         "conley_30km_ci95_low": -3.6235339228025394,
         "conley_30km_ci95_high": 1.716884106389809
       },
-      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+      "motivation": "Early enactment-based comparison: two-way fixed effects compare within-municipality permit changes after January 2021. Statutory enactment does not coincide with the staggered 2023-2025 zoning compliance deadlines."
     },
     "rapid_transit_vs_adjacent_small__multifamily_per_1k_stock": {
       "nobs": 470,
@@ -183,7 +183,7 @@
         "conley_30km_ci95_low": -5.148320040220147,
         "conley_30km_ci95_high": 2.3462796781160047
       },
-      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+      "motivation": "Early enactment-based comparison: two-way fixed effects compare within-municipality permit changes after January 2021. Statutory enactment does not coincide with the staggered 2023-2025 zoning compliance deadlines."
     },
     "section_3a_within_35_miles__multifamily_per_1k_stock": {
       "nobs": 1610,
@@ -200,7 +200,7 @@
         "conley_30km_ci95_low": -6.061921472931557,
         "conley_30km_ci95_high": 1.8130336192438103
       },
-      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+      "motivation": "Early enactment-based comparison: two-way fixed effects compare within-municipality permit changes after January 2021. Statutory enactment does not coincide with the staggered 2023-2025 zoning compliance deadlines."
     },
     "section_3a_vs_not__asinh_total": {
       "nobs": 3510,
@@ -217,7 +217,7 @@
         "conley_30km_ci95_low": -0.48403624573749093,
         "conley_30km_ci95_high": -0.12934709849519632
       },
-      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+      "motivation": "Early enactment-based comparison: two-way fixed effects compare within-municipality permit changes after January 2021. Statutory enactment does not coincide with the staggered 2023-2025 zoning compliance deadlines."
     },
     "rapid_transit_vs_not_3a__asinh_total": {
       "nobs": 1860,
@@ -234,7 +234,7 @@
         "conley_30km_ci95_low": -0.016172671271431405,
         "conley_30km_ci95_high": 0.7218374520280706
       },
-      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+      "motivation": "Early enactment-based comparison: two-way fixed effects compare within-municipality permit changes after January 2021. Statutory enactment does not coincide with the staggered 2023-2025 zoning compliance deadlines."
     },
     "rapid_transit_vs_adjacent_small__asinh_total": {
       "nobs": 470,
@@ -251,7 +251,7 @@
         "conley_30km_ci95_low": 0.29160869163020553,
         "conley_30km_ci95_high": 1.407147093503918
       },
-      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+      "motivation": "Early enactment-based comparison: two-way fixed effects compare within-municipality permit changes after January 2021. Statutory enactment does not coincide with the staggered 2023-2025 zoning compliance deadlines."
     },
     "section_3a_within_35_miles__asinh_total": {
       "nobs": 1610,
@@ -268,7 +268,7 @@
         "conley_30km_ci95_low": -0.24110047566534543,
         "conley_30km_ci95_high": 0.2778651682544323
       },
-      "motivation": "Two-way fixed effects compare within-municipality permit changes for Section 3A communities with municipalities not subject to Section 3A, after the January 2021 enactment."
+      "motivation": "Early enactment-based comparison: two-way fixed effects compare within-municipality permit changes after January 2021. Statutory enactment does not coincide with the staggered 2023-2025 zoning compliance deadlines."
     }
   },
   "event_study": {
@@ -367,9 +367,14 @@
           "base": false
         }
       ],
-      "pretrend_f": 2.3043574019793707,
-      "pretrend_p": 0.8056266736106893,
-      "pretrend_df": 5,
+      "pretrend_wald_chi2": 2.3043574019793707,
+      "pretrend_wald_df": 5,
+      "pretrend_wald_p": 0.8056266736106893,
+      "pretrend_f_stat": 0.4608714803958741,
+      "pretrend_f_df1": 5,
+      "pretrend_f_df2": 350,
+      "pretrend_f_p": 0.8052931330801139,
+      "pretrend_note": "The joint pre-trend test is a Wald chi-square statistic with q restrictions. The finite-sample F statistic equals chi-square divided by q, with df2 = n_clusters - 1.",
       "motivation": "The event study tests whether Section 3A communities and other municipalities had parallel permit paths before the January 2021 enactment, and how gaps evolved afterward."
     },
     "multifamily_per_1k_stock": {
@@ -467,9 +472,14 @@
           "base": false
         }
       ],
-      "pretrend_f": 2.2125421075830167,
-      "pretrend_p": 0.8190222870748762,
-      "pretrend_df": 5,
+      "pretrend_wald_chi2": 2.2125421075830167,
+      "pretrend_wald_df": 5,
+      "pretrend_wald_p": 0.8190222870748762,
+      "pretrend_f_stat": 0.44250842151660336,
+      "pretrend_f_df1": 5,
+      "pretrend_f_df2": 350,
+      "pretrend_f_p": 0.8186649432273558,
+      "pretrend_note": "The joint pre-trend test is a Wald chi-square statistic with q restrictions. The finite-sample F statistic equals chi-square divided by q, with df2 = n_clusters - 1.",
       "motivation": "The event study tests whether Section 3A communities and other municipalities had parallel permit paths before the January 2021 enactment, and how gaps evolved afterward."
     },
     "asinh_total": {
@@ -567,9 +577,14 @@
           "base": false
         }
       ],
-      "pretrend_f": 6.330598693486045,
-      "pretrend_p": 0.27536604195512154,
-      "pretrend_df": 5,
+      "pretrend_wald_chi2": 6.330598693486045,
+      "pretrend_wald_df": 5,
+      "pretrend_wald_p": 0.27536604195512154,
+      "pretrend_f_stat": 1.266119738697209,
+      "pretrend_f_df1": 5,
+      "pretrend_f_df2": 350,
+      "pretrend_f_p": 0.27803732111698154,
+      "pretrend_note": "The joint pre-trend test is a Wald chi-square statistic with q restrictions. The finite-sample F statistic equals chi-square divided by q, with df2 = n_clusters - 1.",
       "motivation": "The event study tests whether Section 3A communities and other municipalities had parallel permit paths before the January 2021 enactment, and how gaps evolved afterward."
     }
   },
@@ -668,9 +683,14 @@
         "base": false
       }
     ],
-    "pretrend_f": 20.18603871148352,
-    "pretrend_p": 0.001153141667829889,
-    "pretrend_df": 5,
+    "pretrend_wald_chi2": 20.18603871148352,
+    "pretrend_wald_df": 5,
+    "pretrend_wald_p": 0.001153141667829889,
+    "pretrend_f_stat": 4.037207742296704,
+    "pretrend_f_df1": 5,
+    "pretrend_f_df2": 185,
+    "pretrend_f_p": 0.001680876932945772,
+    "pretrend_note": "The joint pre-trend test is a Wald chi-square statistic with q restrictions. The finite-sample F statistic equals chi-square divided by q, with df2 = n_clusters - 1.",
     "motivation": "The event study tests whether Section 3A communities and other municipalities had parallel permit paths before the January 2021 enactment, and how gaps evolved afterward."
   },
   "identification_limits": [

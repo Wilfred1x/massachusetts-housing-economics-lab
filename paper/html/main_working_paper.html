@@ -40,7 +40,7 @@ li { margin: 0.15em 0; }
 </head>
 <body>
 
-<p class="kicker">Massachusetts Housing Economics Lab · Working Paper · v7.0.0</p>
+<p class="kicker">Massachusetts Housing Economics Lab · Working Paper · v7.0.1</p>
 <h1>Municipal rents, multifamily permits, spatial inference, and measurement error in Massachusetts</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
 wilfredassolloh@gmail.com · 26 December 2026</p>
@@ -176,11 +176,16 @@ p75 $1,682, p95 $1,690. Convergence absolute difference:
 </div>
 <h2>9A. Spatial-robust inference</h2>
 <p>Primary cross-sectional inference uses Conley (1999) spatial HAC standard errors with a Bartlett kernel
-and municipal centroid distances. For ln(income), the coefficient is 0.452.
-HC3 SE is 0.045. Conley SEs are
-0.048 at 15 km,
-0.046 at 30 km, and
-0.045 at 50 km.
+and municipal centroid distances. For ln(income), the coefficient is 0.554.
+Model A uses the original baseline regressors, N=333, and overall median household income (B19013).
+HC3 SE is 0.056. Conley SEs are
+0.060 at 15 km,
+0.067 at 30 km, and
+0.069 at 50 km.
+Model B adds the expanded Census and TIGER controls, N=333. Its ln(income) coefficient is
+0.088, with HC3 SE 0.107 and Conley SEs
+0.099, 0.097,
+and 0.090. HC3 from Model A is not compared with Conley from Model B.
 SAR ρ=0.398 and SEM λ=0.374 remain reported
 as spatial-model comparisons.</p>
 <h2>9B. MBTA Communities Act</h2>
@@ -193,20 +198,26 @@ The TWFE DiD for asinh(5+ unit permits), Section 3A versus other towns after 202
 p=0.636; Conley 30 km SE 0.138).
 The total-permit DiD is -0.307
 (p=<0.001).
-The multifamily pre-trend test has F=2.30
-and p=0.806.
+The multifamily pre-trend Wald χ²(5) is 2.304
+(p=0.806); the finite-sample F is
+0.461 (p=0.805).
+The post-2021 coefficient does not demonstrate that the law failed. It means this early enactment-based
+specification does not detect a statistically significant differential change in multifamily permitting through 2024.
 The 35-mile robustness estimate is
 -0.154
 (p=0.549).
 These early permit results do not show a multifamily supply increase. Deadlines, anticipation, and
 zoning-to-permit lags limit causal interpretation.</p>
 <h2>9C. ACS measurement uncertainty and SIMEX</h2>
-<p>Reliability ratios are 0.444 for cross-sectional ln(renter income),
+<p>Reliability ratios are 0.905 for cross-sectional ln(median household income, B19013),
+0.444 for ln(median renter household income, B25119),
 0.711 for ln(rent), and -0.044 for
-first-differenced ln(renter income). A 1,000-draw MOE propagation, seed 42, has mean coefficient
+first-differenced ln(renter income). The multivariate OLS models use B19013. The bivariate SIMEX regressions
+are separate specifications. A 1,000-draw MOE propagation for the bivariate B25119 regression, seed 42, has mean coefficient
 0.327 and mean attenuation 0.196.
-Cook and Stefanski (1994) SIMEX extrapolates the cross-sectional coefficient from
-0.523 to 0.813.
+Cook and Stefanski (1994) SIMEX extrapolates the bivariate B25119 coefficient from
+0.523 to 0.813, and the bivariate B19013
+coefficient from 0.473 to 0.521.
 First-difference reliability is too low for SIMEX extrapolation to be treated as reliable.</p>
 <h2>10. Discussion</h2>
 <p>The cross-sectional association between municipal median rent and median household income is precise in the

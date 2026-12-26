@@ -69,7 +69,13 @@ def run_measurement_error(latest: pd.DataFrame, earlier: pd.DataFrame) -> dict[s
     cv_renter = (renter_se / renter)
     high = (cv_renter < 0.10) & ((rent_se / rent) < 0.10)
 
+    hh = pd.to_numeric(merged["median_hh_income"], errors="coerce")
+    hh_se = _se(merged["median_hh_income_moe"])
+    ln_hh = np.log(hh)
+    ln_hh_noise = (hh_se / hh) ** 2
+
     ratios = {
+        "ln_median_household_income_B19013_2024": reliability_ratio(ln_hh, ln_hh_noise),
         "ln_median_renter_income_2024": reliability_ratio(ln_renter, ln_renter_noise),
         "ln_median_gross_rent_2024": reliability_ratio(ln_rent, ln_rent_noise),
         "delta_ln_median_renter_income": reliability_ratio(d_ln_renter, d_noise),
@@ -93,6 +99,16 @@ def run_measurement_error(latest: pd.DataFrame, earlier: pd.DataFrame) -> dict[s
     draws = np.asarray(draws)
 
     simex = _simex(y, x, se_y, se_x, seed=42)
+    hh_sample = merged.loc[ln_rent.notna() & ln_hh.notna() & ln_rent_noise.notna() & ln_hh_noise.notna()].copy()
+    y_hh = np.log(pd.to_numeric(hh_sample["median_gross_rent"], errors="coerce").to_numpy())
+    x_hh = np.log(pd.to_numeric(hh_sample["median_hh_income"], errors="coerce").to_numpy())
+    se_y_hh = (_se(hh_sample["median_gross_rent_moe"]) / pd.to_numeric(hh_sample["median_gross_rent"], errors="coerce")).to_numpy()
+    se_x_hh = (_se(hh_sample["median_hh_income_moe"]) / pd.to_numeric(hh_sample["median_hh_income"], errors="coerce")).to_numpy()
+    simex_hh = _simex(y_hh, x_hh, se_y_hh, se_x_hh, seed=42)
+    simex_hh["income_measure"] = "median household income, ACS table B19013"
+    simex_hh["regression"] = "bivariate log-log: ln(median gross rent) on ln(median household income)"
+    simex["income_measure"] = "median renter household income, ACS table B25119"
+    simex["regression"] = "bivariate log-log: ln(median gross rent) on ln(median renter household income)"
     # First-difference SIMEX on towns with both vintages.
     fd = merged.dropna(
         subset=[
@@ -132,6 +148,12 @@ def run_measurement_error(latest: pd.DataFrame, earlier: pd.DataFrame) -> dict[s
             "note": "Intervals combine coefficient sampling variation from the perturbed ACS draws; they are not HC3 confidence intervals.",
         },
         "simex_cross_section": simex,
+        "simex_cross_section_household_income_B19013": simex_hh,
+        "income_measure_note": (
+            "Bivariate SIMEX uses either median renter household income (B25119) or overall median "
+            "household income (B19013). The primary multivariate log-log regressions use overall "
+            "median household income (B19013) and are not the same specification as bivariate SIMEX."
+        ),
         "simex_first_difference": {
             **simex_fd,
             "reliable_for_extrapolation": bool(fd_ratio is not None and fd_ratio >= 0.5),

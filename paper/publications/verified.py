@@ -18,7 +18,7 @@ DISCLOSURE = (
 
 LIVE_APP = "https://wilfred1x.github.io/massachusetts-housing-economics-lab/"
 REPO = "https://github.com/Wilfred1x/massachusetts-housing-economics-lab"
-RELEASE = "https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v7.0.0"
+RELEASE = "https://github.com/Wilfred1x/massachusetts-housing-economics-lab/releases/tag/v7.0.1"
 BRIEF_PDF = f"{LIVE_APP}downloads/executive_research_brief.pdf"
 PAPER_PDF = f"{LIVE_APP}downloads/main_working_paper.pdf"
 APPENDIX_PDF = f"{LIVE_APP}downloads/technical_appendix.pdf"

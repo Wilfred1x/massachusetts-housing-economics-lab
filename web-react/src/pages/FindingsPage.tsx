@@ -1,3 +1,4 @@
+import { EventStudyPlot } from "../components/EventStudyPlot";
 import { money, num, pct, pval } from "../lib/format";
 import type { LabBundle } from "../lib/types";
 
@@ -23,9 +24,58 @@ export default function FindingsPage({ lab }: { lab: LabBundle }) {
     example_supply_expansion_10pct: { isoelastic: { pct_price_change: number; new_price: number } };
   };
 
+  const v7 = lab.analysis as {
+    econometric_models?: Record<string, { coefficients: { term: string; coef: number; hc3_se: number; conley_30km_se: number }[] }>;
+    mbta_policy_study?: {
+      did: Record<string, { coefficient: { coef: number; p_value: number } }>;
+      event_study: Record<string, { pretrend_wald_chi2: number; pretrend_wald_p: number; pretrend_f_stat: number; pretrend_f_p: number; coefficients: { year: number; coef: number; ci95_low: number; ci95_high: number; base?: boolean }[] }>;
+    };
+    measurement_error?: {
+      reliability_ratios: Record<string, { reliability_ratio: number }>;
+      simex_cross_section: { naive_coef: number; extrapolated_zeta_minus_1: number };
+      simex_cross_section_household_income_B19013?: { naive_coef: number; extrapolated_zeta_minus_1: number };
+    };
+  };
+  const did = v7.mbta_policy_study?.did.section_3a_vs_not__asinh_multifamily?.coefficient;
+  const event = v7.mbta_policy_study?.event_study.asinh_multifamily;
+  const modelA = v7.econometric_models?.model_a_baseline?.coefficients.find((row) => row.term === "ln_income");
+  const modelB = v7.econometric_models?.model_b_expanded?.coefficients.find((row) => row.term === "ln_income");
+  const me = v7.measurement_error;
+
   return (
     <div className="space-y-6">
       <h2 className="font-serif text-3xl text-navy">Findings</h2>
+      <section className="rounded-2xl border-l-4 border-navy bg-white p-5">
+        <p className="text-xs uppercase tracking-[0.18em] text-navy">v7 identification results</p>
+        <h3 className="mt-2 font-serif text-2xl text-navy">What the municipal data can and cannot identify</h3>
+        <ul className="mt-4 list-disc space-y-3 pl-5 leading-7">
+          <li>
+            Early enactment-based Section 3A comparison: the post-2021 multifamily permit coefficient is{" "}
+            {did ? num(did.coef, 3) : "n/a"} (p={did ? pval(did.p_value) : "n/a"}). This does not demonstrate that the law failed.
+            It means this early specification does not detect a statistically significant differential change in multifamily permitting through 2024.
+            January 2021 enactment does not coincide with the staggered 2023–2025 compliance deadlines.
+          </li>
+          <li>
+            Baseline Model A ln(income) is {modelA ? num(modelA.coef, 3) : "n/a"} with HC3 SE {modelA ? num(modelA.hc3_se, 3) : "n/a"} and
+            Conley 30 km SE {modelA ? num(modelA.conley_30km_se, 3) : "n/a"}. Expanded Model B ln(income) is{" "}
+            {modelB ? num(modelB.coef, 3) : "n/a"} with HC3 SE {modelB ? num(modelB.hc3_se, 3) : "n/a"} and Conley 30 km SE{" "}
+            {modelB ? num(modelB.conley_30km_se, 3) : "n/a"}. The two specifications are reported separately.
+          </li>
+          <li>
+            Cross-sectional reliability is {me ? num(me.reliability_ratios.ln_median_household_income_B19013_2024.reliability_ratio, 3) : "n/a"} for
+            B19013 household income and {me ? num(me.reliability_ratios.ln_median_renter_income_2024.reliability_ratio, 3) : "n/a"} for
+            B25119 renter income. Bivariate SIMEX moves the B25119 coefficient from{" "}
+            {me ? num(me.simex_cross_section.naive_coef, 3) : "n/a"} to {me ? num(me.simex_cross_section.extrapolated_zeta_minus_1, 3) : "n/a"},
+            and the B19013 coefficient from {me ? num(me.simex_cross_section_household_income_B19013?.naive_coef, 3) : "n/a"} to{" "}
+            {me ? num(me.simex_cross_section_household_income_B19013?.extrapolated_zeta_minus_1, 3) : "n/a"}.
+          </li>
+        </ul>
+        {event ? (
+          <div className="mt-4">
+            <EventStudyPlot rows={event.coefficients} waldChi2={event.pretrend_wald_chi2} waldP={event.pretrend_wald_p} fStat={event.pretrend_f_stat} fP={event.pretrend_f_p} />
+          </div>
+        ) : null}
+      </section>
       <section className="rounded-2xl border-l-4 border-pine bg-white p-5">
         <p className="text-xs uppercase tracking-[0.18em] text-pine">Observed Massachusetts data</p>
         <h3 className="mt-2 font-serif text-2xl text-navy">What the municipal record shows</h3>

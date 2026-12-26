@@ -1,4 +1,4 @@
-"""Build the v7.0.0 publication suite from verified processed outputs."""
+"""Build the v7.0.1 publication suite from verified processed outputs."""
 
 from __future__ import annotations
 
@@ -130,9 +130,16 @@ def v7_stats(bundle: dict) -> dict:
     econ = bundle["econometric"]
     mbta = bundle["mbta"]
     measurement = bundle["measurement"]
-    hc3 = next(row for row in econ["baseline_ols_coefficients"] if row["term"] == "ln_income")
+    model_a = econ["models"]["model_a_baseline"]
+    model_b = econ["models"]["model_b_expanded"]
+    hc3 = next(row for row in model_a["coefficients"] if row["term"] == "ln_income")
+    hc3_b = next(row for row in model_b["coefficients"] if row["term"] == "ln_income")
     conley = {
-        cutoff: next(row for row in econ["conley"][cutoff]["coefficients"] if row["term"] == "ln_income")
+        cutoff: next(row for row in model_a["conley"][cutoff]["coefficients"] if row["term"] == "ln_income")
+        for cutoff in ("15km", "30km", "50km")
+    }
+    conley_b = {
+        cutoff: next(row for row in model_b["conley"][cutoff]["coefficients"] if row["term"] == "ln_income")
         for cutoff in ("15km", "30km", "50km")
     }
     did = mbta["did"]["section_3a_vs_not__asinh_multifamily"]["coefficient"]
@@ -140,7 +147,14 @@ def v7_stats(bundle: dict) -> dict:
     event = mbta["event_study"]["asinh_multifamily"]
     return {
         "hc3": hc3,
+        "hc3_b": hc3_b,
         "conley": conley,
+        "conley_b": conley_b,
+        "model_a_n": model_a["nobs"],
+        "model_b_n": model_b["nobs"],
+        "lambda_hh": measurement["reliability_ratios"]["ln_median_household_income_B19013_2024"]["reliability_ratio"],
+        "simex_hh_naive": measurement["simex_cross_section_household_income_B19013"]["naive_coef"],
+        "simex_hh_extrap": measurement["simex_cross_section_household_income_B19013"]["extrapolated_zeta_minus_1"],
         "did": did,
         "did_total": did_total,
         "event": event,
@@ -170,7 +184,7 @@ def build_brief(bundle: dict) -> str:
     fd = coef_row(robustness["first_difference_investigation"]["baseline_first_difference"], "d_ln_income")
     mc = sim["monte_carlo"]["price"]
     body = f"""
-<p class="kicker">Massachusetts Housing Economics Lab · Executive Research Brief · v7.0.0</p>
+<p class="kicker">Massachusetts Housing Economics Lab · Executive Research Brief · v7.0.1</p>
 <h1>Rents, multifamily permits, and what municipal data can identify</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
 wilfredassolloh@gmail.com · 26 December 2026</p>
@@ -195,18 +209,21 @@ ACS median gross rent is missing for {h['municipalities_missing_median_rent']} m
 <tr><td>Moran’s I, baseline OLS residuals</td><td>{num(spatial['moran_ols_residuals']['I'], 3)}</td><td>permutation p={spatial['moran_ols_residuals']['p_value_permutation']}</td></tr>
 <tr><td>SAR ρ / SEM λ</td><td>{num(spatial['sar']['rho'], 3)} / {num(spatial['sem']['lambda'], 3)}</td><td>exact log-determinant MLE</td></tr>
 <tr><td>First-difference Δln(income)</td><td>{num(fd['coef'], 3)}</td><td>{ci_text(fd)}; p={pval(fd['p_value'])}</td></tr>
-<tr><td>ln(income), HC3 SE</td><td>{num(v7['hc3']['coef'], 3)}</td><td>HC3 SE {num(v7['hc3']['hc3_se'], 3)}</td></tr>
-<tr><td>ln(income), Conley 30 km SE</td><td>{num(v7['conley']['30km']['coef'], 3)}</td><td>SE {num(v7['conley']['30km']['conley_se'], 3)}; CI [{num(v7['conley']['30km']['ci95_low'], 3)}, {num(v7['conley']['30km']['ci95_high'], 3)}]</td></tr>
-<tr><td>Section 3A DiD, asinh(5+ permits)</td><td>{num(v7['did']['coef'], 3)}</td><td>clustered p={pval(v7['did']['p_value'])}; {v7['n_3a']} vs {v7['n_not']} towns</td></tr>
-<tr><td>ACS reliability, ln(renter income) / first difference</td><td>{num(v7['lambda_income'], 3)} / {num(v7['lambda_fd'], 3)}</td><td>λ = 1 − noise variance / observed variance</td></tr>
+<tr><td>Model A ln(B19013 income), HC3 / Conley 30 km</td><td>{num(v7['hc3']['coef'], 3)}</td><td>HC3 SE {num(v7['hc3']['hc3_se'], 3)}; Conley SE {num(v7['conley']['30km']['conley_se'], 3)}</td></tr>
+<tr><td>Model B expanded ln(B19013 income), HC3 / Conley 30 km</td><td>{num(v7['hc3_b']['coef'], 3)}</td><td>HC3 SE {num(v7['hc3_b']['hc3_se'], 3)}; Conley SE {num(v7['conley_b']['30km']['conley_se'], 3)}</td></tr>
+<tr><td>Early enactment DiD, asinh(5+ permits)</td><td>{num(v7['did']['coef'], 3)}</td><td>clustered p={pval(v7['did']['p_value'])}; {v7['n_3a']} vs {v7['n_not']} towns</td></tr>
+<tr><td>ACS reliability, B19013 / B25119 / first difference</td><td>{num(v7['lambda_hh'], 3)} / {num(v7['lambda_income'], 3)} / {num(v7['lambda_fd'], 3)}</td><td>λ = 1 − noise variance / observed variance</td></tr>
 </tbody>
 </table>
-<p>The Section 3A multifamily permit estimate is statistically indistinguishable from zero. Compliance deadlines
-run from December 2023 to December 2025, and permits can lag zoning, so 2015–2024 permits are an early supply
-indicator rather than a completed-rent outcome. The multifamily event-study pre-trend test has
-F={num(v7['event']['pretrend_f'], 2)} and p={pval(v7['event']['pretrend_p'])}.
-Cross-sectional SIMEX extrapolation moves the naive coefficient from {num(v7['simex_naive'], 3)} to
-{num(v7['simex_extrap'], 3)}. {v7['simex_fd_flag']}</p>
+<p>The post-2021 coefficient of {num(v7['did']['coef'], 3)} does not demonstrate that the law failed. It means this
+early enactment-based specification does not detect a statistically significant differential change in multifamily
+permitting through 2024. January 2021 enactment does not coincide with the staggered 2023–2025 compliance deadlines.
+The multifamily pre-trend Wald χ²(5) is {num(v7['event']['pretrend_wald_chi2'], 3)}
+(p={pval(v7['event']['pretrend_wald_p'])}); the finite-sample F statistic is {num(v7['event']['pretrend_f_stat'], 3)}
+(p={pval(v7['event']['pretrend_f_p'])}).
+Bivariate SIMEX for B25119 renter income moves the naive coefficient from {num(v7['simex_naive'], 3)} to
+{num(v7['simex_extrap'], 3)}. Bivariate SIMEX for B19013 household income moves from
+{num(v7['simex_hh_naive'], 3)} to {num(v7['simex_hh_extrap'], 3)}. {v7['simex_fd_flag']}</p>
 <p>The first-difference income coefficient is imprecise. Within-municipality variance of Δln(income) is
 {num(robustness['first_difference_investigation']['signal_variance_d_ln_income'], 4)}, close to the ACS MOE noise
 approximation {num(robustness['first_difference_investigation']['approx_moe_noise_variance_ln_income'], 4)}.
@@ -260,7 +277,7 @@ These bands describe simulated elasticity uncertainty, not regression confidence
 <a href="{PAPER_PDF}">Main working paper</a> ·
 <a href="{APPENDIX_PDF}">Technical appendix</a> ·
 <a href="{REPO}">GitHub repository</a> ·
-<a href="{RELEASE}">v7.0.0 release</a>
+<a href="{RELEASE}">v7.0.1 release</a>
 </p>
 <p class="small">{DISCLOSURE}</p>
 """
@@ -280,7 +297,7 @@ def build_paper(bundle: dict) -> str:
     ceiling = sim["rent_ceiling_binding"]
     mc = sim["monte_carlo"]
     body = f"""
-<p class="kicker">Massachusetts Housing Economics Lab · Working Paper · v7.0.0</p>
+<p class="kicker">Massachusetts Housing Economics Lab · Working Paper · v7.0.1</p>
 <h1>Municipal rents, multifamily permits, spatial inference, and measurement error in Massachusetts</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
 wilfredassolloh@gmail.com · 26 December 2026</p>
@@ -417,10 +434,15 @@ p75 {money(mc['price']['p75'])}, p95 {money(mc['price']['p95'])}. Convergence ab
 <h2>9A. Spatial-robust inference</h2>
 <p>Primary cross-sectional inference uses Conley (1999) spatial HAC standard errors with a Bartlett kernel
 and municipal centroid distances. For ln(income), the coefficient is {num(v7_stats(bundle)['hc3']['coef'], 3)}.
+Model A uses the original baseline regressors, N={v7_stats(bundle)['model_a_n']}, and overall median household income (B19013).
 HC3 SE is {num(v7_stats(bundle)['hc3']['hc3_se'], 3)}. Conley SEs are
 {num(v7_stats(bundle)['conley']['15km']['conley_se'], 3)} at 15 km,
 {num(v7_stats(bundle)['conley']['30km']['conley_se'], 3)} at 30 km, and
 {num(v7_stats(bundle)['conley']['50km']['conley_se'], 3)} at 50 km.
+Model B adds the expanded Census and TIGER controls, N={v7_stats(bundle)['model_b_n']}. Its ln(income) coefficient is
+{num(v7_stats(bundle)['hc3_b']['coef'], 3)}, with HC3 SE {num(v7_stats(bundle)['hc3_b']['hc3_se'], 3)} and Conley SEs
+{num(v7_stats(bundle)['conley_b']['15km']['conley_se'], 3)}, {num(v7_stats(bundle)['conley_b']['30km']['conley_se'], 3)},
+and {num(v7_stats(bundle)['conley_b']['50km']['conley_se'], 3)}. HC3 from Model A is not compared with Conley from Model B.
 SAR ρ={num(bundle['spatial']['sar']['rho'], 3)} and SEM λ={num(bundle['spatial']['sem']['lambda'], 3)} remain reported
 as spatial-model comparisons.</p>
 <h2>9B. MBTA Communities Act</h2>
@@ -433,20 +455,26 @@ The TWFE DiD for asinh(5+ unit permits), Section 3A versus other towns after 202
 p={pval(v7_stats(bundle)['did']['p_value'])}; Conley 30 km SE {num(v7_stats(bundle)['did']['conley_30km_se'], 3)}).
 The total-permit DiD is {num(v7_stats(bundle)['did_total']['coef'], 3)}
 (p={pval(v7_stats(bundle)['did_total']['p_value'])}).
-The multifamily pre-trend test has F={num(v7_stats(bundle)['event']['pretrend_f'], 2)}
-and p={pval(v7_stats(bundle)['event']['pretrend_p'])}.
+The multifamily pre-trend Wald χ²(5) is {num(v7_stats(bundle)['event']['pretrend_wald_chi2'], 3)}
+(p={pval(v7_stats(bundle)['event']['pretrend_wald_p'])}); the finite-sample F is
+{num(v7_stats(bundle)['event']['pretrend_f_stat'], 3)} (p={pval(v7_stats(bundle)['event']['pretrend_f_p'])}).
+The post-2021 coefficient does not demonstrate that the law failed. It means this early enactment-based
+specification does not detect a statistically significant differential change in multifamily permitting through 2024.
 The 35-mile robustness estimate is
 {num(bundle['mbta']['did']['section_3a_within_35_miles__asinh_multifamily']['coefficient']['coef'], 3)}
 (p={pval(bundle['mbta']['did']['section_3a_within_35_miles__asinh_multifamily']['coefficient']['p_value'])}).
 These early permit results do not show a multifamily supply increase. Deadlines, anticipation, and
 zoning-to-permit lags limit causal interpretation.</p>
 <h2>9C. ACS measurement uncertainty and SIMEX</h2>
-<p>Reliability ratios are {num(v7_stats(bundle)['lambda_income'], 3)} for cross-sectional ln(renter income),
+<p>Reliability ratios are {num(v7_stats(bundle)['lambda_hh'], 3)} for cross-sectional ln(median household income, B19013),
+{num(v7_stats(bundle)['lambda_income'], 3)} for ln(median renter household income, B25119),
 {num(v7_stats(bundle)['lambda_rent'], 3)} for ln(rent), and {num(v7_stats(bundle)['lambda_fd'], 3)} for
-first-differenced ln(renter income). A 1,000-draw MOE propagation, seed 42, has mean coefficient
+first-differenced ln(renter income). The multivariate OLS models use B19013. The bivariate SIMEX regressions
+are separate specifications. A 1,000-draw MOE propagation for the bivariate B25119 regression, seed 42, has mean coefficient
 {num(v7_stats(bundle)['mc_mean'], 3)} and mean attenuation {num(v7_stats(bundle)['mc_attenuation'], 3)}.
-Cook and Stefanski (1994) SIMEX extrapolates the cross-sectional coefficient from
-{num(v7_stats(bundle)['simex_naive'], 3)} to {num(v7_stats(bundle)['simex_extrap'], 3)}.
+Cook and Stefanski (1994) SIMEX extrapolates the bivariate B25119 coefficient from
+{num(v7_stats(bundle)['simex_naive'], 3)} to {num(v7_stats(bundle)['simex_extrap'], 3)}, and the bivariate B19013
+coefficient from {num(v7_stats(bundle)['simex_hh_naive'], 3)} to {num(v7_stats(bundle)['simex_hh_extrap'], 3)}.
 {v7_stats(bundle)['simex_fd_flag']}</p>
 <h2>10. Discussion</h2>
 <p>The cross-sectional association between municipal median rent and median household income is precise in the
@@ -510,7 +538,7 @@ def build_appendix(bundle: dict) -> str:
         for row in spatial["weights"]["fallback_links"]
     )
     body = f"""
-<p class="kicker">Massachusetts Housing Economics Lab · Technical Appendix · v7.0.0</p>
+<p class="kicker">Massachusetts Housing Economics Lab · Technical Appendix · v7.0.1</p>
 <h1>Technical appendix</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
 wilfredassolloh@gmail.com · 26 December 2026</p>
@@ -591,9 +619,14 @@ Archive copy used for retrieval: {bundle['mbta_classes']['classification']['sour
 <h2>I. Conley kernel</h2>
 <p>The Bartlett weight is 1 − d/c when distance d is below cutoff c, and 0 otherwise. The own-observation weight is 1.
 Distances are Haversine kilometers between municipal centroids. Positive-definiteness:
-15 km {bundle['econometric']['conley']['15km']['positive_definite']},
-30 km {bundle['econometric']['conley']['30km']['positive_definite']},
-50 km {bundle['econometric']['conley']['50km']['positive_definite']}.</p>
+Model A 15/30/50 km:
+{bundle['econometric']['models']['model_a_baseline']['conley']['15km']['positive_definite']}/
+{bundle['econometric']['models']['model_a_baseline']['conley']['30km']['positive_definite']}/
+{bundle['econometric']['models']['model_a_baseline']['conley']['50km']['positive_definite']}.
+Model B 15/30/50 km:
+{bundle['econometric']['models']['model_b_expanded']['conley']['15km']['positive_definite']}/
+{bundle['econometric']['models']['model_b_expanded']['conley']['30km']['positive_definite']}/
+{bundle['econometric']['models']['model_b_expanded']['conley']['50km']['positive_definite']}.</p>
 <h2>J. Reliability and SIMEX</h2>
 <table><thead><tr><th>Series</th><th>Reliability ratio</th><th>N</th></tr></thead><tbody>
 {''.join(f"<tr><td>{name}</td><td>{num(row['reliability_ratio'], 3)}</td><td>{row['n']}</td></tr>" for name, row in bundle['measurement']['reliability_ratios'].items())}
@@ -683,7 +716,7 @@ def build_brief_docx(bundle: dict, dest: Path) -> None:
     section.top_margin = Inches(0.7)
     section.bottom_margin = Inches(0.7)
     add_p(doc, "Massachusetts Housing Economics Lab", bold=True, size=12, center=True)
-    add_p(doc, "Executive Research Brief, v7.0.0", bold=True, size=14, center=True)
+    add_p(doc, "Executive Research Brief, v7.0.1", bold=True, size=14, center=True)
     add_p(doc, "Wilfred Assolloh, Bunker Hill Community College", center=True)
     add_p(doc, "wilfredassolloh@gmail.com", center=True)
     add_p(
@@ -724,7 +757,7 @@ def build_paper_docx(bundle: dict, dest: Path) -> None:
     add_p(doc, "Massachusetts Housing Economics Lab", bold=True, size=12, center=True)
     add_p(doc, "Municipal rents, income, spatial association, and permitted supply in Massachusetts", bold=True, size=14, center=True)
     add_p(doc, "Wilfred Assolloh, Bunker Hill Community College", center=True)
-    add_p(doc, "Working Paper, v7.0.0", bold=True, size=12, center=True)
+    add_p(doc, "Working Paper, v7.0.1", bold=True, size=12, center=True)
     add_p(
         doc,
         f"ACS 2024 statewide median gross rent is {money(h['state_median_gross_rent'])}. "
@@ -750,7 +783,7 @@ def build_appendix_docx(bundle: dict, dest: Path) -> None:
     sim = bundle["simulator"]
     doc = Document()
     add_p(doc, "Massachusetts Housing Economics Lab", bold=True, size=12, center=True)
-    add_p(doc, "Technical Appendix, v7.0.0", bold=True, size=14, center=True)
+    add_p(doc, "Technical Appendix, v7.0.1", bold=True, size=14, center=True)
     add_p(doc, "Wilfred Assolloh, Bunker Hill Community College", center=True)
     add_p(doc, f"Missing median gross rent municipalities: {audit['n_missing_median_gross_rent']}.")
     add_table(
@@ -802,7 +835,7 @@ def main() -> None:
     build_paper_docx(bundle, OUT / "main_working_paper.docx")
     build_appendix_docx(bundle, OUT / "technical_appendix.docx")
 
-    meta = {"generated": "2026-12-26", "version": "7.0.0", "documents": {}}
+    meta = {"generated": "2026-12-26", "version": "7.0.1", "documents": {}}
     for name in docs:
         pdf = OUT / f"{name}.pdf"
         docx = OUT / f"{name}.docx"

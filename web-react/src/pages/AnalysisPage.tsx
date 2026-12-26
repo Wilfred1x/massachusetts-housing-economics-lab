@@ -9,6 +9,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
+import { EventStudyPlot } from "../components/EventStudyPlot";
 import { num, pct, pval } from "../lib/format";
 import type { LabBundle } from "../lib/types";
 
@@ -179,22 +180,27 @@ export default function AnalysisPage({ lab }: { lab: LabBundle }) {
 
 function V7Study({ lab }: { lab: LabBundle }) {
   const analysis = lab.analysis as {
-    conley?: Record<string, { coefficients: { term: string; conley_se: number; ci95_low: number; ci95_high: number }[] }>;
+    econometric_models?: Record<string, { nobs: number; r_squared: number; note: string; coefficients: { term: string; coef: number; hc3_se: number; conley_30km_se: number }[]; conley: Record<string, { coefficients: { term: string; conley_se: number }[] }> }>;
     mbta_policy_study?: {
       did: Record<string, { coefficient: { coef: number; cluster_se: number; p_value: number; conley_30km_se: number }; motivation: string; nobs: number }>;
-      event_study: Record<string, { pretrend_f: number; pretrend_p: number; coefficients: { year: number; coef: number; ci95_low: number; ci95_high: number }[] }>;
+      event_study: Record<string, { pretrend_wald_chi2: number; pretrend_wald_p: number; pretrend_f_stat: number; pretrend_f_p: number; coefficients: { year: number; coef: number; ci95_low: number; ci95_high: number; base?: boolean }[] }>;
       identification_limits: string[];
     };
     measurement_error?: {
       reliability_ratios: Record<string, { reliability_ratio: number }>;
-      simex_cross_section: { naive_coef: number; extrapolated_zeta_minus_1: number; zeta: number[]; mean_coef: number[] };
+      simex_cross_section: { naive_coef: number; extrapolated_zeta_minus_1: number; zeta: number[]; mean_coef: number[]; income_measure?: string; regression?: string };
+      simex_cross_section_household_income_B19013?: { naive_coef: number; extrapolated_zeta_minus_1: number };
       simex_first_difference: { flag: string; extrapolated_zeta_minus_1: number };
       monte_carlo: { mean_coef: number; mean_attenuation: number; p025: number; p975: number };
+      income_measure_note?: string;
     };
   };
   const did = analysis.mbta_policy_study?.did.section_3a_vs_not__asinh_multifamily;
   const event = analysis.mbta_policy_study?.event_study.asinh_multifamily;
-  const conley = analysis.conley?.["30km"]?.coefficients.find((row) => row.term === "ln_income");
+  const modelA = analysis.econometric_models?.model_a_baseline;
+  const modelB = analysis.econometric_models?.model_b_expanded;
+  const incomeA = modelA?.coefficients.find((row) => row.term === "ln_income");
+  const incomeB = modelB?.coefficients.find((row) => row.term === "ln_income");
   const me = analysis.measurement_error;
   if (!did || !event || !me) return null;
   return (
@@ -202,26 +208,21 @@ function V7Study({ lab }: { lab: LabBundle }) {
       <article className="rounded-2xl border border-mist bg-white p-4">
         <h3 className="font-serif text-xl text-navy">Conley spatial standard errors</h3>
         <p className="mt-2 text-sm">Motivation: residual Moran’s I remains positive, so HC3 alone is not the primary cross-sectional inference.</p>
-        <p className="mt-2 text-sm">ln(income) Conley 30 km SE {conley ? conley.conley_se.toFixed(3) : "n/a"}; 95% CI [{conley ? conley.ci95_low.toFixed(3) : "n/a"}, {conley ? conley.ci95_high.toFixed(3) : "n/a"}].</p>
+        <p className="mt-2 text-sm">Model A baseline, N={modelA?.nobs}, R²={modelA?.r_squared.toFixed(3)}: ln(income)={incomeA?.coef.toFixed(3)}, HC3 SE {incomeA?.hc3_se.toFixed(3)}, Conley 30 km SE {incomeA?.conley_30km_se.toFixed(3)}. Income is ACS table B19013.</p>
+        <p className="mt-2 text-sm">Model B expanded controls, N={modelB?.nobs}, R²={modelB?.r_squared.toFixed(3)}: ln(income)={incomeB?.coef.toFixed(3)}, HC3 SE {incomeB?.hc3_se.toFixed(3)}, Conley 30 km SE {incomeB?.conley_30km_se.toFixed(3)}. These standard errors are not interchangeable with Model A.</p>
       </article>
       <article className="rounded-2xl border border-mist bg-white p-4">
-        <h3 className="font-serif text-xl text-navy">MBTA Communities Act permit study</h3>
+        <h3 className="font-serif text-xl text-navy">MBTA Communities Act early enactment study</h3>
         <p className="mt-2 text-sm">{did.motivation}</p>
         <p className="mt-2 text-sm">
-          TWFE DiD on asinh(5+ unit permits): {did.coefficient.coef.toFixed(3)} (clustered SE {did.coefficient.cluster_se.toFixed(3)},
+          Early enactment-based DiD on asinh(5+ unit permits): {did.coefficient.coef.toFixed(3)} (clustered SE {did.coefficient.cluster_se.toFixed(3)},
           p={did.coefficient.p_value.toFixed(3)}; Conley 30 km SE {did.coefficient.conley_30km_se.toFixed(3)}; N={did.nobs}).
+          This post-2021 coefficient does not demonstrate that the law failed. It means this early enactment-based specification
+          does not detect a statistically significant differential change in multifamily permitting through 2024.
         </p>
-        <p className="mt-2 text-sm">Pre-trend joint test: F={event.pretrend_f.toFixed(2)}, p={event.pretrend_p.toFixed(3)}.</p>
-        <div className="mt-3 h-64">
-          <ResponsiveContainer>
-            <ScatterChart>
-              <CartesianGrid />
-              <XAxis dataKey="year" type="number" label={{ value: "Year", position: "insideBottom", offset: -2 }} />
-              <YAxis dataKey="coef" label={{ value: "Event-study coefficient (asinh units)", angle: -90, position: "insideLeft" }} />
-              <Tooltip />
-              <Scatter data={event.coefficients} fill="#1b3348" />
-            </ScatterChart>
-          </ResponsiveContainer>
+        <p className="mt-2 text-sm">Pre-trend Wald χ²(5)={event.pretrend_wald_chi2.toFixed(3)}, p={event.pretrend_wald_p.toFixed(3)}; finite-sample F={event.pretrend_f_stat.toFixed(3)}, p={event.pretrend_f_p.toFixed(3)}.</p>
+        <div className="mt-3">
+          <EventStudyPlot rows={event.coefficients} waldChi2={event.pretrend_wald_chi2} waldP={event.pretrend_wald_p} fStat={event.pretrend_f_stat} fP={event.pretrend_f_p} />
         </div>
         <ul className="mt-3 list-disc pl-5 text-sm">
           {(analysis.mbta_policy_study?.identification_limits ?? []).map((item) => <li key={item}>{item}</li>)}
@@ -230,13 +231,18 @@ function V7Study({ lab }: { lab: LabBundle }) {
       <article className="rounded-2xl border border-mist bg-white p-4">
         <h3 className="font-serif text-xl text-navy">ACS measurement error and SIMEX</h3>
         <p className="mt-2 text-sm">
-          Reliability ratios: ln(renter income) {me.reliability_ratios.ln_median_renter_income_2024.reliability_ratio.toFixed(3)};
+          {me.income_measure_note}
+          Reliability ratios: ln(median household income, B19013) {me.reliability_ratios.ln_median_household_income_B19013_2024.reliability_ratio.toFixed(3)};
+          ln(median renter household income, B25119) {me.reliability_ratios.ln_median_renter_income_2024.reliability_ratio.toFixed(3)};
           ln(rent) {me.reliability_ratios.ln_median_gross_rent_2024.reliability_ratio.toFixed(3)};
           Δln(renter income) {me.reliability_ratios.delta_ln_median_renter_income.reliability_ratio.toFixed(3)}.
         </p>
         <p className="mt-2 text-sm">
-          Cross-sectional SIMEX extrapolation to ζ=−1: {me.simex_cross_section.extrapolated_zeta_minus_1.toFixed(3)}
-          from naive {me.simex_cross_section.naive_coef.toFixed(3)}. {me.simex_first_difference.flag}
+          Bivariate SIMEX for B25119 renter income, extrapolation to ζ=−1: {me.simex_cross_section.extrapolated_zeta_minus_1.toFixed(3)}
+          from naive {me.simex_cross_section.naive_coef.toFixed(3)}.
+          Bivariate SIMEX for B19013 household income: {me.simex_cross_section_household_income_B19013?.extrapolated_zeta_minus_1.toFixed(3)}
+          from naive {me.simex_cross_section_household_income_B19013?.naive_coef.toFixed(3)}.
+          {me.simex_first_difference.flag}
         </p>
         <div className="mt-3 h-56">
           <ResponsiveContainer>

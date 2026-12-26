@@ -8,34 +8,851 @@
     "first_difference": "Tests whether within-municipality income changes line up with rent changes after ACS measurement noise.",
     "mbta_did": "Tests whether Section 3A communities changed permitted multifamily supply relative to other municipalities after enactment."
   },
+  "models": {
+    "model_a_baseline": {
+      "note": "Original baseline multivariate log-log OLS. Income is overall median household income, ACS table B19013.",
+      "regressors": [
+        "const",
+        "ln_income",
+        "rental_vacancy_rate",
+        "permits_per_1k_units_2024",
+        "renter_share",
+        "ln_population"
+      ],
+      "nobs": 333,
+      "r_squared": 0.4133153269892752,
+      "coefficients": [
+        {
+          "term": "const",
+          "coef": 0.3035927345661847,
+          "hc3_se": 0.61788617152805,
+          "hc3_ci95_low": -0.9074419081741316,
+          "hc3_ci95_high": 1.5146273773065009,
+          "conley_30km_se": 0.7357566259173962,
+          "conley_30km_ci95_low": -1.138490252231912,
+          "conley_30km_ci95_high": 1.7456757213642813
+        },
+        {
+          "term": "ln_income",
+          "coef": 0.5544328254605019,
+          "hc3_se": 0.056305230196906454,
+          "hc3_ci95_low": 0.4440766021333281,
+          "hc3_ci95_high": 0.6647890487876756,
+          "conley_30km_se": 0.06731107210965419,
+          "conley_30km_ci95_low": 0.42250312412557967,
+          "conley_30km_ci95_high": 0.6863625267954241
+        },
+        {
+          "term": "rental_vacancy_rate",
+          "coef": -0.14240668440005136,
+          "hc3_se": 0.4885606733439181,
+          "hc3_ci95_low": -1.099968008416769,
+          "hc3_ci95_high": 0.8151546396166662,
+          "conley_30km_se": 0.31665994363993766,
+          "conley_30km_ci95_low": -0.7630601739343291,
+          "conley_30km_ci95_high": 0.47824680513422646
+        },
+        {
+          "term": "permits_per_1k_units_2024",
+          "coef": -0.0008583801065927245,
+          "hc3_se": 0.0014654603923071833,
+          "hc3_ci95_low": -0.003730629696284742,
+          "hc3_ci95_high": 0.0020138694830992934,
+          "conley_30km_se": 0.0012359449025879266,
+          "conley_30km_ci95_low": -0.0032808321156650604,
+          "conley_30km_ci95_high": 0.0015640719024796117
+        },
+        {
+          "term": "renter_share",
+          "coef": 0.4991386370027506,
+          "hc3_se": 0.14366625475044056,
+          "hc3_ci95_low": 0.2175579518981306,
+          "hc3_ci95_high": 0.7807193221073705,
+          "conley_30km_se": 0.20868332741475387,
+          "conley_30km_ci95_low": 0.09011931526983297,
+          "conley_30km_ci95_high": 0.9081579587356682
+        },
+        {
+          "term": "ln_population",
+          "coef": 0.053155852936310144,
+          "hc3_se": 0.015920306820399667,
+          "hc3_ci95_low": 0.021952624945499415,
+          "hc3_ci95_high": 0.08435908092712087,
+          "conley_30km_se": 0.015910668494611604,
+          "conley_30km_ci95_low": 0.0219709426868714,
+          "conley_30km_ci95_high": 0.08434076318574889
+        }
+      ],
+      "conley": {
+        "15km": {
+          "cutoff_km": 15.0,
+          "kernel": "Bartlett",
+          "coefficients": [
+            {
+              "term": "const",
+              "coef": 0.3035927345661847,
+              "conley_se": 0.652870813827075,
+              "ci95_low": -0.9760340605348823,
+              "ci95_high": 1.5832195296672515
+            },
+            {
+              "term": "ln_income",
+              "coef": 0.5544328254605019,
+              "conley_se": 0.059620479481230934,
+              "ci95_low": 0.43757668567728925,
+              "ci95_high": 0.6712889652437145
+            },
+            {
+              "term": "rental_vacancy_rate",
+              "coef": -0.14240668440005136,
+              "conley_se": 0.3600484032952454,
+              "ci95_low": -0.8481015548587323,
+              "ci95_high": 0.5632881860586296
+            },
+            {
+              "term": "permits_per_1k_units_2024",
+              "coef": -0.0008583801065927245,
+              "conley_se": 0.0012067881008132274,
+              "ci95_low": -0.00322368478418665,
+              "ci95_high": 0.0015069245710012014
+            },
+            {
+              "term": "renter_share",
+              "coef": 0.4991386370027506,
+              "conley_se": 0.17398271764818402,
+              "ci95_low": 0.1581325104123099,
+              "ci95_high": 0.8401447635931912
+            },
+            {
+              "term": "ln_population",
+              "coef": 0.053155852936310144,
+              "conley_se": 0.016256808023581856,
+              "ci95_low": 0.021292509210089704,
+              "ci95_high": 0.08501919666253058
+            }
+          ],
+          "min_eigenvalue": 7.396833971417916e-07,
+          "positive_definite": true
+        },
+        "30km": {
+          "cutoff_km": 30.0,
+          "kernel": "Bartlett",
+          "coefficients": [
+            {
+              "term": "const",
+              "coef": 0.3035927345661847,
+              "conley_se": 0.7357566259173962,
+              "ci95_low": -1.138490252231912,
+              "ci95_high": 1.7456757213642813
+            },
+            {
+              "term": "ln_income",
+              "coef": 0.5544328254605019,
+              "conley_se": 0.06731107210965419,
+              "ci95_low": 0.42250312412557967,
+              "ci95_high": 0.6863625267954241
+            },
+            {
+              "term": "rental_vacancy_rate",
+              "coef": -0.14240668440005136,
+              "conley_se": 0.31665994363993766,
+              "ci95_low": -0.7630601739343291,
+              "ci95_high": 0.47824680513422646
+            },
+            {
+              "term": "permits_per_1k_units_2024",
+              "coef": -0.0008583801065927245,
+              "conley_se": 0.0012359449025879266,
+              "ci95_low": -0.0032808321156650604,
+              "ci95_high": 0.0015640719024796117
+            },
+            {
+              "term": "renter_share",
+              "coef": 0.4991386370027506,
+              "conley_se": 0.20868332741475387,
+              "ci95_low": 0.09011931526983297,
+              "ci95_high": 0.9081579587356682
+            },
+            {
+              "term": "ln_population",
+              "coef": 0.053155852936310144,
+              "conley_se": 0.015910668494611604,
+              "ci95_low": 0.0219709426868714,
+              "ci95_high": 0.08434076318574889
+            }
+          ],
+          "min_eigenvalue": 8.285782036958975e-07,
+          "positive_definite": true
+        },
+        "50km": {
+          "cutoff_km": 50.0,
+          "kernel": "Bartlett",
+          "coefficients": [
+            {
+              "term": "const",
+              "coef": 0.3035927345661847,
+              "conley_se": 0.7677873951507399,
+              "ci95_low": -1.2012705599292655,
+              "ci95_high": 1.8084560290616347
+            },
+            {
+              "term": "ln_income",
+              "coef": 0.5544328254605019,
+              "conley_se": 0.06935558436522384,
+              "ci95_low": 0.41849588010466315,
+              "ci95_high": 0.6903697708163405
+            },
+            {
+              "term": "rental_vacancy_rate",
+              "coef": -0.14240668440005136,
+              "conley_se": 0.32245609104888073,
+              "ci95_low": -0.7744206228558576,
+              "ci95_high": 0.4896072540557549
+            },
+            {
+              "term": "permits_per_1k_units_2024",
+              "coef": -0.0008583801065927245,
+              "conley_se": 0.0013559385579487396,
+              "ci95_low": -0.003516019680172254,
+              "ci95_high": 0.0017992594669868052
+            },
+            {
+              "term": "renter_share",
+              "coef": 0.4991386370027506,
+              "conley_se": 0.2321334090882347,
+              "ci95_low": 0.04415715518981056,
+              "ci95_high": 0.9541201188156906
+            },
+            {
+              "term": "ln_population",
+              "coef": 0.053155852936310144,
+              "conley_se": 0.015485242108905086,
+              "ci95_low": 0.022804778402856177,
+              "ci95_high": 0.08350692746976411
+            }
+          ],
+          "min_eigenvalue": 9.169222233050158e-07,
+          "positive_definite": true
+        }
+      },
+      "income_measure": "median household income, ACS table B19013",
+      "regression": "multivariate log-log OLS"
+    },
+    "model_b_expanded": {
+      "note": "Expanded multivariate log-log OLS with education, density, distance to Boston, housing age, and unemployment. Income is overall median household income, ACS table B19013.",
+      "regressors": [
+        "const",
+        "ln_income",
+        "rental_vacancy_rate",
+        "permits_per_1k_beginning_stock",
+        "renter_share",
+        "ln_population",
+        "bachelors_or_higher_share",
+        "ln_density",
+        "distance_to_boston_miles",
+        "housing_age_2024",
+        "unemployment_rate"
+      ],
+      "nobs": 333,
+      "r_squared": 0.4779388328997912,
+      "coefficients": [
+        {
+          "term": "const",
+          "coef": 6.005126622234642,
+          "hc3_se": 1.2680276975187035,
+          "hc3_ci95_low": 3.519838003698734,
+          "hc3_ci95_high": 8.49041524077055,
+          "conley_30km_se": 1.1488699265282811,
+          "conley_30km_ci95_low": 3.7533415662392113,
+          "conley_30km_ci95_high": 8.256911678230074
+        },
+        {
+          "term": "ln_income",
+          "coef": 0.0876234226051319,
+          "hc3_se": 0.10701852143008746,
+          "hc3_ci95_low": -0.12212902507656748,
+          "hc3_ci95_high": 0.29737587028683127,
+          "conley_30km_se": 0.09723903963478112,
+          "conley_30km_ci95_low": -0.10296509507903909,
+          "conley_30km_ci95_high": 0.27821194028930285
+        },
+        {
+          "term": "rental_vacancy_rate",
+          "coef": -0.3440924579208977,
+          "hc3_se": 0.370154509237117,
+          "hc3_ci95_low": -1.0695819647407458,
+          "hc3_ci95_high": 0.38139704889895043,
+          "conley_30km_se": 0.2857922931772053,
+          "conley_30km_ci95_low": -0.90424535254822,
+          "conley_30km_ci95_high": 0.2160604367064246
+        },
+        {
+          "term": "permits_per_1k_beginning_stock",
+          "coef": 0.000514124698581657,
+          "hc3_se": 0.0005458872791300261,
+          "hc3_ci95_low": -0.0005557947081317576,
+          "hc3_ci95_high": 0.0015840441052950714,
+          "conley_30km_se": 0.00039593497014714195,
+          "conley_30km_ci95_low": -0.0002619078429067413,
+          "conley_30km_ci95_high": 0.001290157240070055
+        },
+        {
+          "term": "renter_share",
+          "coef": 0.23216594317965591,
+          "hc3_se": 0.15973491460248912,
+          "hc3_ci95_low": -0.08090873651480393,
+          "hc3_ci95_high": 0.5452406228741158,
+          "conley_30km_se": 0.17865990837166018,
+          "conley_30km_ci95_low": -0.11800747722879804,
+          "conley_30km_ci95_high": 0.5823393635881099
+        },
+        {
+          "term": "ln_population",
+          "coef": -0.003084703690192093,
+          "hc3_se": 0.025911065679538593,
+          "hc3_ci95_low": -0.0538694592231396,
+          "hc3_ci95_high": 0.047700051842755414,
+          "conley_30km_se": 0.027306791446911304,
+          "conley_30km_ci95_low": -0.056606014926138246,
+          "conley_30km_ci95_high": 0.05043660754575406
+        },
+        {
+          "term": "bachelors_or_higher_share",
+          "coef": 0.6170616458545592,
+          "hc3_se": 0.11407320894046825,
+          "hc3_ci95_low": 0.393482264730329,
+          "hc3_ci95_high": 0.8406410269787895,
+          "conley_30km_se": 0.11011985062507529,
+          "conley_30km_ci95_low": 0.4012267386294117,
+          "conley_30km_ci95_high": 0.8328965530797068
+        },
+        {
+          "term": "ln_density",
+          "coef": 0.04877071280347379,
+          "hc3_se": 0.02957263591198302,
+          "hc3_ci95_low": -0.009190588511928749,
+          "hc3_ci95_high": 0.10673201411887633,
+          "conley_30km_se": 0.0295576768668109,
+          "conley_30km_ci95_low": -0.009162333855475574,
+          "conley_30km_ci95_high": 0.10670375946242315
+        },
+        {
+          "term": "distance_to_boston_miles",
+          "coef": -0.0021799590436057874,
+          "hc3_se": 0.0008622497178863159,
+          "hc3_ci95_low": -0.0038699374363427887,
+          "hc3_ci95_high": -0.0004899806508687863,
+          "conley_30km_se": 0.0008288206501568303,
+          "conley_30km_ci95_low": -0.003804447517913175,
+          "conley_30km_ci95_high": -0.0005554705692984
+        },
+        {
+          "term": "housing_age_2024",
+          "coef": -0.003376757331451236,
+          "hc3_se": 0.0014116407101349181,
+          "hc3_ci95_low": -0.0061435222824262215,
+          "hc3_ci95_high": -0.0006099923804762505,
+          "conley_30km_se": 0.0012727880449009841,
+          "conley_30km_ci95_low": -0.005871421899457165,
+          "conley_30km_ci95_high": -0.0008820927634453071
+        },
+        {
+          "term": "unemployment_rate",
+          "coef": -0.30280215858976783,
+          "hc3_se": 0.8298724879750721,
+          "hc3_ci95_low": -1.9293223467815581,
+          "hc3_ci95_high": 1.3237180296020226,
+          "conley_30km_se": 0.6464953860112458,
+          "conley_30km_ci95_low": -1.5699331151718094,
+          "conley_30km_ci95_high": 0.9643287979922739
+        }
+      ],
+      "conley": {
+        "15km": {
+          "cutoff_km": 15.0,
+          "kernel": "Bartlett",
+          "coefficients": [
+            {
+              "term": "const",
+              "coef": 6.005126622234642,
+              "conley_se": 1.1666778590274547,
+              "ci95_low": 3.718438018540831,
+              "ci95_high": 8.291815225928453
+            },
+            {
+              "term": "ln_income",
+              "coef": 0.0876234226051319,
+              "conley_se": 0.0990891442734638,
+              "ci95_low": -0.10659130017085713,
+              "ci95_high": 0.28183814538112095
+            },
+            {
+              "term": "rental_vacancy_rate",
+              "coef": -0.3440924579208977,
+              "conley_se": 0.29596155204171315,
+              "ci95_low": -0.9241770999226555,
+              "ci95_high": 0.2359921840808601
+            },
+            {
+              "term": "permits_per_1k_beginning_stock",
+              "coef": 0.000514124698581657,
+              "conley_se": 0.0003866173183371437,
+              "ci95_low": -0.0002436452453591447,
+              "ci95_high": 0.0012718946425224586
+            },
+            {
+              "term": "renter_share",
+              "coef": 0.23216594317965591,
+              "conley_se": 0.16847121616018468,
+              "ci95_low": -0.09803764049430605,
+              "ci95_high": 0.5623695268536179
+            },
+            {
+              "term": "ln_population",
+              "coef": -0.003084703690192093,
+              "conley_se": 0.027101752727546474,
+              "ci95_low": -0.05620413903618318,
+              "ci95_high": 0.050034731655799
+            },
+            {
+              "term": "bachelors_or_higher_share",
+              "coef": 0.6170616458545592,
+              "conley_se": 0.11109133361474796,
+              "ci95_low": 0.39932263196965323,
+              "ci95_high": 0.8348006597394653
+            },
+            {
+              "term": "ln_density",
+              "coef": 0.04877071280347379,
+              "conley_se": 0.029907996141290215,
+              "ci95_low": -0.009848959633455029,
+              "ci95_high": 0.1073903852404026
+            },
+            {
+              "term": "distance_to_boston_miles",
+              "coef": -0.0021799590436057874,
+              "conley_se": 0.0008250136828151967,
+              "ci95_low": -0.003796985861923573,
+              "ci95_high": -0.0005629322252880017
+            },
+            {
+              "term": "housing_age_2024",
+              "coef": -0.003376757331451236,
+              "conley_se": 0.0014272515239239435,
+              "ci95_low": -0.006174170318342165,
+              "ci95_high": -0.0005793443445603068
+            },
+            {
+              "term": "unemployment_rate",
+              "coef": -0.30280215858976783,
+              "conley_se": 0.6959340138793425,
+              "ci95_low": -1.666832825793279,
+              "ci95_high": 1.0612285086137434
+            }
+          ],
+          "min_eigenvalue": 2.094965246798624e-08,
+          "positive_definite": true
+        },
+        "30km": {
+          "cutoff_km": 30.0,
+          "kernel": "Bartlett",
+          "coefficients": [
+            {
+              "term": "const",
+              "coef": 6.005126622234642,
+              "conley_se": 1.1488699265282811,
+              "ci95_low": 3.7533415662392113,
+              "ci95_high": 8.256911678230074
+            },
+            {
+              "term": "ln_income",
+              "coef": 0.0876234226051319,
+              "conley_se": 0.09723903963478112,
+              "ci95_low": -0.10296509507903909,
+              "ci95_high": 0.27821194028930285
+            },
+            {
+              "term": "rental_vacancy_rate",
+              "coef": -0.3440924579208977,
+              "conley_se": 0.2857922931772053,
+              "ci95_low": -0.90424535254822,
+              "ci95_high": 0.2160604367064246
+            },
+            {
+              "term": "permits_per_1k_beginning_stock",
+              "coef": 0.000514124698581657,
+              "conley_se": 0.00039593497014714195,
+              "ci95_low": -0.0002619078429067413,
+              "ci95_high": 0.001290157240070055
+            },
+            {
+              "term": "renter_share",
+              "coef": 0.23216594317965591,
+              "conley_se": 0.17865990837166018,
+              "ci95_low": -0.11800747722879804,
+              "ci95_high": 0.5823393635881099
+            },
+            {
+              "term": "ln_population",
+              "coef": -0.003084703690192093,
+              "conley_se": 0.027306791446911304,
+              "ci95_low": -0.056606014926138246,
+              "ci95_high": 0.05043660754575406
+            },
+            {
+              "term": "bachelors_or_higher_share",
+              "coef": 0.6170616458545592,
+              "conley_se": 0.11011985062507529,
+              "ci95_low": 0.4012267386294117,
+              "ci95_high": 0.8328965530797068
+            },
+            {
+              "term": "ln_density",
+              "coef": 0.04877071280347379,
+              "conley_se": 0.0295576768668109,
+              "ci95_low": -0.009162333855475574,
+              "ci95_high": 0.10670375946242315
+            },
+            {
+              "term": "distance_to_boston_miles",
+              "coef": -0.0021799590436057874,
+              "conley_se": 0.0008288206501568303,
+              "ci95_low": -0.003804447517913175,
+              "ci95_high": -0.0005554705692984
+            },
+            {
+              "term": "housing_age_2024",
+              "coef": -0.003376757331451236,
+              "conley_se": 0.0012727880449009841,
+              "ci95_low": -0.005871421899457165,
+              "ci95_high": -0.0008820927634453071
+            },
+            {
+              "term": "unemployment_rate",
+              "coef": -0.30280215858976783,
+              "conley_se": 0.6464953860112458,
+              "ci95_low": -1.5699331151718094,
+              "ci95_high": 0.9643287979922739
+            }
+          ],
+          "min_eigenvalue": 2.5463229911137322e-08,
+          "positive_definite": true
+        },
+        "50km": {
+          "cutoff_km": 50.0,
+          "kernel": "Bartlett",
+          "coefficients": [
+            {
+              "term": "const",
+              "coef": 6.005126622234642,
+              "conley_se": 1.063985757678591,
+              "ci95_low": 3.919714537184604,
+              "ci95_high": 8.090538707284681
+            },
+            {
+              "term": "ln_income",
+              "coef": 0.0876234226051319,
+              "conley_se": 0.09011908734891033,
+              "ci95_low": -0.08900998859873235,
+              "ci95_high": 0.2642568338089961
+            },
+            {
+              "term": "rental_vacancy_rate",
+              "coef": -0.3440924579208977,
+              "conley_se": 0.2955750527959976,
+              "ci95_low": -0.923419561401053,
+              "ci95_high": 0.23523464555925755
+            },
+            {
+              "term": "permits_per_1k_beginning_stock",
+              "coef": 0.000514124698581657,
+              "conley_se": 0.00039081990824834935,
+              "ci95_low": -0.00025188232158510776,
+              "ci95_high": 0.0012801317187484218
+            },
+            {
+              "term": "renter_share",
+              "coef": 0.23216594317965591,
+              "conley_se": 0.19061533453302648,
+              "ci95_low": -0.14144011250507596,
+              "ci95_high": 0.6057719988643878
+            },
+            {
+              "term": "ln_population",
+              "coef": -0.003084703690192093,
+              "conley_se": 0.02767540967609763,
+              "ci95_low": -0.05732850665534345,
+              "ci95_high": 0.05115909927495926
+            },
+            {
+              "term": "bachelors_or_higher_share",
+              "coef": 0.6170616458545592,
+              "conley_se": 0.11591873359038889,
+              "ci95_low": 0.389860928017397,
+              "ci95_high": 0.8442623636917215
+            },
+            {
+              "term": "ln_density",
+              "coef": 0.04877071280347379,
+              "conley_se": 0.029893333590784565,
+              "ci95_low": -0.009820221034463956,
+              "ci95_high": 0.10736164664141154
+            },
+            {
+              "term": "distance_to_boston_miles",
+              "coef": -0.0021799590436057874,
+              "conley_se": 0.0007874722951821674,
+              "ci95_low": -0.0037234047421628356,
+              "ci95_high": -0.0006365133450487392
+            },
+            {
+              "term": "housing_age_2024",
+              "coef": -0.003376757331451236,
+              "conley_se": 0.0011156919894465603,
+              "ci95_low": -0.005563513630766494,
+              "ci95_high": -0.001190001032135978
+            },
+            {
+              "term": "unemployment_rate",
+              "coef": -0.30280215858976783,
+              "conley_se": 0.6168257355454188,
+              "ci95_low": -1.5117806002587886,
+              "ci95_high": 0.906176283079253
+            }
+          ],
+          "min_eigenvalue": 2.4330813877268038e-08,
+          "positive_definite": true
+        }
+      },
+      "income_measure": "median household income, ACS table B19013",
+      "regression": "multivariate log-log OLS"
+    },
+    "model_v7_reduced": {
+      "note": "Reduced v7 multivariate log-log OLS with income, vacancy, and population only. This is not the expanded-controls specification.",
+      "regressors": [
+        "const",
+        "ln_income",
+        "rental_vacancy_rate",
+        "ln_population"
+      ],
+      "nobs": 333,
+      "r_squared": 0.39151710552926977,
+      "coefficients": [
+        {
+          "term": "const",
+          "coef": 1.2765590798544926,
+          "hc3_se": 0.5211601081618391,
+          "hc3_ci95_low": 0.25510403767828893,
+          "hc3_ci95_high": 2.298014122030696,
+          "conley_30km_se": 0.5397480826167119,
+          "conley_30km_ci95_low": 0.2186528379257373,
+          "conley_30km_ci95_high": 2.334465321783248
+        },
+        {
+          "term": "ln_income",
+          "coef": 0.45172817752991495,
+          "hc3_se": 0.044807935377272484,
+          "hc3_ci95_low": 0.36390623796886273,
+          "hc3_ci95_high": 0.5395501170909672,
+          "conley_30km_se": 0.04635502826440389,
+          "conley_30km_ci95_low": 0.36087232213168335,
+          "conley_30km_ci95_high": 0.5425840329281466
+        },
+        {
+          "term": "rental_vacancy_rate",
+          "coef": -0.18625943575076037,
+          "hc3_se": 0.44762025718659004,
+          "hc3_ci95_low": -1.063579018587033,
+          "hc3_ci95_high": 0.6910601470855124,
+          "conley_30km_se": 0.2922768920618242,
+          "conley_30km_ci95_low": -0.7591221441919358,
+          "conley_30km_ci95_high": 0.3866032726904151
+        },
+        {
+          "term": "ln_population",
+          "coef": 0.08924650874731134,
+          "hc3_se": 0.011753752037365143,
+          "hc3_ci95_low": 0.06620957807086138,
+          "hc3_ci95_high": 0.1122834394237613,
+          "conley_30km_se": 0.016281863469087745,
+          "conley_30km_ci95_low": 0.05733405634789936,
+          "conley_30km_ci95_high": 0.12115896114672331
+        }
+      ],
+      "conley": {
+        "15km": {
+          "cutoff_km": 15.0,
+          "kernel": "Bartlett",
+          "coefficients": [
+            {
+              "term": "const",
+              "coef": 1.2765590798544926,
+              "conley_se": 0.5537966459011481,
+              "ci95_low": 0.19111765388824242,
+              "ci95_high": 2.3620005058207427
+            },
+            {
+              "term": "ln_income",
+              "coef": 0.45172817752991495,
+              "conley_se": 0.047935130789941084,
+              "ci95_low": 0.3577753211816304,
+              "ci95_high": 0.5456810338781994
+            },
+            {
+              "term": "rental_vacancy_rate",
+              "coef": -0.18625943575076037,
+              "conley_se": 0.33463795429082727,
+              "ci95_low": -0.8421498261607818,
+              "ci95_high": 0.469630954659261
+            },
+            {
+              "term": "ln_population",
+              "coef": 0.08924650874731134,
+              "conley_se": 0.013674424731013846,
+              "ci95_low": 0.06244463627452421,
+              "ci95_high": 0.11604838122009847
+            }
+          ],
+          "min_eigenvalue": 1.2711583496483374e-06,
+          "positive_definite": true
+        },
+        "30km": {
+          "cutoff_km": 30.0,
+          "kernel": "Bartlett",
+          "coefficients": [
+            {
+              "term": "const",
+              "coef": 1.2765590798544926,
+              "conley_se": 0.5397480826167119,
+              "ci95_low": 0.2186528379257373,
+              "ci95_high": 2.334465321783248
+            },
+            {
+              "term": "ln_income",
+              "coef": 0.45172817752991495,
+              "conley_se": 0.04635502826440389,
+              "ci95_low": 0.36087232213168335,
+              "ci95_high": 0.5425840329281466
+            },
+            {
+              "term": "rental_vacancy_rate",
+              "coef": -0.18625943575076037,
+              "conley_se": 0.2922768920618242,
+              "ci95_low": -0.7591221441919358,
+              "ci95_high": 0.3866032726904151
+            },
+            {
+              "term": "ln_population",
+              "coef": 0.08924650874731134,
+              "conley_se": 0.016281863469087745,
+              "ci95_low": 0.05733405634789936,
+              "ci95_high": 0.12115896114672331
+            }
+          ],
+          "min_eigenvalue": 1.7259651705594508e-06,
+          "positive_definite": true
+        },
+        "50km": {
+          "cutoff_km": 50.0,
+          "kernel": "Bartlett",
+          "coefficients": [
+            {
+              "term": "const",
+              "coef": 1.2765590798544926,
+              "conley_se": 0.5153347534924247,
+              "ci95_low": 0.26650296300934007,
+              "ci95_high": 2.2866151966996453
+            },
+            {
+              "term": "ln_income",
+              "coef": 0.45172817752991495,
+              "conley_se": 0.04521233747007949,
+              "ci95_low": 0.36311199608855915,
+              "ci95_high": 0.5403443589712708
+            },
+            {
+              "term": "rental_vacancy_rate",
+              "coef": -0.18625943575076037,
+              "conley_se": 0.28871304046077634,
+              "ci95_low": -0.7521369950538819,
+              "ci95_high": 0.3796181235523612
+            },
+            {
+              "term": "ln_population",
+              "coef": 0.08924650874731134,
+              "conley_se": 0.02001585879717763,
+              "ci95_low": 0.05001542550484318,
+              "ci95_high": 0.12847759198977948
+            }
+          ],
+          "min_eigenvalue": 2.048321710061405e-06,
+          "positive_definite": true
+        }
+      },
+      "income_measure": "median household income, ACS table B19013",
+      "regression": "multivariate log-log OLS"
+    }
+  },
   "baseline_ols_coefficients": [
     {
       "term": "const",
-      "coef": 1.2765590798544926,
-      "hc3_se": 0.5211601081618391,
-      "hc3_ci95_low": 0.25510403767828893,
-      "hc3_ci95_high": 2.298014122030696
+      "coef": 0.3035927345661847,
+      "hc3_se": 0.61788617152805,
+      "hc3_ci95_low": -0.9074419081741316,
+      "hc3_ci95_high": 1.5146273773065009,
+      "conley_30km_se": 0.7357566259173962,
+      "conley_30km_ci95_low": -1.138490252231912,
+      "conley_30km_ci95_high": 1.7456757213642813
     },
     {
       "term": "ln_income",
-      "coef": 0.45172817752991495,
-      "hc3_se": 0.044807935377272484,
-      "hc3_ci95_low": 0.36390623796886273,
-      "hc3_ci95_high": 0.5395501170909672
+      "coef": 0.5544328254605019,
+      "hc3_se": 0.056305230196906454,
+      "hc3_ci95_low": 0.4440766021333281,
+      "hc3_ci95_high": 0.6647890487876756,
+      "conley_30km_se": 0.06731107210965419,
+      "conley_30km_ci95_low": 0.42250312412557967,
+      "conley_30km_ci95_high": 0.6863625267954241
     },
     {
       "term": "rental_vacancy_rate",
-      "coef": -0.18625943575076037,
-      "hc3_se": 0.44762025718659004,
-      "hc3_ci95_low": -1.063579018587033,
-      "hc3_ci95_high": 0.6910601470855124
+      "coef": -0.14240668440005136,
+      "hc3_se": 0.4885606733439181,
+      "hc3_ci95_low": -1.099968008416769,
+      "hc3_ci95_high": 0.8151546396166662,
+      "conley_30km_se": 0.31665994363993766,
+      "conley_30km_ci95_low": -0.7630601739343291,
+      "conley_30km_ci95_high": 0.47824680513422646
+    },
+    {
+      "term": "permits_per_1k_units_2024",
+      "coef": -0.0008583801065927245,
+      "hc3_se": 0.0014654603923071833,
+      "hc3_ci95_low": -0.003730629696284742,
+      "hc3_ci95_high": 0.0020138694830992934,
+      "conley_30km_se": 0.0012359449025879266,
+      "conley_30km_ci95_low": -0.0032808321156650604,
+      "conley_30km_ci95_high": 0.0015640719024796117
+    },
+    {
+      "term": "renter_share",
+      "coef": 0.4991386370027506,
+      "hc3_se": 0.14366625475044056,
+      "hc3_ci95_low": 0.2175579518981306,
+      "hc3_ci95_high": 0.7807193221073705,
+      "conley_30km_se": 0.20868332741475387,
+      "conley_30km_ci95_low": 0.09011931526983297,
+      "conley_30km_ci95_high": 0.9081579587356682
     },
     {
       "term": "ln_population",
-      "coef": 0.08924650874731134,
-      "hc3_se": 0.011753752037365143,
-      "hc3_ci95_low": 0.06620957807086138,
-      "hc3_ci95_high": 0.1122834394237613
+      "coef": 0.053155852936310144,
+      "hc3_se": 0.015920306820399667,
+      "hc3_ci95_low": 0.021952624945499415,
+      "hc3_ci95_high": 0.08435908092712087,
+      "conley_30km_se": 0.015910668494611604,
+      "conley_30km_ci95_low": 0.0219709426868714,
+      "conley_30km_ci95_high": 0.08434076318574889
     }
   ],
   "conley": {
@@ -45,34 +862,48 @@
       "coefficients": [
         {
           "term": "const",
-          "coef": 1.2765590798544926,
-          "conley_se": 0.5537966459011481,
-          "ci95_low": 0.19111765388824242,
-          "ci95_high": 2.3620005058207427
+          "coef": 0.3035927345661847,
+          "conley_se": 0.652870813827075,
+          "ci95_low": -0.9760340605348823,
+          "ci95_high": 1.5832195296672515
         },
         {
           "term": "ln_income",
-          "coef": 0.45172817752991495,
-          "conley_se": 0.047935130789941084,
-          "ci95_low": 0.3577753211816304,
-          "ci95_high": 0.5456810338781994
+          "coef": 0.5544328254605019,
+          "conley_se": 0.059620479481230934,
+          "ci95_low": 0.43757668567728925,
+          "ci95_high": 0.6712889652437145
         },
         {
           "term": "rental_vacancy_rate",
-          "coef": -0.18625943575076037,
-          "conley_se": 0.33463795429082727,
-          "ci95_low": -0.8421498261607818,
-          "ci95_high": 0.469630954659261
+          "coef": -0.14240668440005136,
+          "conley_se": 0.3600484032952454,
+          "ci95_low": -0.8481015548587323,
+          "ci95_high": 0.5632881860586296
+        },
+        {
+          "term": "permits_per_1k_units_2024",
+          "coef": -0.0008583801065927245,
+          "conley_se": 0.0012067881008132274,
+          "ci95_low": -0.00322368478418665,
+          "ci95_high": 0.0015069245710012014
+        },
+        {
+          "term": "renter_share",
+          "coef": 0.4991386370027506,
+          "conley_se": 0.17398271764818402,
+          "ci95_low": 0.1581325104123099,
+          "ci95_high": 0.8401447635931912
         },
         {
           "term": "ln_population",
-          "coef": 0.08924650874731134,
-          "conley_se": 0.013674424731013846,
-          "ci95_low": 0.06244463627452421,
-          "ci95_high": 0.11604838122009847
+          "coef": 0.053155852936310144,
+          "conley_se": 0.016256808023581856,
+          "ci95_low": 0.021292509210089704,
+          "ci95_high": 0.08501919666253058
         }
       ],
-      "min_eigenvalue": 1.2711583496483374e-06,
+      "min_eigenvalue": 7.396833971417916e-07,
       "positive_definite": true
     },
     "30km": {
@@ -81,34 +912,48 @@
       "coefficients": [
         {
           "term": "const",
-          "coef": 1.2765590798544926,
-          "conley_se": 0.5397480826167119,
-          "ci95_low": 0.2186528379257373,
-          "ci95_high": 2.334465321783248
+          "coef": 0.3035927345661847,
+          "conley_se": 0.7357566259173962,
+          "ci95_low": -1.138490252231912,
+          "ci95_high": 1.7456757213642813
         },
         {
           "term": "ln_income",
-          "coef": 0.45172817752991495,
-          "conley_se": 0.04635502826440389,
-          "ci95_low": 0.36087232213168335,
-          "ci95_high": 0.5425840329281466
+          "coef": 0.5544328254605019,
+          "conley_se": 0.06731107210965419,
+          "ci95_low": 0.42250312412557967,
+          "ci95_high": 0.6863625267954241
         },
         {
           "term": "rental_vacancy_rate",
-          "coef": -0.18625943575076037,
-          "conley_se": 0.2922768920618242,
-          "ci95_low": -0.7591221441919358,
-          "ci95_high": 0.3866032726904151
+          "coef": -0.14240668440005136,
+          "conley_se": 0.31665994363993766,
+          "ci95_low": -0.7630601739343291,
+          "ci95_high": 0.47824680513422646
+        },
+        {
+          "term": "permits_per_1k_units_2024",
+          "coef": -0.0008583801065927245,
+          "conley_se": 0.0012359449025879266,
+          "ci95_low": -0.0032808321156650604,
+          "ci95_high": 0.0015640719024796117
+        },
+        {
+          "term": "renter_share",
+          "coef": 0.4991386370027506,
+          "conley_se": 0.20868332741475387,
+          "ci95_low": 0.09011931526983297,
+          "ci95_high": 0.9081579587356682
         },
         {
           "term": "ln_population",
-          "coef": 0.08924650874731134,
-          "conley_se": 0.016281863469087745,
-          "ci95_low": 0.05733405634789936,
-          "ci95_high": 0.12115896114672331
+          "coef": 0.053155852936310144,
+          "conley_se": 0.015910668494611604,
+          "ci95_low": 0.0219709426868714,
+          "ci95_high": 0.08434076318574889
         }
       ],
-      "min_eigenvalue": 1.7259651705594508e-06,
+      "min_eigenvalue": 8.285782036958975e-07,
       "positive_definite": true
     },
     "50km": {
@@ -117,37 +962,52 @@
       "coefficients": [
         {
           "term": "const",
-          "coef": 1.2765590798544926,
-          "conley_se": 0.5153347534924247,
-          "ci95_low": 0.26650296300934007,
-          "ci95_high": 2.2866151966996453
+          "coef": 0.3035927345661847,
+          "conley_se": 0.7677873951507399,
+          "ci95_low": -1.2012705599292655,
+          "ci95_high": 1.8084560290616347
         },
         {
           "term": "ln_income",
-          "coef": 0.45172817752991495,
-          "conley_se": 0.04521233747007949,
-          "ci95_low": 0.36311199608855915,
-          "ci95_high": 0.5403443589712708
+          "coef": 0.5544328254605019,
+          "conley_se": 0.06935558436522384,
+          "ci95_low": 0.41849588010466315,
+          "ci95_high": 0.6903697708163405
         },
         {
           "term": "rental_vacancy_rate",
-          "coef": -0.18625943575076037,
-          "conley_se": 0.28871304046077634,
-          "ci95_low": -0.7521369950538819,
-          "ci95_high": 0.3796181235523612
+          "coef": -0.14240668440005136,
+          "conley_se": 0.32245609104888073,
+          "ci95_low": -0.7744206228558576,
+          "ci95_high": 0.4896072540557549
+        },
+        {
+          "term": "permits_per_1k_units_2024",
+          "coef": -0.0008583801065927245,
+          "conley_se": 0.0013559385579487396,
+          "ci95_low": -0.003516019680172254,
+          "ci95_high": 0.0017992594669868052
+        },
+        {
+          "term": "renter_share",
+          "coef": 0.4991386370027506,
+          "conley_se": 0.2321334090882347,
+          "ci95_low": 0.04415715518981056,
+          "ci95_high": 0.9541201188156906
         },
         {
           "term": "ln_population",
-          "coef": 0.08924650874731134,
-          "conley_se": 0.02001585879717763,
-          "ci95_low": 0.05001542550484318,
-          "ci95_high": 0.12847759198977948
+          "coef": 0.053155852936310144,
+          "conley_se": 0.015485242108905086,
+          "ci95_low": 0.022804778402856177,
+          "ci95_high": 0.08350692746976411
         }
       ],
-      "min_eigenvalue": 2.048321710061405e-06,
+      "min_eigenvalue": 9.169222233050158e-07,
       "positive_definite": true
     }
   },
-  "primary_inference": "Conley 30 km spatial HAC standard errors are the primary cross-sectional inference. HC3, SAR, and SEM are reported alongside.",
-  "nobs": 333
+  "primary_inference": "Conley 30 km spatial HAC standard errors are reported separately for the baseline and expanded specifications. HC3 standard errors from one specification are not compared with Conley standard errors from the other.",
+  "nobs": 333,
+  "specification_note": "Model A is the original baseline log-log OLS. Model B adds Census and TIGER controls. The reduced v7 model is reported separately because its income coefficient is not the expanded-controls coefficient."
 }
