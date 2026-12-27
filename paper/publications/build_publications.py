@@ -1,4 +1,4 @@
-"""Build the v7.0.1 publication suite from verified processed outputs."""
+"""Build the v7.0.2 publication suite from verified processed outputs."""
 
 from __future__ import annotations
 
@@ -184,10 +184,10 @@ def build_brief(bundle: dict) -> str:
     fd = coef_row(robustness["first_difference_investigation"]["baseline_first_difference"], "d_ln_income")
     mc = sim["monte_carlo"]["price"]
     body = f"""
-<p class="kicker">Massachusetts Housing Economics Lab · Executive Research Brief · v7.0.1</p>
+<p class="kicker">Massachusetts Housing Economics Lab · Executive Research Brief · v7.0.2</p>
 <h1>Rents, multifamily permits, and what municipal data can identify</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
-wilfredassolloh@gmail.com · 26 December 2026</p>
+wilfred.assolloh@bhcc.edu · 26 December 2026</p>
 <p>Central question: what explains municipal rental prices and multifamily housing supply across
 Massachusetts’ 351 municipalities, and what do spatial spillovers, ACS measurement error, and the
 MBTA Communities Act reveal about what municipal public data can and cannot causally identify?
@@ -277,7 +277,7 @@ These bands describe simulated elasticity uncertainty, not regression confidence
 <a href="{PAPER_PDF}">Main working paper</a> ·
 <a href="{APPENDIX_PDF}">Technical appendix</a> ·
 <a href="{REPO}">GitHub repository</a> ·
-<a href="{RELEASE}">v7.0.1 release</a>
+<a href="{RELEASE}">v7.0.2 release</a>
 </p>
 <p class="small">{DISCLOSURE}</p>
 """
@@ -297,10 +297,10 @@ def build_paper(bundle: dict) -> str:
     ceiling = sim["rent_ceiling_binding"]
     mc = sim["monte_carlo"]
     body = f"""
-<p class="kicker">Massachusetts Housing Economics Lab · Working Paper · v7.0.1</p>
+<p class="kicker">Massachusetts Housing Economics Lab · Working Paper · v7.0.2</p>
 <h1>Municipal rents, multifamily permits, spatial inference, and measurement error in Massachusetts</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
-wilfredassolloh@gmail.com · 26 December 2026</p>
+wilfred.assolloh@bhcc.edu · 26 December 2026</p>
 <h2>Abstract</h2>
 <p>This paper asks what explains municipal rents and multifamily permits across 351 Massachusetts municipalities,
 and what spatial dependence, ACS measurement error, and Section 3A of the Zoning Act imply for causal identification.
@@ -538,10 +538,10 @@ def build_appendix(bundle: dict) -> str:
         for row in spatial["weights"]["fallback_links"]
     )
     body = f"""
-<p class="kicker">Massachusetts Housing Economics Lab · Technical Appendix · v7.0.1</p>
+<p class="kicker">Massachusetts Housing Economics Lab · Technical Appendix · v7.0.2</p>
 <h1>Technical appendix</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
-wilfredassolloh@gmail.com · 26 December 2026</p>
+wilfred.assolloh@bhcc.edu · 26 December 2026</p>
 <h2>A. Data dictionary</h2>
 <table><thead><tr><th>Variable</th><th>Label</th><th>Code</th></tr></thead><tbody>{dict_rows}</tbody></table>
 <h2>B. Missing median-rent audit</h2>
@@ -716,9 +716,9 @@ def build_brief_docx(bundle: dict, dest: Path) -> None:
     section.top_margin = Inches(0.7)
     section.bottom_margin = Inches(0.7)
     add_p(doc, "Massachusetts Housing Economics Lab", bold=True, size=12, center=True)
-    add_p(doc, "Executive Research Brief, v7.0.1", bold=True, size=14, center=True)
+    add_p(doc, "Executive Research Brief, v7.0.2", bold=True, size=14, center=True)
     add_p(doc, "Wilfred Assolloh, Bunker Hill Community College", center=True)
-    add_p(doc, "wilfredassolloh@gmail.com", center=True)
+    add_p(doc, "wilfred.assolloh@bhcc.edu", center=True)
     add_p(
         doc,
         f"ACS 2020–2024 statewide median gross rent is {money(h['state_median_gross_rent'])} "
@@ -757,7 +757,8 @@ def build_paper_docx(bundle: dict, dest: Path) -> None:
     add_p(doc, "Massachusetts Housing Economics Lab", bold=True, size=12, center=True)
     add_p(doc, "Municipal rents, income, spatial association, and permitted supply in Massachusetts", bold=True, size=14, center=True)
     add_p(doc, "Wilfred Assolloh, Bunker Hill Community College", center=True)
-    add_p(doc, "Working Paper, v7.0.1", bold=True, size=12, center=True)
+    add_p(doc, "wilfred.assolloh@bhcc.edu", center=True)
+    add_p(doc, "Working Paper, v7.0.2", bold=True, size=12, center=True)
     add_p(
         doc,
         f"ACS 2024 statewide median gross rent is {money(h['state_median_gross_rent'])}. "
@@ -783,8 +784,9 @@ def build_appendix_docx(bundle: dict, dest: Path) -> None:
     sim = bundle["simulator"]
     doc = Document()
     add_p(doc, "Massachusetts Housing Economics Lab", bold=True, size=12, center=True)
-    add_p(doc, "Technical Appendix, v7.0.1", bold=True, size=14, center=True)
+    add_p(doc, "Technical Appendix, v7.0.2", bold=True, size=14, center=True)
     add_p(doc, "Wilfred Assolloh, Bunker Hill Community College", center=True)
+    add_p(doc, "wilfred.assolloh@bhcc.edu", center=True)
     add_p(doc, f"Missing median gross rent municipalities: {audit['n_missing_median_gross_rent']}.")
     add_table(
         doc,
@@ -835,7 +837,7 @@ def main() -> None:
     build_paper_docx(bundle, OUT / "main_working_paper.docx")
     build_appendix_docx(bundle, OUT / "technical_appendix.docx")
 
-    meta = {"generated": "2026-12-26", "version": "7.0.1", "documents": {}}
+    meta = {"generated": "2026-12-27", "version": "7.0.2", "documents": {}}
     for name in docs:
         pdf = OUT / f"{name}.pdf"
         docx = OUT / f"{name}.docx"

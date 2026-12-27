@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "massachusetts-housing-economics-lab"
-version = "7.0.1"
+version = "7.0.2"
 description = "Empirical research platform examining Massachusetts housing affordability, supply, and rent dynamics across all 351 municipalities."
 readme = "README.md"
 requires-python = ">=3.11"
-authors = [{ name = "Wilfred Assolloh", email = "wilfredassolloh@gmail.com" }]
+authors = [{ name = "Wilfred Assolloh", email = "wilfred.assolloh@bhcc.edu" }]
 license = { text = "MIT" }
 dependencies = [
   "pandas>=2.2",

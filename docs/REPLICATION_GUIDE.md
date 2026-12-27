@@ -4,7 +4,7 @@ This guide reproduces the Massachusetts Housing Economics Lab from a fresh clone
 Every municipal statistic, regression, spatial statistic, and publication figure is computed from public Census, BPS, BLS, and TIGER extracts or from documented mathematical identities in the Policy Lab.
 
 **Author:** Wilfred Assolloh, Bunker Hill Community College  
-**Contact:** wilfredassolloh@gmail.com
+**Contact:** wilfred.assolloh@bhcc.edu
 
 AI-assisted tools were used during project development, including programming, debugging, statistical implementation, cross-checking numerical results, and document preparation.
 
@@ -50,7 +50,7 @@ cd web-react && npm test && npm run build
 python -m paper.publications.build_publications
 ```
 
-This writes PDF and DOCX files to `paper/output/`, copies them to `web-react/public/`, and copies the v7.0.1 PDFs to `web-react/public/downloads/`.
+This writes PDF and DOCX files to `paper/output/`, copies them to `web-react/public/`, and copies the v7.0.2 PDFs to `web-react/public/downloads/`.
 
 ## 5. Key output files
 

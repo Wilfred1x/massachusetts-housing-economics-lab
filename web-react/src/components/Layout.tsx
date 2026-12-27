@@ -55,7 +55,7 @@ export function Layout({ children }: { children: ReactNode }) {
       <footer className="border-t border-mist px-4 py-6 text-sm text-navy/80">
         <div className="mx-auto max-w-7xl">
           Observed statistics come from Census ACS, Census BPS, BLS CPI-U, and Census TIGER files. Policy Lab figures
-          are hypothetical. Contact: wilfredassolloh@gmail.com
+          are hypothetical. Contact: wilfred.assolloh@bhcc.edu
         </div>
       </footer>
     </div>

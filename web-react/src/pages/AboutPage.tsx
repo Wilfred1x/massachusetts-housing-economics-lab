@@ -8,8 +8,8 @@ export default function AboutPage() {
           <br />
           Bunker Hill Community College
           <br />
-          <a className="text-brick underline" href="mailto:wilfredassolloh@gmail.com">
-            wilfredassolloh@gmail.com
+          <a className="text-brick underline" href="mailto:wilfred.assolloh@bhcc.edu">
+            wilfred.assolloh@bhcc.edu
           </a>
         </p>
         <p className="mt-4">
@@ -25,6 +25,7 @@ export default function AboutPage() {
           <li>v6.0.0 — Expanded municipal covariates, robustness and spatial models, Policy Lab uncertainty tools, and regenerated publications.</li>
           <li>v7.0.0 — MBTA Communities permit study, Conley spatial inference, ACS measurement-error analysis, and reframed publications.</li>
           <li>v7.0.1 — Corrected pre-trend statistic labels, aligned Conley inference across specifications, and clarified SIMEX income measures.</li>
+          <li>v7.0.2 — Updated the public contact email.</li>
         </ul>
       </section>
     </div>

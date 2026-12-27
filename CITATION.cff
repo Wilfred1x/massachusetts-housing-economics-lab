@@ -5,10 +5,10 @@ type: software
 authors:
   - family-names: Assolloh
     given-names: Wilfred
-    email: wilfredassolloh@gmail.com
+    email: wilfred.assolloh@bhcc.edu
     affiliation: Bunker Hill Community College
-version: 7.0.1
-date-released: 2026-12-26
+version: 7.0.2
+date-released: 2026-12-27
 url: https://wilfred1x.github.io/massachusetts-housing-economics-lab/
 repository-code: https://github.com/Wilfred1x/massachusetts-housing-economics-lab
 license: MIT

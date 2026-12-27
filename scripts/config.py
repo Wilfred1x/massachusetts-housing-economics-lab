@@ -58,7 +58,7 @@ BPS_ACS_WINDOW_YEARS = (2020, 2021, 2022, 2023, 2024)
 BOSTON_CITY_HALL = (42.3601, -71.0589)
 SQ_METERS_PER_SQ_MILE = 2589988.110336
 RETRIEVAL_DATE = "2026-12-26"
-DATASET_VERSION = "7.0.1"
+DATASET_VERSION = "7.0.2"
 BPS_BASE_URL = "https://www2.census.gov/econ/bps/Place/Northeast%20Region/"
 
 TIGER_YEAR = 2024
@@ -72,7 +72,7 @@ CPI_BASE_YEAR = 2024
 
 USER_AGENT = (
     "MassachusettsHousingEconomicsLab/1.0 "
-    "(academic research; Wilfred Assolloh; wilfredassolloh@gmail.com)"
+    "(academic research; Wilfred Assolloh; wilfred.assolloh@bhcc.edu)"
 )
 
 COUNTY_NAMES = {

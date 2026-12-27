@@ -42,10 +42,10 @@ table { page-break-inside: auto; }
 </head>
 <body>
 
-<p class="kicker">Massachusetts Housing Economics Lab · Technical Appendix · v7.0.1</p>
+<p class="kicker">Massachusetts Housing Economics Lab · Technical Appendix · v7.0.2</p>
 <h1>Technical appendix</h1>
 <p class="meta"><strong>Wilfred Assolloh</strong>, Bunker Hill Community College<br/>
-wilfredassolloh@gmail.com · 26 December 2026</p>
+wilfred.assolloh@bhcc.edu · 26 December 2026</p>
 <h2>A. Data dictionary</h2>
 <table><thead><tr><th>Variable</th><th>Label</th><th>Code</th></tr></thead><tbody><tr><td>median_gross_rent</td><td>Median gross rent</td><td>B25064_001E</td></tr><tr><td>median_hh_income</td><td>Median household income</td><td>B19013_001E</td></tr><tr><td>median_renter_hh_income</td><td>Median renter household income</td><td>B25119_003E</td></tr><tr><td>bachelors_or_higher_share</td><td>Share of adults 25+ with bachelor's degree or higher</td><td>B15003_022E+B15003_023E+B15003_024E+B15003_025E / B15003_001E</td></tr><tr><td>unemployment_rate</td><td>Civilian unemployment rate</td><td>B23025_005E / B23025_003E</td></tr><tr><td>median_year_structure_built</td><td>Median year structure built</td><td>B25035_001E</td></tr><tr><td>avg_household_size</td><td>Average household size</td><td>B25010_001E</td></tr><tr><td>land_sq_miles</td><td>Land area</td><td>ALAND</td></tr><tr><td>population_density</td><td>Population density</td><td>B01003_001E / (ALAND / 2589988.110336)</td></tr><tr><td>distance_to_boston_miles</td><td>Geodesic distance from municipal centroid to Boston City Hall</td><td>Haversine(centroid, 42.3601, -71.0589)</td></tr><tr><td>bps_2020_2024_units_total</td><td>Sum of BPS imputed residential permit units, 2020-2024</td><td>BPS annual place files ne2020a-ne2024a</td></tr><tr><td>permits_per_1k_beginning_stock</td><td>2020-2024 permits per 1,000 beginning-period housing units</td><td>bps_2020_2024_units_total / ACS 2019 B25001_001E * 1000</td></tr><tr><td>median_gross_rent_cv</td><td>Coefficient of variation for median gross rent</td><td> (B25064_001M / 1.645) / B25064_001E</td></tr><tr><td>mbta_category</td><td>MBTA Communities Section 3A statutory category</td><td>760 CMR 72 community category table, as of 2025-01-14</td></tr><tr><td>bps_multifamily_units</td><td>BPS imputed 5+ unit residential permits</td><td>BPS annual place files ne2015a-ne2024a</td></tr></tbody></table>
 <h2>B. Missing median-rent audit</h2>

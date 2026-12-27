@@ -443,7 +443,7 @@ def main() -> None:
             "title": "Massachusetts Housing Economics Lab",
             "author": "Wilfred Assolloh",
             "affiliation": "Bunker Hill Community College",
-            "contact": "wilfredassolloh@gmail.com",
+            "contact": "wilfred.assolloh@bhcc.edu",
             "acs_latest_year": ACS_LATEST_YEAR,
             "acs_latest_period": "2020-2024",
             "acs_earlier_year": ACS_EARLIER_YEAR,

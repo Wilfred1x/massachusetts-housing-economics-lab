@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.0.2 — 2026-12-27
+
+- Updated the public contact email to wilfred.assolloh@bhcc.edu.
+- Regenerated the publication suite with the updated contact address.
+
+
 ## 7.0.1 — 2026-12-26
 
 - Relabeled the event-study pre-trend test as a Wald chi-square statistic and reported the corresponding finite-sample F statistic.
